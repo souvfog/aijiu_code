@@ -1,0 +1,53 @@
+altgraph==0.17.4
+Brotli @ file:///C:/b/abs_c415aux9ra/croot/brotli-split_1736182803933/work
+click==8.1.8
+colorama==0.4.6
+comtypes==1.4.11
+contourpy @ file:///C:/b/abs_b0lpi9pj9c/croot/contourpy_1738161183484/work
+cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
+dtaidistance==2.3.10
+fonttools @ file:///C:/b/abs_4crkswws2h/croot/fonttools_1737040078745/work
+getmac==0.9.5
+importlib_metadata==8.7.0
+importlib_resources @ file:///C:/b/abs_e9f8_0_2dq/croot/importlib_resources-suite_1720641112288/work
+imutils==0.5.4
+jsonc-parser==1.1.5
+kiwisolver @ file:///C:/b/abs_88mdhvtahm/croot/kiwisolver_1672387921783/work
+matplotlib==3.9.2
+numpy==1.26.4
+opencv-python==4.8.1.78
+packaging==25.0
+pandas==2.3.0
+pefile==2024.8.26
+pillow==11.2.1
+psutil==7.0.0
+PyCameraList==1.0.0
+pyinstaller==4.10
+pyinstaller-hooks-contrib==2025.5
+pyparsing @ file:///C:/b/abs_40z8gyj9wi/croot/pyparsing_1731445739241/work
+pypiwin32==223
+PyQt5==5.15.4
+pyqt5-plugins==5.15.4.2.2
+PyQt5-Qt5==5.15.2
+pyqt5-tools==5.15.4.3.2
+PyQt5_sip==12.17.0
+PyQt6==6.7.1
+PyQt6_sip @ file:///C:/b/abs_f47pmp6xmn/croot/pyqt-split_1744804513582/work/pyqt_sip
+pyqtgraph==0.11.1
+python-dateutil==2.9.0.post0
+python-dotenv==1.1.0
+pyttsx3==2.90
+pytz==2025.2
+pywin32==310
+pywin32-ctypes==0.2.3
+qt5-applications==5.15.2.2.3
+qt5-tools==5.15.2.1.3
+scipy==1.5.4
+sip @ file:///C:/b/abs_5cto136kse/croot/sip_1738856220313/work
+six==1.17.0
+tomli @ file:///C:/Windows/TEMP/abs_ac109f85-a7b3-4b4d-bcfd-52622eceddf0hy332ojo/croots/recipe/tomli_1657175513137/work
+tornado @ file:///C:/b/abs_7dzpc171lf/croot/tornado_1748956950306/work
+tzdata==2025.2
+unicodedata2 @ file:///C:/b/abs_dfnftvxi4k/croot/unicodedata2_1736543771112/work
+urllib3==2.5.0
+zipp==3.23.0

@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="imgs">
+    <file>imgs/rmj/address.jpg</file>
+    <file>imgs/rmj/address1.png</file>
+    <file>imgs/rmj/bk.png</file>
+    <file>imgs/rmj/bk2.jpg</file>
+    <file>imgs/rmj/bottom.png</file>
+    <file>imgs/rmj/intro.jpg</file>
+    <file>imgs/rmj/logo.jpg</file>
+    <file>imgs/rmj/logo.png</file>
+    <file>imgs/rmj/menubk.png</file>
+    <file>imgs/rmj/rmj3.jpg</file>
+    <file>imgs/rmj/zyylogo.ico</file>
+    <file>imgs/rmj/zyylogo.png</file>
+    <file>imgs/rmj/gongZhongHao.jpg</file>
+    <file>imgs/rmj/liaoCheng.jpg</file>
+    <file>imgs/rmj/xiaoChengXu.png</file>
+  </qresource>
+</RCC>

@@ -1,0 +1,5 @@
+2024-05-21 20:14:32,960 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-21 20:14:32,963 root         INFO     日志级别 INFO
+2024-05-21 20:14:33,327 root         INFO     已注册的产品
+2024-05-21 20:14:34,425 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-21 20:14:34,425 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'

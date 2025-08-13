@@ -1,0 +1,18 @@
+2025-07-14 17:09:59,716 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-07-14 17:09:59,718 root         INFO     日志级别 INFO
+2025-07-14 17:09:59,884 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-07-14 17:09:59,885 root         INFO     已注册的产品
+2025-07-14 17:09:59,969 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-14 17:09:59,970 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-07-14 17:10:06,644 root         INFO     进入首页
+2025-07-14 17:10:07,069 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-07-14 17:10:07,069 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-07-14 17:26:26,429 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-07-14 17:26:26,429 root         INFO     日志级别 INFO
+2025-07-14 17:26:26,574 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-07-14 17:26:26,575 root         INFO     已注册的产品
+2025-07-14 17:26:26,702 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-14 17:26:26,702 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-07-14 17:26:34,152 root         INFO     进入首页
+2025-07-14 17:26:34,597 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-07-14 17:26:34,597 root         INFO     摄像头信息：(1, '4M HD Camera')

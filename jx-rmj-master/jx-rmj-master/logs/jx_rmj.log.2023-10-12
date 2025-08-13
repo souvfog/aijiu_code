@@ -1,0 +1,11 @@
+2023-10-12 23:02:36,535 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-10-12 23:02:36,535 root         INFO     日志级别 INFO
+2023-10-12 23:02:37,489 root         INFO     设备ID：c5d34c1ad9b711c445e48e88a8fb0877ab3c01e8
+2023-10-12 23:03:21,516 root         INFO     42c3d9297a8bd7a675290a044771257c
+2023-10-12 23:03:21,516 root         INFO     c5d34c1ad9b711c445e48e88a8fb0877ab3c01e8
+2023-10-12 23:03:21,516 root         INFO     a_code: 42c3d9297a8bd7a675290a044771257c
+2023-10-12 23:03:21,516 root         INFO     activate_code: 42c3d9297a8bd7a675290a044771257c
+2023-10-12 23:03:21,516 root         INFO     激活成功！
+2023-10-12 23:03:22,832 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-10-12 23:03:22,832 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-10-12 23:03:29,476 root         INFO     进入首页

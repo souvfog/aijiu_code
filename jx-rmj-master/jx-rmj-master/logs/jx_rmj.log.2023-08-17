@@ -1,0 +1,671 @@
+2023-08-17 12:42:20,002 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-17 12:42:20,004 root         INFO     日志级别 INFO
+2023-08-17 12:42:20,010 root         INFO     已注册的产品
+2023-08-17 12:42:20,263 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-17 12:42:20,264 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-17 12:42:30,409 root         INFO     进入首页
+2023-08-17 12:51:08,732 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-17 12:51:08,733 root         INFO     日志级别 INFO
+2023-08-17 12:51:08,735 root         INFO     已注册的产品
+2023-08-17 12:51:08,927 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-17 12:51:08,928 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-17 12:51:14,977 root         INFO     进入首页
+2023-08-17 12:51:24,200 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 12:51:24,200 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 12:51:25,853 root         INFO     开始执行科目录入-科目选择
+2023-08-17 12:51:28,720 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-08-17 12:51:41,244 root         INFO     水平颜色：[100, 104]
+2023-08-17 12:51:42,434 root         INFO     垂直颜色：[108, 112]
+2023-08-17 12:52:21,049 root         INFO     视频1线程run()完成True
+2023-08-17 12:52:21,049 root         INFO     视频2线程run()完成True
+2023-08-17 12:52:25,741 root         INFO     开始执行科目录入-科目选择
+2023-08-17 12:52:29,001 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-08-17 12:52:30,182 root         INFO     我是旧线程
+2023-08-17 12:52:35,290 root         INFO     水平颜色：[106, 110]
+2023-08-17 12:52:36,256 root         INFO     垂直颜色：[103, 107]
+2023-08-17 12:52:56,893 root         INFO     科目信息
+  手法名称  手法描述  考试时长
+0   悬灸   NaN   NaN
+2023-08-17 12:52:56,897 root         INFO     科目所在行号0
+2023-08-17 12:52:56,905 root         INFO     科目名称：悬灸 时长：9.29
+2023-08-17 12:52:58,910 root         INFO     视频1线程run()完成True
+2023-08-17 12:52:58,911 root         INFO     视频2线程run()完成True
+2023-08-17 12:53:01,987 root         INFO     我是旧线程
+2023-08-17 12:53:06,504 root         INFO     水平颜色：[106, 110]
+2023-08-17 12:53:07,438 root         INFO     垂直颜色：[101, 105]
+2023-08-17 12:53:31,503 root         INFO     视频1线程run()完成True
+2023-08-17 12:53:31,503 root         INFO     视频2线程run()完成True
+2023-08-17 13:02:40,939 root         INFO     重叠上限：25
+2023-08-17 13:02:40,945 root         INFO     长度：25.0
+2023-08-17 13:02:40,952 root         INFO     重叠上限：25
+2023-08-17 13:02:40,962 root         INFO     长度：25.0
+2023-08-17 13:02:40,969 root         INFO     重叠上限：25
+2023-08-17 13:02:40,989 root         INFO     长度：25.0
+2023-08-17 13:02:40,997 root         INFO     重叠上限：25
+2023-08-17 13:02:41,003 root         INFO     长度：25.0
+2023-08-17 13:02:41,008 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:13,721 root         INFO     重叠上限：25
+2023-08-17 13:03:13,732 root         INFO     长度：25.0
+2023-08-17 13:03:13,739 root         INFO     重叠上限：25
+2023-08-17 13:03:13,744 root         INFO     长度：25.0
+2023-08-17 13:03:13,762 root         INFO     重叠上限：25
+2023-08-17 13:03:13,767 root         INFO     长度：25.0
+2023-08-17 13:03:13,780 root         INFO     重叠上限：25
+2023-08-17 13:03:13,786 root         INFO     长度：25.0
+2023-08-17 13:03:13,792 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:15,435 root         INFO     重叠上限：25
+2023-08-17 13:03:15,440 root         INFO     长度：25.0
+2023-08-17 13:03:15,465 root         INFO     重叠上限：25
+2023-08-17 13:03:15,471 root         INFO     长度：25.0
+2023-08-17 13:03:15,479 root         INFO     重叠上限：25
+2023-08-17 13:03:15,484 root         INFO     长度：25.0
+2023-08-17 13:03:15,497 root         INFO     重叠上限：25
+2023-08-17 13:03:15,509 root         INFO     长度：25.0
+2023-08-17 13:03:15,520 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:20,614 root         INFO     重叠上限：25
+2023-08-17 13:03:20,619 root         INFO     长度：25.0
+2023-08-17 13:03:20,632 root         INFO     重叠上限：25
+2023-08-17 13:03:20,638 root         INFO     长度：25.0
+2023-08-17 13:03:20,662 root         INFO     重叠上限：25
+2023-08-17 13:03:20,668 root         INFO     长度：25.0
+2023-08-17 13:03:20,692 root         INFO     重叠上限：25
+2023-08-17 13:03:20,698 root         INFO     长度：25.0
+2023-08-17 13:03:20,704 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:24,260 root         INFO     重叠上限：25
+2023-08-17 13:03:24,266 root         INFO     长度：25.0
+2023-08-17 13:03:24,273 root         INFO     重叠上限：25
+2023-08-17 13:03:24,278 root         INFO     长度：25.0
+2023-08-17 13:03:24,295 root         INFO     重叠上限：25
+2023-08-17 13:03:24,300 root         INFO     长度：25.0
+2023-08-17 13:03:24,308 root         INFO     重叠上限：25
+2023-08-17 13:03:24,314 root         INFO     长度：25.0
+2023-08-17 13:03:24,319 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:32,685 root         INFO     重叠上限：25
+2023-08-17 13:03:32,691 root         INFO     长度：25.0
+2023-08-17 13:03:32,703 root         INFO     重叠上限：25
+2023-08-17 13:03:32,714 root         INFO     长度：25.0
+2023-08-17 13:03:32,734 root         INFO     重叠上限：25
+2023-08-17 13:03:32,740 root         INFO     长度：25.0
+2023-08-17 13:03:32,752 root         INFO     重叠上限：25
+2023-08-17 13:03:32,758 root         INFO     长度：25.0
+2023-08-17 13:03:32,776 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:03:41,486 root         INFO     重叠上限：25
+2023-08-17 13:03:41,496 root         INFO     长度：25.0
+2023-08-17 13:03:41,504 root         INFO     重叠上限：25
+2023-08-17 13:03:41,510 root         INFO     长度：25.0
+2023-08-17 13:03:41,524 root         INFO     重叠上限：25
+2023-08-17 13:03:41,529 root         INFO     长度：25.0
+2023-08-17 13:03:41,536 root         INFO     重叠上限：25
+2023-08-17 13:03:41,541 root         INFO     长度：25.0
+2023-08-17 13:03:41,547 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:07:21,777 root         INFO     重叠上限：25
+2023-08-17 13:07:21,783 root         INFO     长度：25.0
+2023-08-17 13:07:21,803 root         INFO     重叠上限：25
+2023-08-17 13:07:21,809 root         INFO     长度：25.0
+2023-08-17 13:07:21,817 root         INFO     重叠上限：25
+2023-08-17 13:07:21,823 root         INFO     长度：25.0
+2023-08-17 13:07:21,837 root         INFO     重叠上限：25
+2023-08-17 13:07:21,844 root         INFO     长度：25.0
+2023-08-17 13:07:21,849 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:07:25,831 root         INFO     重叠上限：25
+2023-08-17 13:07:25,837 root         INFO     长度：25.0
+2023-08-17 13:07:25,844 root         INFO     重叠上限：25
+2023-08-17 13:07:25,849 root         INFO     长度：25.0
+2023-08-17 13:07:25,867 root         INFO     重叠上限：25
+2023-08-17 13:07:25,873 root         INFO     长度：25.0
+2023-08-17 13:07:25,886 root         INFO     重叠上限：25
+2023-08-17 13:07:25,893 root         INFO     长度：25.0
+2023-08-17 13:07:25,898 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:07:30,204 root         INFO     重叠上限：25
+2023-08-17 13:07:30,211 root         INFO     长度：25.0
+2023-08-17 13:07:30,225 root         INFO     重叠上限：25
+2023-08-17 13:07:30,231 root         INFO     长度：25.0
+2023-08-17 13:07:30,249 root         INFO     重叠上限：25
+2023-08-17 13:07:30,254 root         INFO     长度：25.0
+2023-08-17 13:07:30,280 root         INFO     重叠上限：25
+2023-08-17 13:07:30,291 root         INFO     长度：25.0
+2023-08-17 13:07:30,297 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:07:46,082 root         INFO     重叠上限：25
+2023-08-17 13:07:46,087 root         INFO     长度：25.0
+2023-08-17 13:07:46,099 root         INFO     重叠上限：25
+2023-08-17 13:07:46,110 root         INFO     长度：25.0
+2023-08-17 13:07:46,132 root         INFO     重叠上限：25
+2023-08-17 13:07:46,137 root         INFO     长度：25.0
+2023-08-17 13:07:46,155 root         INFO     重叠上限：25
+2023-08-17 13:07:46,161 root         INFO     长度：25.0
+2023-08-17 13:07:46,167 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:07:50,335 root         INFO     重叠上限：25
+2023-08-17 13:07:50,341 root         INFO     长度：25.0
+2023-08-17 13:07:50,359 root         INFO     重叠上限：25
+2023-08-17 13:07:50,365 root         INFO     长度：25.0
+2023-08-17 13:07:50,372 root         INFO     重叠上限：25
+2023-08-17 13:07:50,378 root         INFO     长度：25.0
+2023-08-17 13:07:50,395 root         INFO     重叠上限：25
+2023-08-17 13:07:50,401 root         INFO     长度：25.0
+2023-08-17 13:07:50,412 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:10:25,357 root         INFO     重叠上限：25
+2023-08-17 13:10:25,363 root         INFO     长度：25.0
+2023-08-17 13:10:25,375 root         INFO     重叠上限：25
+2023-08-17 13:10:25,381 root         INFO     长度：25.0
+2023-08-17 13:10:25,409 root         INFO     重叠上限：25
+2023-08-17 13:10:25,415 root         INFO     长度：25.0
+2023-08-17 13:10:25,444 root         INFO     重叠上限：25
+2023-08-17 13:10:25,449 root         INFO     长度：25.0
+2023-08-17 13:10:25,460 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:10:44,171 root         INFO     重叠上限：25
+2023-08-17 13:10:44,177 root         INFO     长度：25.0
+2023-08-17 13:10:44,190 root         INFO     重叠上限：25
+2023-08-17 13:10:44,195 root         INFO     长度：25.0
+2023-08-17 13:10:44,207 root         INFO     重叠上限：25
+2023-08-17 13:10:44,213 root         INFO     长度：25.0
+2023-08-17 13:10:44,230 root         INFO     重叠上限：25
+2023-08-17 13:10:44,236 root         INFO     长度：25.0
+2023-08-17 13:10:44,258 root         INFO     总距离误差最大值：4.0
+2023-08-17 13:10:47,566 root         INFO     重叠上限：25
+2023-08-17 13:10:47,572 root         INFO     长度：25.0
+2023-08-17 13:10:47,596 root         INFO     重叠上限：25
+2023-08-17 13:10:47,601 root         INFO     长度：25.0
+2023-08-17 13:10:47,614 root         INFO     重叠上限：25
+2023-08-17 13:10:47,619 root         INFO     长度：25.0
+2023-08-17 13:10:47,640 root         INFO     重叠上限：25
+2023-08-17 13:10:47,646 root         INFO     长度：25.0
+2023-08-17 13:10:47,651 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:33:47,485 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI221042\log-config.jsonc
+2023-08-17 15:33:47,485 root         INFO     日志级别 INFO
+2023-08-17 15:33:47,486 root         INFO     已注册的产品
+2023-08-17 15:33:47,606 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI221042\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:33:47,608 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:33:52,415 root         INFO     进入首页
+2023-08-17 15:33:56,234 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:33:56,234 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:34:08,703 root         INFO     水平颜色：[105, 109]
+2023-08-17 15:34:10,358 root         INFO     垂直颜色：[100, 104]
+2023-08-17 15:34:34,959 root         INFO     视频1线程run()完成True
+2023-08-17 15:34:34,959 root         INFO     视频2线程run()完成True
+2023-08-17 15:34:38,345 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI105522\log-config.jsonc
+2023-08-17 15:34:38,346 root         INFO     日志级别 INFO
+2023-08-17 15:34:38,423 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI105522\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:34:38,423 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:34:38,572 root         INFO     进入首页
+2023-08-17 15:34:38,965 root         INFO     开启程序成功!
+2023-08-17 15:34:39,110 root         INFO     进入首页
+2023-08-17 15:34:44,762 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:34:44,762 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:34:58,520 root         INFO     重叠上限：25
+2023-08-17 15:34:58,520 root         INFO     长度：25.0
+2023-08-17 15:34:58,527 root         INFO     重叠上限：25
+2023-08-17 15:34:58,527 root         INFO     长度：25.0
+2023-08-17 15:34:58,534 root         INFO     重叠上限：25
+2023-08-17 15:34:58,534 root         INFO     长度：25.0
+2023-08-17 15:34:58,547 root         INFO     重叠上限：25
+2023-08-17 15:34:58,547 root         INFO     长度：25.0
+2023-08-17 15:34:58,553 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:35:04,036 root         INFO     重叠上限：25
+2023-08-17 15:35:04,036 root         INFO     长度：25.0
+2023-08-17 15:35:04,043 root         INFO     重叠上限：25
+2023-08-17 15:35:04,043 root         INFO     长度：25.0
+2023-08-17 15:35:04,051 root         INFO     重叠上限：25
+2023-08-17 15:35:04,051 root         INFO     长度：25.0
+2023-08-17 15:35:04,057 root         INFO     重叠上限：25
+2023-08-17 15:35:04,057 root         INFO     长度：25.0
+2023-08-17 15:35:04,058 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:35:10,528 root         INFO     水平电子围栏宽:100 高:100
+2023-08-17 15:35:10,529 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-17 15:35:14,481 root         INFO     水平颜色：[100, 104]
+2023-08-17 15:35:15,567 root         INFO     垂直颜色：[101, 105]
+2023-08-17 15:35:49,801 root         INFO     视频1线程run()完成True
+2023-08-17 15:35:49,801 root         INFO     视频2线程run()完成True
+2023-08-17 15:35:53,130 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI160242\log-config.jsonc
+2023-08-17 15:35:53,131 root         INFO     日志级别 INFO
+2023-08-17 15:35:53,214 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI160242\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:35:53,215 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:35:53,378 root         INFO     进入首页
+2023-08-17 15:35:53,806 root         INFO     开启程序成功!
+2023-08-17 15:35:54,000 root         INFO     进入首页
+2023-08-17 15:35:57,706 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:35:57,706 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:36:03,713 root         INFO     水平颜色：[107, 111]
+2023-08-17 15:36:04,885 root         INFO     垂直颜色：[102, 106]
+2023-08-17 15:36:28,321 root         INFO     视频1线程run()完成True
+2023-08-17 15:36:28,322 root         INFO     视频2线程run()完成True
+2023-08-17 15:36:31,484 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI274682\log-config.jsonc
+2023-08-17 15:36:31,484 root         INFO     日志级别 INFO
+2023-08-17 15:36:31,573 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI274682\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:36:31,574 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:36:31,723 root         INFO     进入首页
+2023-08-17 15:36:32,257 root         INFO     进入首页
+2023-08-17 15:36:32,327 root         INFO     开启程序成功!
+2023-08-17 15:36:54,897 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:36:54,897 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:37:01,359 root         INFO     水平颜色：[103, 107]
+2023-08-17 15:37:02,589 root         INFO     垂直颜色：[104, 108]
+2023-08-17 15:37:26,016 root         INFO     视频1线程run()完成True
+2023-08-17 15:37:26,016 root         INFO     视频2线程run()完成True
+2023-08-17 15:37:29,189 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI86802\log-config.jsonc
+2023-08-17 15:37:29,189 root         INFO     日志级别 INFO
+2023-08-17 15:37:29,266 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI86802\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:37:29,267 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:37:29,412 root         INFO     进入首页
+2023-08-17 15:37:29,968 root         INFO     进入首页
+2023-08-17 15:37:30,021 root         INFO     开启程序成功!
+2023-08-17 15:37:42,272 root         INFO     重叠上限：25
+2023-08-17 15:37:42,272 root         INFO     长度：25.0
+2023-08-17 15:37:42,280 root         INFO     重叠上限：25
+2023-08-17 15:37:42,280 root         INFO     长度：25.0
+2023-08-17 15:37:42,282 root         INFO     重叠上限：25
+2023-08-17 15:37:42,287 root         INFO     长度：25.0
+2023-08-17 15:37:42,289 root         INFO     重叠上限：25
+2023-08-17 15:37:42,290 root         INFO     长度：25.0
+2023-08-17 15:37:42,290 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:39:25,459 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:39:25,459 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:39:32,633 root         INFO     水平颜色：[107, 111]
+2023-08-17 15:39:33,719 root         INFO     垂直颜色：[103, 107]
+2023-08-17 15:39:58,887 root         INFO     视频1线程run()完成True
+2023-08-17 15:39:58,887 root         INFO     视频2线程run()完成True
+2023-08-17 15:40:02,165 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI213922\log-config.jsonc
+2023-08-17 15:40:02,165 root         INFO     日志级别 INFO
+2023-08-17 15:40:02,275 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI213922\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:40:02,276 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:40:02,437 root         INFO     进入首页
+2023-08-17 15:40:02,892 root         INFO     开启程序成功!
+2023-08-17 15:40:03,005 root         INFO     进入首页
+2023-08-17 15:40:15,608 root         INFO     重叠上限：25
+2023-08-17 15:40:15,608 root         INFO     长度：25.0
+2023-08-17 15:40:15,616 root         INFO     重叠上限：25
+2023-08-17 15:40:15,616 root         INFO     长度：25.0
+2023-08-17 15:40:15,623 root         INFO     重叠上限：25
+2023-08-17 15:40:15,623 root         INFO     长度：25.0
+2023-08-17 15:40:15,624 root         INFO     重叠上限：25
+2023-08-17 15:40:15,630 root         INFO     长度：25.0
+2023-08-17 15:40:15,630 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:40:26,544 root         INFO     重叠上限：25
+2023-08-17 15:40:26,544 root         INFO     长度：25.0
+2023-08-17 15:40:26,562 root         INFO     重叠上限：25
+2023-08-17 15:40:26,562 root         INFO     长度：25.0
+2023-08-17 15:40:26,564 root         INFO     重叠上限：25
+2023-08-17 15:40:26,564 root         INFO     长度：25.0
+2023-08-17 15:40:26,577 root         INFO     重叠上限：25
+2023-08-17 15:40:26,577 root         INFO     长度：25.0
+2023-08-17 15:40:26,577 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:40:38,226 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:40:38,227 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:40:39,400 root         INFO     水平电子围栏宽:100 高:100
+2023-08-17 15:40:39,401 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-17 15:40:43,877 root         INFO     水平颜色：[106, 110]
+2023-08-17 15:40:44,745 root         INFO     垂直颜色：[103, 107]
+2023-08-17 15:41:03,009 root         WARNING  垂直画面中没有颜色区域！
+2023-08-17 15:41:03,106 root         WARNING  垂直画面中没有颜色区域！
+2023-08-17 15:41:04,902 root         WARNING  垂直画面中没有颜色区域！
+2023-08-17 15:41:05,111 root         WARNING  垂直画面中没有颜色区域！
+2023-08-17 15:41:09,307 root         INFO     视频1线程run()完成True
+2023-08-17 15:41:09,307 root         INFO     视频2线程run()完成True
+2023-08-17 15:41:12,940 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI116002\log-config.jsonc
+2023-08-17 15:41:12,940 root         INFO     日志级别 INFO
+2023-08-17 15:41:13,033 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI116002\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:41:13,034 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:41:13,188 root         INFO     进入首页
+2023-08-17 15:41:13,313 root         INFO     开启程序成功!
+2023-08-17 15:41:13,799 root         INFO     进入首页
+2023-08-17 15:41:29,300 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:41:29,300 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:41:31,967 root         INFO     水平电子围栏宽:100 高:100
+2023-08-17 15:41:31,968 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-17 15:41:35,844 root         INFO     水平颜色：[107, 111]
+2023-08-17 15:41:36,932 root         INFO     垂直颜色：[101, 105]
+2023-08-17 15:42:01,526 root         INFO     视频1线程run()完成True
+2023-08-17 15:42:01,527 root         INFO     视频2线程run()完成True
+2023-08-17 15:42:05,338 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI96002\log-config.jsonc
+2023-08-17 15:42:05,339 root         INFO     日志级别 INFO
+2023-08-17 15:42:05,419 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI96002\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:42:05,420 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:42:05,532 root         INFO     开启程序成功!
+2023-08-17 15:42:05,623 root         INFO     进入首页
+2023-08-17 15:42:06,368 root         INFO     进入首页
+2023-08-17 15:42:57,514 root         INFO     重叠上限：25
+2023-08-17 15:42:57,515 root         INFO     长度：25.0
+2023-08-17 15:42:57,532 root         INFO     重叠上限：25
+2023-08-17 15:42:57,532 root         INFO     长度：25.0
+2023-08-17 15:42:57,535 root         INFO     重叠上限：25
+2023-08-17 15:42:57,535 root         INFO     长度：25.0
+2023-08-17 15:42:57,537 root         INFO     重叠上限：25
+2023-08-17 15:42:57,543 root         INFO     长度：25.0
+2023-08-17 15:42:57,554 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:43:00,650 root         INFO     重叠上限：25
+2023-08-17 15:43:00,650 root         INFO     长度：25.0
+2023-08-17 15:43:00,666 root         INFO     重叠上限：25
+2023-08-17 15:43:00,666 root         INFO     长度：25.0
+2023-08-17 15:43:00,675 root         INFO     重叠上限：25
+2023-08-17 15:43:00,675 root         INFO     长度：25.0
+2023-08-17 15:43:00,677 root         INFO     重叠上限：25
+2023-08-17 15:43:00,683 root         INFO     长度：25.0
+2023-08-17 15:43:00,693 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:43:10,411 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:43:10,412 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:43:11,990 root         INFO     开始执行科目录入-科目选择
+2023-08-17 15:43:18,389 root         INFO     标准轨迹存储路径：test_data\admin\循经往返灸\标准\循经往返灸.csv
+2023-08-17 15:43:25,237 root         INFO     水平颜色：[105, 109]
+2023-08-17 15:43:26,205 root         INFO     垂直颜色：[102, 106]
+2023-08-17 15:43:54,671 root         INFO     科目信息
+    手法名称 手法描述  考试时长
+0     悬灸  NaN  9.29
+1  循经往返灸    寻   NaN
+2023-08-17 15:43:54,673 root         INFO     科目所在行号1
+2023-08-17 15:43:54,675 root         INFO     科目名称：循经往返灸 时长：16.56
+2023-08-17 15:43:56,635 root         INFO     视频1线程run()完成True
+2023-08-17 15:43:56,635 root         INFO     视频2线程run()完成True
+2023-08-17 15:44:00,406 root         INFO     我是旧线程
+2023-08-17 15:44:04,133 root         INFO     水平颜色：[105, 109]
+2023-08-17 15:44:05,202 root         INFO     垂直颜色：[104, 108]
+2023-08-17 15:44:37,113 root         INFO     视频1线程run()完成True
+2023-08-17 15:44:37,114 root         INFO     视频2线程run()完成True
+2023-08-17 15:44:40,353 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI206082\log-config.jsonc
+2023-08-17 15:44:40,353 root         INFO     日志级别 INFO
+2023-08-17 15:44:40,445 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI206082\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:44:40,446 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:44:40,586 root         INFO     进入首页
+2023-08-17 15:44:41,081 root         INFO     进入首页
+2023-08-17 15:44:41,119 root         INFO     开启程序成功!
+2023-08-17 15:46:50,658 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:46:50,658 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:46:57,542 root         INFO     水平颜色：[109, 113]
+2023-08-17 15:46:58,438 root         INFO     垂直颜色：[103, 107]
+2023-08-17 15:47:22,506 root         INFO     视频1线程run()完成True
+2023-08-17 15:47:22,506 root         INFO     视频2线程run()完成True
+2023-08-17 15:47:26,510 root         INFO     开启程序成功!
+2023-08-17 15:47:26,588 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI70202\log-config.jsonc
+2023-08-17 15:47:26,588 root         INFO     日志级别 INFO
+2023-08-17 15:47:26,683 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI70202\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:47:26,683 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:47:26,888 root         INFO     进入首页
+2023-08-17 15:47:27,571 root         INFO     进入首页
+2023-08-17 15:47:38,025 root         INFO     重叠上限：25
+2023-08-17 15:47:38,025 root         INFO     长度：25.0
+2023-08-17 15:47:38,027 root         INFO     重叠上限：25
+2023-08-17 15:47:38,027 root         INFO     长度：25.0
+2023-08-17 15:47:38,033 root         INFO     重叠上限：25
+2023-08-17 15:47:38,033 root         INFO     长度：25.0
+2023-08-17 15:47:38,035 root         INFO     重叠上限：25
+2023-08-17 15:47:38,041 root         INFO     长度：25.0
+2023-08-17 15:47:38,046 root         INFO     总距离误差最大值：4.0
+2023-08-17 15:47:56,409 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:47:56,409 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:48:02,598 root         INFO     水平颜色：[108, 112]
+2023-08-17 15:48:03,436 root         INFO     垂直颜色：[104, 108]
+2023-08-17 15:48:38,338 root         INFO     视频1线程run()完成True
+2023-08-17 15:48:38,338 root         INFO     视频2线程run()完成True
+2023-08-17 15:48:42,344 root         INFO     开启程序成功!
+2023-08-17 15:48:44,042 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI203002\log-config.jsonc
+2023-08-17 15:48:44,042 root         INFO     日志级别 INFO
+2023-08-17 15:48:44,136 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI203002\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:48:44,136 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:48:44,278 root         INFO     进入首页
+2023-08-17 15:48:44,821 root         INFO     进入首页
+2023-08-17 15:51:14,939 root         INFO     重叠上限：55
+2023-08-17 15:51:14,939 root         INFO     长度：55.0
+2023-08-17 15:51:14,953 root         INFO     重叠上限：55
+2023-08-17 15:51:14,953 root         INFO     长度：55.0
+2023-08-17 15:51:15,138 root         INFO     重叠上限：55
+2023-08-17 15:51:15,138 root         INFO     长度：55.0
+2023-08-17 15:51:15,139 root         INFO     总距离误差最大值：279.0
+2023-08-17 15:51:33,776 root         INFO     重叠上限：55
+2023-08-17 15:51:33,776 root         INFO     长度：55.0
+2023-08-17 15:51:33,778 root         INFO     重叠上限：55
+2023-08-17 15:51:33,778 root         INFO     长度：55.0
+2023-08-17 15:51:33,951 root         INFO     重叠上限：55
+2023-08-17 15:51:33,957 root         INFO     长度：55.0
+2023-08-17 15:51:33,957 root         INFO     总距离误差最大值：279.0
+2023-08-17 15:55:21,044 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI208922\log-config.jsonc
+2023-08-17 15:55:21,044 root         INFO     日志级别 INFO
+2023-08-17 15:55:21,044 root         INFO     已注册的产品
+2023-08-17 15:55:21,171 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI208922\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:55:21,171 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:55:24,759 root         INFO     进入首页
+2023-08-17 15:55:27,388 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:55:27,388 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:55:29,830 root         INFO     开始执行科目录入-科目选择
+2023-08-17 15:55:38,809 root         INFO     标准轨迹存储路径：test_data\admin\循经往返灸2\标准\循经往返灸2.csv
+2023-08-17 15:55:45,777 root         INFO     水平颜色：[101, 105]
+2023-08-17 15:55:46,820 root         INFO     垂直颜色：[102, 106]
+2023-08-17 15:56:46,939 root         INFO     科目信息
+     手法名称 手法描述   考试时长
+0      悬灸  NaN   9.29
+1   循经往返灸    寻  16.56
+2  循经往返灸2  xun    NaN
+2023-08-17 15:56:46,941 root         INFO     科目所在行号2
+2023-08-17 15:56:46,944 root         INFO     科目名称：循经往返灸2 时长：47.0
+2023-08-17 15:56:48,987 root         INFO     视频1线程run()完成True
+2023-08-17 15:56:48,987 root         INFO     视频2线程run()完成True
+2023-08-17 15:56:53,966 root         INFO     我是旧线程
+2023-08-17 15:56:58,758 root         INFO     水平颜色：[108, 112]
+2023-08-17 15:57:00,104 root         INFO     垂直颜色：[102, 106]
+2023-08-17 15:58:02,991 root         INFO     视频1线程run()完成True
+2023-08-17 15:58:02,991 root         INFO     视频2线程run()完成True
+2023-08-17 15:58:06,283 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI131682\log-config.jsonc
+2023-08-17 15:58:06,284 root         INFO     日志级别 INFO
+2023-08-17 15:58:06,363 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI131682\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:58:06,363 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:58:06,506 root         INFO     进入首页
+2023-08-17 15:58:06,994 root         INFO     开启程序成功!
+2023-08-17 15:58:07,011 root         INFO     进入首页
+2023-08-17 15:58:17,332 root         INFO     重叠上限：151
+2023-08-17 15:58:17,337 root         INFO     长度：151.0
+2023-08-17 15:58:17,839 root         INFO     重叠上限：151
+2023-08-17 15:58:17,839 root         INFO     长度：151.0
+2023-08-17 15:58:17,840 root         INFO     总距离误差最大值：131.5
+2023-08-17 15:58:27,059 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 15:58:27,059 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 15:58:34,389 root         INFO     水平颜色：[107, 111]
+2023-08-17 15:58:35,165 root         INFO     垂直颜色：[101, 105]
+2023-08-17 15:59:36,298 root         INFO     视频1线程run()完成True
+2023-08-17 15:59:36,298 root         INFO     视频2线程run()完成True
+2023-08-17 15:59:39,516 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI180682\log-config.jsonc
+2023-08-17 15:59:39,516 root         INFO     日志级别 INFO
+2023-08-17 15:59:39,598 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI180682\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 15:59:39,598 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 15:59:39,758 root         INFO     进入首页
+2023-08-17 15:59:40,256 root         INFO     进入首页
+2023-08-17 15:59:40,304 root         INFO     开启程序成功!
+2023-08-17 15:59:49,502 root         INFO     重叠上限：151
+2023-08-17 15:59:49,503 root         INFO     长度：148.5
+2023-08-17 15:59:49,516 root         INFO     重叠上限：151
+2023-08-17 15:59:49,516 root         INFO     长度：148.5
+2023-08-17 15:59:49,529 root         INFO     重叠上限：151
+2023-08-17 15:59:49,529 root         INFO     长度：148.5
+2023-08-17 15:59:49,543 root         INFO     重叠上限：151
+2023-08-17 15:59:49,543 root         INFO     长度：148.5
+2023-08-17 15:59:49,544 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:02,278 root         INFO     重叠上限：151
+2023-08-17 16:00:02,278 root         INFO     长度：148.5
+2023-08-17 16:00:02,292 root         INFO     重叠上限：151
+2023-08-17 16:00:02,292 root         INFO     长度：148.5
+2023-08-17 16:00:02,306 root         INFO     重叠上限：151
+2023-08-17 16:00:02,306 root         INFO     长度：148.5
+2023-08-17 16:00:02,319 root         INFO     重叠上限：151
+2023-08-17 16:00:02,319 root         INFO     长度：148.5
+2023-08-17 16:00:02,320 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:05,326 root         INFO     重叠上限：151
+2023-08-17 16:00:05,326 root         INFO     长度：148.5
+2023-08-17 16:00:05,334 root         INFO     重叠上限：151
+2023-08-17 16:00:05,334 root         INFO     长度：148.5
+2023-08-17 16:00:05,347 root         INFO     重叠上限：151
+2023-08-17 16:00:05,347 root         INFO     长度：148.5
+2023-08-17 16:00:05,364 root         INFO     重叠上限：151
+2023-08-17 16:00:05,364 root         INFO     长度：148.5
+2023-08-17 16:00:05,366 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:07,786 root         INFO     重叠上限：151
+2023-08-17 16:00:07,792 root         INFO     长度：148.5
+2023-08-17 16:00:07,813 root         INFO     重叠上限：151
+2023-08-17 16:00:07,813 root         INFO     长度：148.5
+2023-08-17 16:00:07,825 root         INFO     重叠上限：151
+2023-08-17 16:00:07,825 root         INFO     长度：148.5
+2023-08-17 16:00:07,828 root         INFO     重叠上限：151
+2023-08-17 16:00:07,835 root         INFO     长度：148.5
+2023-08-17 16:00:07,836 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:13,834 root         INFO     重叠上限：151
+2023-08-17 16:00:13,834 root         INFO     长度：148.5
+2023-08-17 16:00:13,848 root         INFO     重叠上限：151
+2023-08-17 16:00:13,848 root         INFO     长度：148.5
+2023-08-17 16:00:13,865 root         INFO     重叠上限：151
+2023-08-17 16:00:13,865 root         INFO     长度：148.5
+2023-08-17 16:00:13,874 root         INFO     重叠上限：151
+2023-08-17 16:00:13,880 root         INFO     长度：148.5
+2023-08-17 16:00:13,881 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:39,773 root         INFO     重叠上限：151
+2023-08-17 16:00:39,773 root         INFO     长度：148.5
+2023-08-17 16:00:39,787 root         INFO     重叠上限：151
+2023-08-17 16:00:39,787 root         INFO     长度：148.5
+2023-08-17 16:00:39,795 root         INFO     重叠上限：151
+2023-08-17 16:00:39,795 root         INFO     长度：148.5
+2023-08-17 16:00:39,808 root         INFO     重叠上限：151
+2023-08-17 16:00:39,808 root         INFO     长度：148.5
+2023-08-17 16:00:39,809 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:48,166 root         INFO     重叠上限：151
+2023-08-17 16:00:48,166 root         INFO     长度：151.0
+2023-08-17 16:00:48,606 root         INFO     重叠上限：151
+2023-08-17 16:00:48,606 root         INFO     长度：151.0
+2023-08-17 16:00:48,607 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:00:53,628 root         INFO     重叠上限：151
+2023-08-17 16:00:53,633 root         INFO     长度：151.0
+2023-08-17 16:00:54,139 root         INFO     重叠上限：151
+2023-08-17 16:00:54,139 root         INFO     长度：151.0
+2023-08-17 16:00:54,140 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:01:04,951 root         INFO     重叠上限：151
+2023-08-17 16:01:04,951 root         INFO     长度：151.0
+2023-08-17 16:01:05,398 root         INFO     重叠上限：151
+2023-08-17 16:01:05,398 root         INFO     长度：151.0
+2023-08-17 16:01:05,399 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:01:17,871 root         INFO     重叠上限：151
+2023-08-17 16:01:17,872 root         INFO     长度：148.5
+2023-08-17 16:01:17,891 root         INFO     重叠上限：151
+2023-08-17 16:01:17,891 root         INFO     长度：148.5
+2023-08-17 16:01:17,903 root         INFO     重叠上限：151
+2023-08-17 16:01:17,903 root         INFO     长度：148.5
+2023-08-17 16:01:17,910 root         INFO     重叠上限：151
+2023-08-17 16:01:17,910 root         INFO     长度：148.5
+2023-08-17 16:01:17,911 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:01:39,592 root         INFO     重叠上限：151
+2023-08-17 16:01:39,592 root         INFO     长度：151.0
+2023-08-17 16:01:40,025 root         INFO     重叠上限：151
+2023-08-17 16:01:40,031 root         INFO     长度：151.0
+2023-08-17 16:01:40,032 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:01:52,739 root         INFO     重叠上限：151
+2023-08-17 16:01:52,739 root         INFO     长度：151.0
+2023-08-17 16:01:53,158 root         INFO     重叠上限：151
+2023-08-17 16:01:53,158 root         INFO     长度：151.0
+2023-08-17 16:01:53,164 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:01:59,742 root         INFO     重叠上限：151
+2023-08-17 16:01:59,742 root         INFO     长度：151.0
+2023-08-17 16:02:00,209 root         INFO     重叠上限：151
+2023-08-17 16:02:00,209 root         INFO     长度：151.0
+2023-08-17 16:02:00,210 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:06,363 root         INFO     重叠上限：151
+2023-08-17 16:02:06,363 root         INFO     长度：151.0
+2023-08-17 16:02:06,816 root         INFO     重叠上限：151
+2023-08-17 16:02:06,821 root         INFO     长度：151.0
+2023-08-17 16:02:06,828 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:12,337 root         INFO     重叠上限：151
+2023-08-17 16:02:12,337 root         INFO     长度：151.0
+2023-08-17 16:02:12,804 root         INFO     重叠上限：151
+2023-08-17 16:02:12,804 root         INFO     长度：151.0
+2023-08-17 16:02:12,805 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:17,964 root         INFO     重叠上限：151
+2023-08-17 16:02:17,965 root         INFO     长度：151.0
+2023-08-17 16:02:18,485 root         INFO     重叠上限：151
+2023-08-17 16:02:18,485 root         INFO     长度：151.0
+2023-08-17 16:02:18,486 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:23,515 root         INFO     重叠上限：151
+2023-08-17 16:02:23,515 root         INFO     长度：151.0
+2023-08-17 16:02:23,945 root         INFO     重叠上限：151
+2023-08-17 16:02:23,950 root         INFO     长度：151.0
+2023-08-17 16:02:23,957 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:28,146 root         INFO     重叠上限：151
+2023-08-17 16:02:28,146 root         INFO     长度：151.0
+2023-08-17 16:02:28,562 root         INFO     重叠上限：151
+2023-08-17 16:02:28,562 root         INFO     长度：151.0
+2023-08-17 16:02:28,574 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:30,867 root         INFO     重叠上限：151
+2023-08-17 16:02:30,873 root         INFO     长度：151.0
+2023-08-17 16:02:31,391 root         INFO     重叠上限：151
+2023-08-17 16:02:31,391 root         INFO     长度：151.0
+2023-08-17 16:02:31,392 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:33,565 root         INFO     重叠上限：151
+2023-08-17 16:02:33,571 root         INFO     长度：151.0
+2023-08-17 16:02:34,002 root         INFO     重叠上限：151
+2023-08-17 16:02:34,002 root         INFO     长度：151.0
+2023-08-17 16:02:34,003 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:02:37,539 root         INFO     重叠上限：151
+2023-08-17 16:02:37,539 root         INFO     长度：151.0
+2023-08-17 16:02:38,020 root         INFO     重叠上限：151
+2023-08-17 16:02:38,020 root         INFO     长度：151.0
+2023-08-17 16:02:38,020 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:08:59,114 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 16:08:59,114 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 16:09:28,847 root         INFO     水平颜色：[106, 110]
+2023-08-17 16:09:29,979 root         INFO     垂直颜色：[103, 107]
+2023-08-17 16:10:33,515 root         INFO     视频1线程run()完成True
+2023-08-17 16:10:33,515 root         INFO     视频2线程run()完成True
+2023-08-17 16:10:36,677 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI261402\log-config.jsonc
+2023-08-17 16:10:36,677 root         INFO     日志级别 INFO
+2023-08-17 16:10:36,775 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI261402\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 16:10:36,776 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 16:10:36,913 root         INFO     进入首页
+2023-08-17 16:10:37,418 root         INFO     进入首页
+2023-08-17 16:10:37,521 root         INFO     开启程序成功!
+2023-08-17 16:10:53,706 root         INFO     重叠上限：151
+2023-08-17 16:10:53,706 root         INFO     长度：137.5
+2023-08-17 16:10:54,144 root         INFO     重叠上限：151
+2023-08-17 16:10:54,144 root         INFO     长度：137.5
+2023-08-17 16:10:54,149 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:11:01,449 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 16:11:01,449 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 16:11:10,541 root         INFO     水平颜色：[102, 106]
+2023-08-17 16:11:11,548 root         INFO     垂直颜色：[101, 105]
+2023-08-17 16:12:15,085 root         INFO     视频1线程run()完成True
+2023-08-17 16:12:15,087 root         INFO     视频2线程run()完成True
+2023-08-17 16:12:18,267 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI212042\log-config.jsonc
+2023-08-17 16:12:18,267 root         INFO     日志级别 INFO
+2023-08-17 16:12:18,361 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI212042\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 16:12:18,362 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 16:12:18,506 root         INFO     进入首页
+2023-08-17 16:12:19,005 root         INFO     进入首页
+2023-08-17 16:12:19,092 root         INFO     开启程序成功!
+2023-08-17 16:12:30,616 root         INFO     重叠上限：151
+2023-08-17 16:12:30,616 root         INFO     长度：151.0
+2023-08-17 16:12:31,066 root         INFO     重叠上限：151
+2023-08-17 16:12:31,066 root         INFO     长度：151.0
+2023-08-17 16:12:31,068 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:12:47,825 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-17 16:12:47,825 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-17 16:13:09,565 root         INFO     水平颜色：[106, 110]
+2023-08-17 16:13:10,567 root         INFO     垂直颜色：[101, 105]
+2023-08-17 16:14:17,735 root         INFO     视频1线程run()完成True
+2023-08-17 16:14:17,736 root         INFO     视频2线程run()完成True
+2023-08-17 16:14:20,920 root         INFO     日志配置文件地址：C:\Users\RAOZEJ~1\AppData\Local\Temp\_MEI11562\log-config.jsonc
+2023-08-17 16:14:20,920 root         INFO     日志级别 INFO
+2023-08-17 16:14:21,020 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'C:\\Users\\RAOZEJ~1\\AppData\\Local\\Temp\\_MEI11562\\comtypes\\gen\\__init__.pyc'>
+2023-08-17 16:14:21,020 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'C:\Users\RAOZEJ~1\AppData\Local\Temp\comtypes_cache\main-36'
+2023-08-17 16:14:21,173 root         INFO     进入首页
+2023-08-17 16:14:21,669 root         INFO     进入首页
+2023-08-17 16:14:21,740 root         INFO     开启程序成功!
+2023-08-17 16:14:34,427 root         INFO     重叠上限：151
+2023-08-17 16:14:34,433 root         INFO     长度：138.0
+2023-08-17 16:14:34,456 root         INFO     重叠上限：151
+2023-08-17 16:14:34,456 root         INFO     长度：138.0
+2023-08-17 16:14:34,468 root         INFO     重叠上限：151
+2023-08-17 16:14:34,468 root         INFO     长度：138.0
+2023-08-17 16:14:34,474 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:14:56,315 root         INFO     重叠上限：151
+2023-08-17 16:14:56,315 root         INFO     长度：138.0
+2023-08-17 16:14:56,328 root         INFO     重叠上限：151
+2023-08-17 16:14:56,328 root         INFO     长度：138.0
+2023-08-17 16:14:56,342 root         INFO     重叠上限：151
+2023-08-17 16:14:56,342 root         INFO     长度：138.0
+2023-08-17 16:14:56,342 root         INFO     总距离误差最大值：131.5
+2023-08-17 16:15:16,431 root         INFO     重叠上限：151
+2023-08-17 16:15:16,431 root         INFO     长度：138.0
+2023-08-17 16:15:16,455 root         INFO     重叠上限：151
+2023-08-17 16:15:16,455 root         INFO     长度：138.0
+2023-08-17 16:15:16,479 root         INFO     重叠上限：151
+2023-08-17 16:15:16,479 root         INFO     长度：138.0
+2023-08-17 16:15:16,480 root         INFO     总距离误差最大值：131.5

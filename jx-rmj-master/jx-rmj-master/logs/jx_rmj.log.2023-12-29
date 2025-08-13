@@ -1,0 +1,748 @@
+2023-12-29 15:44:37,680 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 15:44:37,680 root         INFO     日志级别 INFO
+2023-12-29 15:44:37,696 root         INFO     已注册的产品
+2023-12-29 15:44:38,222 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 15:44:38,222 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 15:44:38,285 comtypes.client._generate INFO     Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: Typelib different than module
+2023-12-29 15:44:38,285 comtypes.client._generate INFO     # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2023-12-29 15:45:01,340 root         INFO     进入首页
+2023-12-29 15:45:03,529 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:45:10,494 root         INFO     开始执行科目录入-科目选择
+2023-12-29 15:45:15,480 root         INFO     标准轨迹存储路径：test_data\admin\悬灸test\标准\悬灸test.csv
+2023-12-29 15:45:16,577 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:45:16,577 root         INFO     摄像头信息：(1, '2K USB Camera')
+2023-12-29 15:45:32,533 root         INFO     水平颜色：[58, 62]
+2023-12-29 15:45:33,765 root         INFO     垂直颜色：[58, 62]
+2023-12-29 15:45:38,678 root         INFO     视频1线程run()完成True
+2023-12-29 15:45:38,679 root         INFO     视频2线程run()完成True
+2023-12-29 15:45:38,680 root         INFO     开启程序失败!
+2023-12-29 15:45:38,681 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 15:46:25,550 root         INFO     我是旧线程
+2023-12-29 15:46:40,069 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 15:46:40,069 root         INFO     日志级别 INFO
+2023-12-29 15:46:40,069 root         INFO     已注册的产品
+2023-12-29 15:46:40,226 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 15:46:40,226 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 15:46:47,168 root         INFO     进入首页
+2023-12-29 15:46:48,800 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:46:54,989 root         INFO     开始执行科目录入-科目选择
+2023-12-29 15:47:03,246 root         INFO     标准轨迹存储路径：test_data\admin\悬灸test\标准\悬灸test.csv
+2023-12-29 15:47:03,914 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:05,312 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:22,695 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:23,871 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:42,255 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:47,860 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:47:47,860 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 15:48:09,599 root         INFO     水平颜色：[69, 73]
+2023-12-29 15:48:11,368 root         INFO     垂直颜色：[59, 63]
+2023-12-29 15:53:57,995 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 15:53:57,995 root         INFO     日志级别 INFO
+2023-12-29 15:53:57,995 root         INFO     已注册的产品
+2023-12-29 15:53:58,151 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 15:53:58,151 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 15:54:02,624 root         INFO     进入首页
+2023-12-29 15:54:06,288 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:54:06,289 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 15:54:07,830 root         INFO     开始执行科目录入-科目选择
+2023-12-29 15:54:13,889 root         INFO     标准轨迹存储路径：test_data\admin\悬灸test2\标准\悬灸test2.csv
+2023-12-29 15:54:48,681 root         INFO     水平颜色：[68, 72]
+2023-12-29 15:54:49,645 root         INFO     垂直颜色：[58, 62]
+2023-12-29 15:57:37,191 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 15:57:37,191 root         INFO     日志级别 INFO
+2023-12-29 15:57:37,206 root         INFO     已注册的产品
+2023-12-29 15:57:37,446 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 15:57:37,446 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 15:57:41,104 root         INFO     进入首页
+2023-12-29 15:57:43,097 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:57:43,098 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 15:57:44,774 root         INFO     开始执行科目录入-科目选择
+2023-12-29 15:57:49,272 root         INFO     标准轨迹存储路径：test_data\admin\悬灸test3\标准\悬灸test3.csv
+2023-12-29 15:57:56,737 root         INFO     水平颜色：[68, 72]
+2023-12-29 15:57:57,585 root         INFO     垂直颜色：[52, 56]
+2023-12-29 15:58:38,522 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 15:58:38,522 root         INFO     日志级别 INFO
+2023-12-29 15:58:38,522 root         INFO     已注册的产品
+2023-12-29 15:58:38,686 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 15:58:38,686 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 15:58:42,172 root         INFO     进入首页
+2023-12-29 15:58:43,752 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 15:58:43,753 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 15:58:47,614 root         INFO     开始执行科目录入-科目选择
+2023-12-29 15:58:53,117 root         INFO     标准轨迹存储路径：test_data\admin\悬灸test3\标准\悬灸test3.csv
+2023-12-29 15:59:00,229 root         INFO     水平颜色：[68, 72]
+2023-12-29 15:59:01,109 root         INFO     垂直颜色：[54, 58]
+2023-12-29 15:59:23,556 root         INFO     科目信息
+      手法名称  手法描述   考试时长
+0   循经往返灸2   xun  47.00
+1      悬灸2   NaN  49.56
+2       悬灸   NaN  10.61
+3   悬灸test  twst    NaN
+4  悬灸test2     t    NaN
+5  悬灸test3   NaN    NaN
+2023-12-29 15:59:23,561 root         INFO     科目所在行号5
+2023-12-29 15:59:23,565 root         INFO     科目名称：悬灸test3 时长：13.0
+2023-12-29 15:59:25,353 root         INFO     视频1线程run()完成True
+2023-12-29 15:59:25,353 root         INFO     视频2线程run()完成True
+2023-12-29 15:59:25,355 root         INFO     开启程序失败!
+2023-12-29 15:59:25,355 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:00:55,966 root         INFO     我是旧线程
+2023-12-29 16:01:02,757 root         INFO     水平颜色：[69, 73]
+2023-12-29 16:01:03,749 root         INFO     垂直颜色：[53, 57]
+2023-12-29 16:01:29,973 root         INFO     视频1线程run()完成True
+2023-12-29 16:01:29,973 root         INFO     视频2线程run()完成True
+2023-12-29 16:01:29,974 root         INFO     开启程序失败!
+2023-12-29 16:01:29,974 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:01:59,706 root         INFO     重叠上限：50
+2023-12-29 16:01:59,712 root         INFO     长度：50.0
+2023-12-29 16:01:59,724 root         INFO     重叠上限：50
+2023-12-29 16:01:59,730 root         INFO     长度：50.0
+2023-12-29 16:01:59,754 root         INFO     重叠上限：50
+2023-12-29 16:01:59,765 root         INFO     长度：50.0
+2023-12-29 16:01:59,784 root         INFO     重叠上限：50
+2023-12-29 16:01:59,794 root         INFO     长度：50.0
+2023-12-29 16:01:59,800 root         INFO     总距离误差最大值：3.0
+2023-12-29 16:02:02,985 root         INFO     重叠上限：50
+2023-12-29 16:02:02,991 root         INFO     长度：50.0
+2023-12-29 16:02:02,999 root         INFO     重叠上限：50
+2023-12-29 16:02:03,005 root         INFO     长度：50.0
+2023-12-29 16:02:03,012 root         INFO     重叠上限：50
+2023-12-29 16:02:03,018 root         INFO     长度：50.0
+2023-12-29 16:02:03,037 root         INFO     重叠上限：50
+2023-12-29 16:02:03,044 root         INFO     长度：50.0
+2023-12-29 16:02:03,050 root         INFO     总距离误差最大值：3.0
+2023-12-29 16:02:06,438 root         INFO     水平电子围栏宽:100 高:100
+2023-12-29 16:02:06,438 root         INFO     垂直电子围栏宽:100 高:100
+2023-12-29 16:02:12,055 root         INFO     水平颜色：[70, 74]
+2023-12-29 16:02:13,103 root         INFO     垂直颜色：[51, 55]
+2023-12-29 16:02:38,842 root         INFO     视频1线程run()完成True
+2023-12-29 16:02:38,842 root         INFO     视频2线程run()完成True
+2023-12-29 16:02:38,843 root         INFO     开启程序失败!
+2023-12-29 16:02:38,843 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:02:44,135 root         INFO     水平电子围栏宽:100 高:100
+2023-12-29 16:02:44,135 root         INFO     垂直电子围栏宽:100 高:100
+2023-12-29 16:02:44,135 root         INFO     我是旧线程
+2023-12-29 16:02:49,413 root         INFO     水平颜色：[74, 78]
+2023-12-29 16:02:52,085 root         INFO     垂直颜色：[57, 61]
+2023-12-29 16:03:19,195 root         INFO     视频1线程run()完成True
+2023-12-29 16:03:19,195 root         INFO     视频2线程run()完成True
+2023-12-29 16:03:19,196 root         INFO     开启程序失败!
+2023-12-29 16:03:19,197 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:03:28,749 root         INFO     重叠上限：50
+2023-12-29 16:03:28,755 root         INFO     长度：29.5
+2023-12-29 16:03:28,761 root         INFO     重叠上限：50
+2023-12-29 16:03:28,769 root         INFO     长度：29.5
+2023-12-29 16:03:28,793 root         INFO     重叠上限：50
+2023-12-29 16:03:28,798 root         INFO     长度：29.5
+2023-12-29 16:03:28,821 root         INFO     重叠上限：50
+2023-12-29 16:03:28,827 root         INFO     长度：29.5
+2023-12-29 16:03:28,833 root         INFO     总距离误差最大值：3.0
+2023-12-29 16:03:34,579 root         INFO     重叠上限：50
+2023-12-29 16:03:34,585 root         INFO     长度：29.5
+2023-12-29 16:03:34,596 root         INFO     重叠上限：50
+2023-12-29 16:03:34,602 root         INFO     长度：29.5
+2023-12-29 16:03:34,609 root         INFO     重叠上限：50
+2023-12-29 16:03:34,614 root         INFO     长度：29.5
+2023-12-29 16:03:34,625 root         INFO     重叠上限：50
+2023-12-29 16:03:34,631 root         INFO     长度：29.5
+2023-12-29 16:03:34,637 root         INFO     总距离误差最大值：3.0
+2023-12-29 16:05:47,600 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:05:47,600 root         INFO     日志级别 INFO
+2023-12-29 16:05:47,600 root         INFO     已注册的产品
+2023-12-29 16:05:47,740 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:05:47,740 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:05:53,502 root         INFO     进入首页
+2023-12-29 16:06:03,961 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 16:06:03,961 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 16:06:05,495 root         INFO     开始执行科目录入-科目选择
+2023-12-29 16:06:14,367 root         INFO     标准轨迹存储路径：test_data\admin\循经往饭test2\标准\循经往饭test2.csv
+2023-12-29 16:06:31,774 root         INFO     水平颜色：[66, 70]
+2023-12-29 16:06:32,886 root         INFO     垂直颜色：[70, 74]
+2023-12-29 16:06:34,247 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:07:04,354 root         INFO     科目信息
+        手法名称  手法描述   考试时长
+0     循经往返灸2   xun  47.00
+1        悬灸2   NaN  49.56
+2         悬灸   NaN  10.61
+3     悬灸test  twst    NaN
+4    悬灸test2     t    NaN
+5    悬灸test3   NaN  13.00
+6  循经往饭test2     x    NaN
+2023-12-29 16:07:04,356 root         INFO     科目所在行号6
+2023-12-29 16:07:04,360 root         INFO     科目名称：循经往饭test2 时长：18.1
+2023-12-29 16:07:06,144 root         INFO     视频1线程run()完成True
+2023-12-29 16:07:06,144 root         INFO     视频2线程run()完成True
+2023-12-29 16:07:06,145 root         INFO     开启程序失败!
+2023-12-29 16:07:06,146 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:10:19,335 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:10:19,335 root         INFO     日志级别 INFO
+2023-12-29 16:10:19,335 root         INFO     已注册的产品
+2023-12-29 16:10:19,491 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:10:19,491 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:10:23,122 root         INFO     进入首页
+2023-12-29 16:10:25,394 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 16:10:25,395 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 16:10:27,502 root         INFO     开始执行科目录入-科目选择
+2023-12-29 16:10:33,050 root         INFO     标准轨迹存储路径：test_data\admin\悬灸5\标准\悬灸5.csv
+2023-12-29 16:10:40,939 root         INFO     水平颜色：[68, 72]
+2023-12-29 16:10:41,891 root         INFO     垂直颜色：[69, 73]
+2023-12-29 16:11:57,468 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:11:57,468 root         INFO     日志级别 INFO
+2023-12-29 16:11:57,468 root         INFO     已注册的产品
+2023-12-29 16:11:57,645 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:11:57,645 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:12:01,465 root         INFO     进入首页
+2023-12-29 16:12:03,642 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 16:12:03,642 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 16:12:05,598 root         INFO     开始执行科目录入-科目选择
+2023-12-29 16:12:08,354 root         INFO     标准轨迹存储路径：test_data\admin\悬灸6\标准\悬灸6.csv
+2023-12-29 16:12:15,102 root         INFO     水平颜色：[67, 71]
+2023-12-29 16:12:16,133 root         INFO     垂直颜色：[72, 76]
+2023-12-29 16:12:46,240 root         INFO     科目信息
+        手法名称  手法描述   考试时长
+0     循经往返灸2   xun  47.00
+1        悬灸2   NaN  49.56
+2         悬灸   NaN  10.61
+3     悬灸test  twst    NaN
+4    悬灸test2     t    NaN
+5    悬灸test3   NaN  13.00
+6  循经往饭test2     x  18.10
+7        悬灸5     s    NaN
+8        悬灸6     6    NaN
+2023-12-29 16:12:46,242 root         INFO     科目所在行号8
+2023-12-29 16:12:46,252 root         INFO     科目名称：悬灸6 时长：20.72
+2023-12-29 16:12:48,045 root         INFO     视频1线程run()完成True
+2023-12-29 16:12:48,045 root         INFO     视频2线程run()完成True
+2023-12-29 16:12:48,047 root         INFO     开启程序失败!
+2023-12-29 16:12:48,048 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:18:04,231 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:18:04,231 root         INFO     日志级别 INFO
+2023-12-29 16:18:04,231 root         INFO     已注册的产品
+2023-12-29 16:18:04,410 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:18:04,410 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:18:07,919 root         INFO     进入首页
+2023-12-29 16:18:10,746 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 16:18:10,746 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 16:18:51,160 root         INFO     开始执行科目录入-科目选择
+2023-12-29 16:18:54,955 root         INFO     标准轨迹存储路径：test_data\admin\悬灸7\标准\悬灸7.csv
+2023-12-29 16:19:02,534 root         INFO     水平颜色：[69, 73]
+2023-12-29 16:19:04,101 root         INFO     垂直颜色：[69, 73]
+2023-12-29 16:19:42,572 root         INFO     科目信息
+        手法名称  手法描述   考试时长
+0     循经往返灸2   xun  47.00
+1        悬灸2   NaN  49.56
+2         悬灸   NaN  10.61
+3     悬灸test  twst    NaN
+4    悬灸test2     t    NaN
+5    悬灸test3   NaN  13.00
+6  循经往饭test2     x  18.10
+7        悬灸5     s    NaN
+8        悬灸6     6  20.72
+9        悬灸7     7    NaN
+2023-12-29 16:19:42,573 root         INFO     科目所在行号9
+2023-12-29 16:19:42,577 root         INFO     科目名称：悬灸7 时长：29.02
+2023-12-29 16:19:44,353 root         INFO     视频1线程run()完成True
+2023-12-29 16:19:44,353 root         INFO     视频2线程run()完成True
+2023-12-29 16:19:44,355 root         INFO     开启程序失败!
+2023-12-29 16:19:44,355 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:20:47,608 root         INFO     我是旧线程
+2023-12-29 16:20:53,306 root         INFO     水平颜色：[67, 71]
+2023-12-29 16:20:54,654 root         INFO     垂直颜色：[68, 72]
+2023-12-29 16:20:58,545 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:58,626 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:58,784 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:58,863 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:58,943 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,006 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,085 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,165 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,246 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,326 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,389 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,471 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,552 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,630 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,682 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 16:20:59,710 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,776 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,843 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 16:20:59,854 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:20:59,934 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:21:00,015 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 16:21:37,272 root         INFO     视频1线程run()完成True
+2023-12-29 16:21:37,273 root         INFO     视频2线程run()完成True
+2023-12-29 16:21:37,275 root         INFO     开启程序失败!
+2023-12-29 16:21:37,275 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:21:44,321 root         INFO     重叠上限：119
+2023-12-29 16:21:44,326 root         INFO     长度：119.0
+2023-12-29 16:21:44,335 root         INFO     重叠上限：119
+2023-12-29 16:21:44,340 root         INFO     长度：119.0
+2023-12-29 16:21:44,348 root         INFO     重叠上限：119
+2023-12-29 16:21:44,376 root         INFO     长度：119.0
+2023-12-29 16:21:44,401 root         INFO     重叠上限：119
+2023-12-29 16:21:44,407 root         INFO     长度：119.0
+2023-12-29 16:21:44,419 root         INFO     总距离误差最大值：13.0
+2023-12-29 16:22:00,968 root         INFO     重叠上限：119
+2023-12-29 16:22:00,979 root         INFO     长度：119.0
+2023-12-29 16:22:00,992 root         INFO     重叠上限：119
+2023-12-29 16:22:00,998 root         INFO     长度：119.0
+2023-12-29 16:22:01,016 root         INFO     重叠上限：119
+2023-12-29 16:22:01,021 root         INFO     长度：119.0
+2023-12-29 16:22:01,047 root         INFO     重叠上限：119
+2023-12-29 16:22:01,052 root         INFO     长度：119.0
+2023-12-29 16:22:01,058 root         INFO     总距离误差最大值：13.0
+2023-12-29 16:23:16,685 root         INFO     删除后剩余科目：['悬灸2', '悬灸', '悬灸test', '悬灸test2', '悬灸test3', '循经往饭test2', '悬灸5', '悬灸6', '悬灸7']
+2023-12-29 16:44:06,588 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:44:06,588 root         INFO     日志级别 INFO
+2023-12-29 16:44:06,588 root         INFO     已注册的产品
+2023-12-29 16:44:06,760 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:44:06,760 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:44:10,135 root         INFO     进入首页
+2023-12-29 16:44:11,600 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 16:44:11,601 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 16:44:19,858 root         INFO     水平颜色：[68, 72]
+2023-12-29 16:44:20,739 root         INFO     垂直颜色：[68, 72]
+2023-12-29 16:45:02,931 root         INFO     视频1线程run()完成True
+2023-12-29 16:45:02,932 root         INFO     视频2线程run()完成True
+2023-12-29 16:45:02,933 root         INFO     开启程序失败!
+2023-12-29 16:45:02,933 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 16:51:58,881 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 16:51:58,881 root         INFO     日志级别 INFO
+2023-12-29 16:51:58,881 root         INFO     已注册的产品
+2023-12-29 16:51:59,165 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 16:51:59,165 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 16:52:05,033 root         INFO     进入首页
+2023-12-29 17:08:06,794 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 17:08:06,794 root         INFO     日志级别 INFO
+2023-12-29 17:08:06,794 root         INFO     已注册的产品
+2023-12-29 17:08:07,101 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 17:08:07,101 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 17:08:10,960 root         INFO     进入首页
+2023-12-29 17:08:14,088 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 17:08:14,089 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 17:11:03,990 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 17:11:03,990 root         INFO     日志级别 INFO
+2023-12-29 17:11:03,990 root         INFO     已注册的产品
+2023-12-29 17:11:04,273 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 17:11:04,273 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 17:11:07,902 root         INFO     进入首页
+2023-12-29 17:11:23,167 root         INFO     重叠上限：119
+2023-12-29 17:11:23,178 root         INFO     长度：119.0
+2023-12-29 17:11:23,227 root         INFO     重叠上限：119
+2023-12-29 17:11:23,238 root         INFO     长度：119.0
+2023-12-29 17:11:23,276 root         INFO     重叠上限：119
+2023-12-29 17:11:23,286 root         INFO     长度：119.0
+2023-12-29 17:11:23,319 root         INFO     重叠上限：119
+2023-12-29 17:11:23,325 root         INFO     长度：119.0
+2023-12-29 17:11:23,337 root         INFO     总距离误差最大值：13.0
+2023-12-29 17:13:37,757 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 17:13:37,757 root         INFO     日志级别 INFO
+2023-12-29 17:13:37,757 root         INFO     已注册的产品
+2023-12-29 17:13:38,042 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 17:13:38,042 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 17:14:54,678 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-29 17:14:54,678 root         INFO     日志级别 INFO
+2023-12-29 17:14:54,678 root         INFO     已注册的产品
+2023-12-29 17:14:54,894 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-29 17:14:54,894 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-29 17:15:13,689 root         INFO     进入首页
+2023-12-29 17:17:04,712 root         INFO     摄像头信息：(0, '2K USB Camera')
+2023-12-29 17:17:04,713 root         INFO     摄像头信息：(2, '2K USB Camera')
+2023-12-29 17:17:54,113 root         INFO     重叠上限：119
+2023-12-29 17:17:54,118 root         INFO     长度：119.0
+2023-12-29 17:17:54,140 root         INFO     重叠上限：119
+2023-12-29 17:17:54,175 root         INFO     长度：119.0
+2023-12-29 17:17:54,201 root         INFO     重叠上限：119
+2023-12-29 17:17:54,207 root         INFO     长度：119.0
+2023-12-29 17:17:54,218 root         INFO     重叠上限：119
+2023-12-29 17:17:54,223 root         INFO     长度：119.0
+2023-12-29 17:17:54,231 root         INFO     总距离误差最大值：13.0
+2023-12-29 17:18:23,316 root         INFO     水平电子围栏宽:100 高:100
+2023-12-29 17:18:23,317 root         INFO     垂直电子围栏宽:100 高:100
+2023-12-29 17:18:29,431 root         INFO     水平颜色：[68, 72]
+2023-12-29 17:18:30,717 root         INFO     垂直颜色：[71, 75]
+2023-12-29 17:18:56,929 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:56,991 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,153 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,155 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,217 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,297 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,317 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,376 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,397 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,456 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,536 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,539 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,600 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,619 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,681 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,697 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,756 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,779 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,839 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,861 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,920 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:57,922 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:57,984 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,009 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,063 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,084 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,144 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,161 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,229 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,249 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,306 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,306 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,385 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,388 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,449 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,467 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,530 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,548 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,609 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,628 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,689 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,709 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,769 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,771 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,833 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,850 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,914 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:58,936 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:58,993 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,013 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,073 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,093 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,154 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,156 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,216 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,232 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,297 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,313 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,377 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,396 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,456 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,476 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,537 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,539 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,617 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,620 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,681 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,702 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,761 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,780 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,841 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,860 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:18:59,921 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:18:59,923 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,003 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,005 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,065 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,083 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,145 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,165 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,225 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,243 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,304 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,322 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,386 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,387 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,465 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,467 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,527 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,548 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,608 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,628 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,688 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,706 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,769 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,771 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,849 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,851 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,913 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:00,934 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:00,992 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,011 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,073 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,092 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,153 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,154 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,234 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,235 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,296 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,316 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,378 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,395 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,458 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,475 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,537 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,558 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,617 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,619 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,697 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,700 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,761 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,780 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,841 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,860 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:01,921 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:01,938 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,002 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,004 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,081 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,083 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,147 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,165 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,224 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,243 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,303 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,325 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,384 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,399 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,462 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,463 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,529 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,547 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,609 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,627 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,689 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,709 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,769 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,787 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,849 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,849 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,912 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:02,931 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:02,992 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,010 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,072 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,094 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,151 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,179 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,233 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,234 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,314 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,314 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,376 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,395 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,456 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,473 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,538 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,556 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,617 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,619 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,699 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,701 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,761 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,778 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,841 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,860 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:03,922 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:03,938 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,002 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,020 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,081 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,083 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,145 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,164 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,225 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,244 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,306 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,326 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,385 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,405 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,464 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,466 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,545 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,548 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,609 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,627 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,688 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,707 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,769 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,787 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,849 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,851 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,930 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:04,931 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:04,993 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,010 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,076 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,096 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,153 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,171 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,234 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,235 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,312 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,316 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,378 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,395 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,457 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,474 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,536 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,556 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,616 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,635 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,698 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,699 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,777 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,778 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,841 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,862 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:05,920 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:05,940 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,000 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,018 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,081 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,082 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,162 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,163 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,224 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,242 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,305 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,323 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,384 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,402 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,466 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,466 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,544 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,545 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,608 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,626 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,689 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,707 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,770 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,792 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,849 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,868 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,929 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:06,930 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:06,992 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,010 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,073 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,094 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,152 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,172 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,233 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,251 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,313 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,315 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,393 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,395 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,457 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,477 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,537 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,555 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,617 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,635 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,697 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,699 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,777 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,779 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,841 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,859 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:07,921 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:07,942 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,001 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,022 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,080 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,083 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,162 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,163 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,221 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,238 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,303 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,321 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,382 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,403 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,465 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,465 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,548 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,548 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,627 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,628 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,689 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,708 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,769 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,787 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,848 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,867 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:08,928 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:08,930 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,010 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,011 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,074 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,096 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,153 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,171 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,237 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,256 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,314 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,315 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,393 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,394 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,456 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,478 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,536 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,558 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,616 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,637 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,696 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,715 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,777 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,779 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,857 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,858 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:09,920 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:09,942 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,000 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,021 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,077 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,098 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,159 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,160 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,243 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,243 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,301 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,317 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,413 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,417 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,467 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,477 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,541 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,542 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,632 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,640 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,848 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,853 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,922 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,927 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:10,953 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:10,958 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,005 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,007 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:11,086 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,086 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:11,152 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:11,164 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,235 root         WARNING  水平画面中没有颜色区域！
+2023-12-29 17:19:11,252 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,332 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,395 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,485 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,556 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,629 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:11,715 root         WARNING  垂直画面中没有颜色区域！
+2023-12-29 17:19:12,994 root         INFO     视频1线程run()完成True
+2023-12-29 17:19:12,996 root         INFO     视频2线程run()完成True
+2023-12-29 17:19:12,997 root         INFO     开启程序失败!
+2023-12-29 17:19:12,998 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-12-29 17:19:22,973 root         INFO     重叠上限：119
+2023-12-29 17:19:22,980 root         INFO     长度：88.0
+2023-12-29 17:19:22,995 root         INFO     重叠上限：119
+2023-12-29 17:19:23,000 root         INFO     长度：88.0
+2023-12-29 17:19:23,041 root         INFO     重叠上限：119
+2023-12-29 17:19:23,047 root         INFO     长度：88.0
+2023-12-29 17:19:23,098 root         INFO     重叠上限：119
+2023-12-29 17:19:23,109 root         INFO     长度：88.0
+2023-12-29 17:19:23,121 root         INFO     总距离误差最大值：13.0

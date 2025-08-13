@@ -1,0 +1,199 @@
+2025-08-06 15:14:30,622 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:14:30,623 root         INFO     日志级别 INFO
+2025-08-06 15:14:30,789 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:14:30,790 root         INFO     已注册的产品
+2025-08-06 15:14:30,892 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:14:30,892 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:14:38,806 root         INFO     进入首页
+2025-08-06 15:14:39,204 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:14:39,204 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:14:49,589 root         INFO     水平颜色：[3, 7]
+2025-08-06 15:14:51,683 root         INFO     垂直颜色：[4, 8]
+2025-08-06 15:15:13,803 root         INFO     成功释放摄像头资源
+2025-08-06 15:15:13,806 root         INFO     视频1线程run()完成True
+2025-08-06 15:15:13,806 root         INFO     视频2线程run()完成True
+2025-08-06 15:15:13,807 root         INFO     开启程序失败!
+2025-08-06 15:15:13,807 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:17:06,451 root         INFO     我是旧线程
+2025-08-06 15:17:10,047 root         INFO     水平颜色：[1, 5]
+2025-08-06 15:17:12,019 root         INFO     垂直颜色：[6, 10]
+2025-08-06 15:17:31,679 root         INFO     成功释放摄像头资源
+2025-08-06 15:17:31,679 root         INFO     视频1线程run()完成True
+2025-08-06 15:17:31,679 root         INFO     视频2线程run()完成True
+2025-08-06 15:17:31,680 root         INFO     开启程序失败!
+2025-08-06 15:17:31,680 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:21:58,694 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:21:58,695 root         INFO     日志级别 INFO
+2025-08-06 15:21:58,839 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:21:58,839 root         INFO     已注册的产品
+2025-08-06 15:21:58,979 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:21:58,979 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:22:06,394 root         INFO     进入首页
+2025-08-06 15:22:06,804 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:22:06,804 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:22:14,424 root         INFO     水平颜色：[6, 10]
+2025-08-06 15:22:15,829 root         INFO     垂直颜色：[6, 10]
+2025-08-06 15:22:24,415 root         INFO     水平颜色：[4, 8]
+2025-08-06 15:22:25,471 root         INFO     水平颜色：[3, 7]
+2025-08-06 15:22:26,651 root         INFO     垂直颜色：[6, 10]
+2025-08-06 15:22:28,007 root         INFO     水平颜色：[3, 7]
+2025-08-06 15:22:47,406 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:22:47,406 root         INFO     日志级别 INFO
+2025-08-06 15:22:47,532 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:22:47,533 root         INFO     已注册的产品
+2025-08-06 15:22:47,600 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:22:47,600 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:22:53,636 root         INFO     进入首页
+2025-08-06 15:22:54,033 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:22:54,033 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:23:03,426 root         INFO     水平颜色：[5, 9]
+2025-08-06 15:23:14,863 root         INFO     垂直颜色：[5, 9]
+2025-08-06 15:26:19,448 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:26:19,448 root         INFO     日志级别 INFO
+2025-08-06 15:26:19,567 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:26:19,567 root         INFO     已注册的产品
+2025-08-06 15:26:19,664 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:26:19,665 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:26:25,245 root         INFO     进入首页
+2025-08-06 15:26:25,649 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:26:25,649 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:26:34,456 root         INFO     水平颜色：[2, 6]
+2025-08-06 15:26:37,528 root         INFO     垂直颜色：[5, 9]
+2025-08-06 15:26:59,765 root         INFO     成功释放摄像头资源
+2025-08-06 15:26:59,765 root         INFO     视频1线程run()完成True
+2025-08-06 15:26:59,765 root         INFO     视频2线程run()完成True
+2025-08-06 15:26:59,766 root         INFO     开启程序失败!
+2025-08-06 15:26:59,766 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:44:40,956 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:44:40,956 root         INFO     日志级别 INFO
+2025-08-06 15:44:41,083 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:44:41,083 root         INFO     已注册的产品
+2025-08-06 15:44:41,193 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:44:41,193 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:44:46,936 root         INFO     进入首页
+2025-08-06 15:44:47,344 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:44:47,344 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:45:08,220 root         INFO     水平颜色：[1, 5]
+2025-08-06 15:45:12,249 root         INFO     垂直颜色：[5, 9]
+2025-08-06 15:45:55,924 root         INFO     成功释放摄像头资源
+2025-08-06 15:45:55,925 root         INFO     视频1线程run()完成True
+2025-08-06 15:45:55,925 root         INFO     视频2线程run()完成True
+2025-08-06 15:45:55,926 root         INFO     开启程序失败!
+2025-08-06 15:45:55,926 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:49:09,814 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:49:09,814 root         INFO     日志级别 INFO
+2025-08-06 15:49:09,941 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:49:09,941 root         INFO     已注册的产品
+2025-08-06 15:49:10,044 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:49:10,044 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:49:16,848 root         INFO     进入首页
+2025-08-06 15:49:17,253 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:49:17,254 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:49:37,940 root         INFO     水平颜色：[4, 8]
+2025-08-06 15:49:39,855 root         INFO     垂直颜色：[5, 9]
+2025-08-06 15:49:41,931 root         INFO     水平颜色：[7, 11]
+2025-08-06 15:49:43,526 root         INFO     水平颜色：[4, 8]
+2025-08-06 15:50:10,121 root         INFO     成功释放摄像头资源
+2025-08-06 15:50:24,654 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:50:24,655 root         INFO     日志级别 INFO
+2025-08-06 15:50:24,778 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:50:24,778 root         INFO     已注册的产品
+2025-08-06 15:50:24,854 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:50:24,854 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:50:33,770 root         INFO     进入首页
+2025-08-06 15:50:34,176 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:50:34,176 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:50:44,413 root         INFO     开启程序失败!
+2025-08-06 15:50:44,413 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:50:48,856 root         INFO     水平颜色：[2, 6]
+2025-08-06 15:50:50,232 root         INFO     垂直颜色：[8, 12]
+2025-08-06 15:51:26,901 root         INFO     成功释放摄像头资源
+2025-08-06 15:51:26,901 root         INFO     视频1线程run()完成True
+2025-08-06 15:51:26,901 root         INFO     视频2线程run()完成True
+2025-08-06 15:51:26,902 root         INFO     开启程序失败!
+2025-08-06 15:51:26,902 root         INFO     [WinError 2] 系统找不到指定的文件。
+2025-08-06 15:51:26,907 root         INFO     我是旧线程
+2025-08-06 15:51:30,852 root         INFO     水平颜色：[5, 9]
+2025-08-06 15:51:32,135 root         INFO     垂直颜色：[5, 9]
+2025-08-06 15:51:37,426 root         INFO     垂直颜色：[73, 77]
+2025-08-06 15:51:37,558 root         WARNING  垂直画面中没有目标区域！
+2025-08-06 15:51:37,559 root         WARNING  垂直检测到的轮廓数量: 1, 选择的矩形信息（mid_x,mid_y,w,h）: (1159, 462, 8, 18)
+2025-08-06 15:51:37,559 root         WARNING  (下标, 面积, mid_x, mid_y, 与上一帧的距离)：
+2025-08-06 15:51:37,559 root         WARNING  垂直轮廓信息: (0, 107.5, 1159, 462, 499.5297788921097)
+2025-08-06 15:51:37,559 root         WARNING  -------------------
+2025-08-06 15:51:37,560 root         WARNING  垂直可能的目标区域信息: (0, 107.5, 1159, 462, 499.5297788921097)
+2025-08-06 15:51:37,654 root         WARNING  垂直画面中没有颜色区域！
+2025-08-06 15:51:37,750 root         WARNING  垂直画面中没有颜色区域！
+2025-08-06 15:51:37,846 root         WARNING  垂直画面中没有颜色区域！
+2025-08-06 15:51:38,054 root         WARNING  垂直画面中没有目标区域！
+2025-08-06 15:51:38,054 root         WARNING  垂直检测到的轮廓数量: 3, 选择的矩形信息（mid_x,mid_y,w,h）: (1164, 497, 9, 15)
+2025-08-06 15:51:38,054 root         WARNING  (下标, 面积, mid_x, mid_y, 与上一帧的距离)：
+2025-08-06 15:51:38,054 root         WARNING  垂直轮廓信息: (1, 45.5, 1160, 477, 12.041594578792296)
+2025-08-06 15:51:38,054 root         WARNING  垂直轮廓信息: (0, 60.0, 1155, 448, 17.46424919657298)
+2025-08-06 15:51:38,054 root         WARNING  垂直轮廓信息: (2, 89.5, 1164, 497, 32.38826948140329)
+2025-08-06 15:51:38,054 root         WARNING  -------------------
+2025-08-06 15:51:38,054 root         WARNING  垂直可能的目标区域信息: (1, 45.5, 1160, 477, 12.041594578792296)
+2025-08-06 15:51:38,054 root         WARNING  垂直可能的目标区域信息: (0, 60.0, 1155, 448, 17.46424919657298)
+2025-08-06 15:51:38,054 root         WARNING  垂直可能的目标区域信息: (2, 89.5, 1164, 497, 32.38826948140329)
+2025-08-06 15:51:38,150 root         WARNING  垂直画面中没有颜色区域！
+2025-08-06 15:51:38,246 root         WARNING  垂直画面中没有颜色区域！
+2025-08-06 15:51:38,453 root         WARNING  垂直画面中没有目标区域！
+2025-08-06 15:51:38,453 root         WARNING  垂直检测到的轮廓数量: 4, 选择的矩形信息（mid_x,mid_y,w,h）: (1156, 455, 8, 9)
+2025-08-06 15:51:38,453 root         WARNING  (下标, 面积, mid_x, mid_y, 与上一帧的距离)：
+2025-08-06 15:51:38,453 root         WARNING  垂直轮廓信息: (2, 51.0, 1156, 455, 21.37755832643195)
+2025-08-06 15:51:38,453 root         WARNING  垂直轮廓信息: (3, 20.0, 1163, 500, 24.186773244895647)
+2025-08-06 15:51:38,454 root         WARNING  垂直轮廓信息: (1, 66.5, 65, 426, 1096.1409580888765)
+2025-08-06 15:51:38,454 root         WARNING  垂直轮廓信息: (0, 35.0, 54, 459, 1106.1306432786319)
+2025-08-06 15:51:38,454 root         WARNING  -------------------
+2025-08-06 15:51:38,454 root         WARNING  垂直可能的目标区域信息: (2, 51.0, 1156, 455, 21.37755832643195)
+2025-08-06 15:51:38,454 root         WARNING  垂直可能的目标区域信息: (3, 20.0, 1163, 500, 24.186773244895647)
+2025-08-06 15:51:38,502 root         INFO     垂直颜色：[8, 12]
+2025-08-06 15:51:54,250 root         INFO     成功释放摄像头资源
+2025-08-06 15:54:38,562 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:54:38,562 root         INFO     日志级别 INFO
+2025-08-06 15:54:38,701 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:54:38,702 root         INFO     已注册的产品
+2025-08-06 15:54:38,860 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:54:38,861 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:54:45,293 root         INFO     进入首页
+2025-08-06 15:54:45,675 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:54:45,675 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:54:54,001 root         INFO     水平颜色：[6, 10]
+2025-08-06 15:54:55,473 root         INFO     垂直颜色：[4, 8]
+2025-08-06 15:56:00,650 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 15:56:00,650 root         INFO     日志级别 INFO
+2025-08-06 15:56:00,777 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 15:56:00,777 root         INFO     已注册的产品
+2025-08-06 15:56:00,858 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 15:56:00,859 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 15:56:09,457 root         INFO     进入首页
+2025-08-06 15:56:09,855 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 15:56:09,856 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 15:56:16,358 root         INFO     水平颜色：[5, 9]
+2025-08-06 15:56:18,258 root         INFO     垂直颜色：[4, 8]
+2025-08-06 15:56:34,699 root         INFO     成功释放摄像头资源
+2025-08-06 17:11:38,873 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 17:11:38,874 root         INFO     日志级别 INFO
+2025-08-06 17:11:39,030 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 17:11:39,033 root         INFO     已注册的产品
+2025-08-06 17:11:39,222 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 17:11:39,222 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 17:11:44,730 root         INFO     进入首页
+2025-08-06 17:11:45,181 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 17:11:45,181 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 17:28:36,778 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-08-06 17:28:36,778 root         INFO     日志级别 INFO
+2025-08-06 17:28:36,903 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-08-06 17:28:36,904 root         INFO     已注册的产品
+2025-08-06 17:28:37,003 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-08-06 17:28:37,003 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-08-06 17:28:43,282 root         INFO     进入首页
+2025-08-06 17:28:43,689 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-08-06 17:28:43,689 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-08-06 17:28:50,706 root         INFO     水平颜色：[5, 9]
+2025-08-06 17:28:52,261 root         INFO     垂直颜色：[4, 8]
+2025-08-06 17:29:24,965 root         INFO     成功释放摄像头资源
+2025-08-06 17:29:24,967 root         INFO     视频1线程run()完成True
+2025-08-06 17:29:24,967 root         INFO     视频2线程run()完成True
+2025-08-06 17:29:24,968 root         INFO     开启程序失败!
+2025-08-06 17:29:24,968 root         INFO     [WinError 2] 系统找不到指定的文件。

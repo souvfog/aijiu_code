@@ -1,0 +1,14 @@
+2025-07-02 20:54:45,560 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-07-02 20:54:45,562 root         INFO     日志级别 INFO
+2025-07-02 20:54:45,704 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-07-02 20:54:45,706 root         INFO     已注册的产品
+2025-07-02 20:54:45,779 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-02 20:54:45,780 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-07-02 20:54:55,984 root         INFO     进入首页
+2025-07-02 20:54:56,312 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-07-02 20:54:56,313 root         INFO     摄像头信息：(2, '4M HD Camera')
+2025-07-02 21:21:12,261 root         INFO     成功释放摄像头资源
+2025-07-02 21:21:12,261 root         INFO     视频1线程run()完成True
+2025-07-02 21:21:12,261 root         INFO     视频2线程run()完成True
+2025-07-02 21:21:12,262 root         INFO     开启程序失败!
+2025-07-02 21:21:12,262 root         INFO     [WinError 2] 系统找不到指定的文件。

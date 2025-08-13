@@ -1,0 +1,222 @@
+2024-08-10 09:06:37,438 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 09:06:37,440 root         INFO     日志级别 INFO
+2024-08-10 09:06:37,709 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 09:06:37,711 root         INFO     已注册的产品
+2024-08-10 09:06:38,351 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 09:06:38,352 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 09:06:49,237 root         INFO     进入首页
+2024-08-10 09:06:50,926 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 09:06:50,927 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 09:07:01,013 root         INFO     开始修改科目
+2024-08-10 09:10:11,923 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 09:10:11,924 root         INFO     日志级别 INFO
+2024-08-10 09:10:12,074 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 09:10:12,075 root         INFO     已注册的产品
+2024-08-10 09:10:12,202 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 09:10:12,202 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 09:10:20,613 root         INFO     进入首页
+2024-08-10 09:10:22,298 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 09:10:22,298 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 09:10:30,086 root         INFO     开始修改科目
+2024-08-10 09:11:30,495 root         INFO     开始修改科目
+2024-08-10 09:11:36,881 root         INFO     开始修改科目
+2024-08-10 09:12:03,378 root         INFO     开始修改科目
+2024-08-10 09:12:16,826 root         INFO     开始修改科目
+2024-08-10 09:20:28,090 root         INFO     水平颜色：[98, 102]
+2024-08-10 09:20:32,239 root         INFO     垂直颜色：[61, 65]
+2024-08-10 09:21:06,971 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 09:21:06,971 root         INFO     日志级别 INFO
+2024-08-10 09:21:07,118 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 09:21:07,118 root         INFO     已注册的产品
+2024-08-10 09:21:07,260 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 09:21:07,260 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 09:21:13,539 root         INFO     进入首页
+2024-08-10 09:21:14,818 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 09:21:14,818 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 09:21:21,139 root         INFO     水平颜色：[67, 71]
+2024-08-10 09:21:37,031 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 09:21:37,032 root         INFO     日志级别 INFO
+2024-08-10 09:21:37,155 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 09:21:37,155 root         INFO     已注册的产品
+2024-08-10 09:21:37,265 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 09:21:37,265 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 09:21:44,563 root         INFO     进入首页
+2024-08-10 09:21:45,748 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 09:21:45,749 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 09:21:51,767 root         INFO     水平颜色：[58, 62]
+2024-08-10 09:21:52,921 root         INFO     垂直颜色：[67, 71]
+2024-08-10 09:22:06,561 root         INFO     开始执行科目选择
+2024-08-10 09:22:18,406 root         INFO     标准轨迹存储路径：test_data\admin\悬灸8-10-9-22\标准\悬灸8-10-9-22.csv
+2024-08-10 09:22:18,420 root         INFO     科目信息
+          手法名称 手法描述   考试时长
+0           悬灸  NaN  13.44
+1          悬灸5  NaN   7.13
+2          悬灸6  6.0  20.72
+3  悬灸8-10-9-22  试了试    NaN
+2024-08-10 09:22:18,422 root         INFO     科目所在行号3
+2024-08-10 09:22:18,425 root         INFO     科目名称：悬灸8-10-9-22 时长：15.99
+2024-08-10 09:22:20,204 root         INFO     视频1线程run()完成True
+2024-08-10 09:22:20,204 root         INFO     视频2线程run()完成True
+2024-08-10 09:22:20,205 root         INFO     开启程序失败!
+2024-08-10 09:22:20,206 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-08-10 19:31:47,500 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 19:31:47,500 root         INFO     日志级别 INFO
+2024-08-10 19:31:47,754 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 19:31:47,755 root         INFO     已注册的产品
+2024-08-10 19:31:48,361 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 19:31:48,361 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 19:31:55,331 root         INFO     进入首页
+2024-08-10 19:32:10,007 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 19:32:10,007 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 19:32:29,054 root         INFO     开始修改科目
+2024-08-10 19:33:16,127 root         INFO     开始修改科目
+2024-08-10 19:33:50,405 root         INFO     水平颜色：[58, 62]
+2024-08-10 19:33:51,270 root         INFO     垂直颜色：[73, 77]
+2024-08-10 19:34:18,321 root         INFO     开始执行科目选择
+2024-08-10 19:34:36,883 root         INFO     标准轨迹存储路径：test_data\admin\悬灸测试8-10-19-34\标准\悬灸测试8-10-19-34.csv
+2024-08-10 19:34:36,895 root         INFO     科目信息
+             手法名称    手法描述   考试时长
+0              悬灸  标准悬灸手法  13.44
+1             悬灸5     NaN   7.13
+2             悬灸6     6.0  20.72
+3    悬灸8-10-19-32    再次尝试  15.99
+4  悬灸测试8-10-19-34      测试    NaN
+2024-08-10 19:34:36,897 root         INFO     科目所在行号4
+2024-08-10 19:34:36,900 root         INFO     科目名称：悬灸测试8-10-19-34 时长：36.1
+2024-08-10 19:34:38,685 root         INFO     视频1线程run()完成True
+2024-08-10 19:34:38,685 root         INFO     视频2线程run()完成True
+2024-08-10 19:34:38,686 root         INFO     开启程序失败!
+2024-08-10 19:34:38,686 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-08-10 21:09:32,629 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 21:09:32,629 root         INFO     日志级别 INFO
+2024-08-10 21:09:32,826 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 21:09:32,827 root         INFO     已注册的产品
+2024-08-10 21:09:33,031 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 21:09:33,031 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 21:09:39,731 root         INFO     进入首页
+2024-08-10 21:09:41,869 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 21:09:41,869 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 21:10:12,785 root         INFO     开始修改科目
+2024-08-10 21:11:42,080 root         INFO     开始修改科目
+2024-08-10 21:13:04,779 root         INFO     水平颜色：[57, 61]
+2024-08-10 21:13:05,797 root         INFO     垂直颜色：[64, 68]
+2024-08-10 21:13:20,221 root         INFO     开始执行科目选择
+2024-08-10 21:13:41,943 root         INFO     标准轨迹存储路径：test_data\admin\demo\标准\demo.csv
+2024-08-10 21:13:41,966 root         INFO     科目信息
+             手法名称  手法描述   考试时长
+0            测试悬灸  测试悬灸  13.44
+1             悬灸5   NaN   7.13
+2             悬灸6   6.0  20.72
+3    悬灸8-10-21-11    尝试  15.99
+4  悬灸测试8-10-19-34    测试  36.10
+5            demo   NaN    NaN
+2024-08-10 21:13:41,970 root         INFO     科目所在行号5
+2024-08-10 21:13:41,976 root         INFO     科目名称：demo 时长：25.85
+2024-08-10 21:13:43,773 root         INFO     视频1线程run()完成True
+2024-08-10 21:13:43,774 root         INFO     视频2线程run()完成True
+2024-08-10 21:13:43,775 root         INFO     开启程序失败!
+2024-08-10 21:13:43,775 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-08-10 21:32:07,322 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 21:32:07,322 root         INFO     日志级别 INFO
+2024-08-10 21:32:07,496 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 21:32:07,497 root         INFO     已注册的产品
+2024-08-10 21:32:07,658 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 21:32:07,660 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 21:32:14,642 root         INFO     进入首页
+2024-08-10 21:32:16,187 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 21:32:16,187 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 21:32:20,446 root         INFO     开始修改科目
+2024-08-10 21:32:29,587 root         INFO     开始修改科目
+2024-08-10 21:33:49,234 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 21:33:49,234 root         INFO     日志级别 INFO
+2024-08-10 21:33:49,386 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 21:33:49,387 root         INFO     已注册的产品
+2024-08-10 21:33:49,519 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 21:33:49,519 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 21:33:56,712 root         INFO     进入首页
+2024-08-10 21:33:58,457 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 21:33:58,457 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 21:34:07,953 root         INFO     水平颜色：[57, 61]
+2024-08-10 21:34:08,868 root         INFO     垂直颜色：[55, 59]
+2024-08-10 21:34:24,987 root         INFO     开始执行科目选择
+2024-08-10 21:34:39,167 root         INFO     标准轨迹存储路径：test_data\admin\8-10-21-34\标准\8-10-21-34.csv
+2024-08-10 21:34:39,178 root         INFO     科目信息
+             手法名称 手法描述   考试时长
+0              悬灸   测试  13.44
+1             悬灸5  NaN   7.13
+2             悬灸6  6.0  20.72
+3    悬灸8-10-21-11   尝试  15.99
+4  悬灸测试8-10-19-34   测试  36.10
+5            demo  NaN  25.85
+6      8-10-21-34   测试    NaN
+2024-08-10 21:34:39,180 root         INFO     科目所在行号6
+2024-08-10 21:34:39,182 root         INFO     科目名称：8-10-21-34 时长：18.99
+2024-08-10 21:34:40,964 root         INFO     视频1线程run()完成True
+2024-08-10 21:34:40,965 root         INFO     视频2线程run()完成True
+2024-08-10 21:34:40,966 root         INFO     开启程序失败!
+2024-08-10 21:34:40,966 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-08-10 21:39:21,037 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 21:39:21,038 root         INFO     日志级别 INFO
+2024-08-10 21:39:21,242 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 21:39:21,244 root         INFO     已注册的产品
+2024-08-10 21:39:21,541 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 21:39:21,541 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 21:39:29,119 root         INFO     进入首页
+2024-08-10 21:39:31,020 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 21:39:31,021 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 21:39:37,317 root         INFO     水平颜色：[58, 62]
+2024-08-10 21:39:40,666 root         INFO     垂直颜色：[54, 58]
+2024-08-10 21:39:55,472 root         INFO     开始执行科目选择
+2024-08-10 21:40:15,935 root         INFO     标准轨迹存储路径：test_data\admin\8-10-21-40\标准\8-10-21-40.csv
+2024-08-10 21:40:15,944 root         INFO     科目信息
+             手法名称 手法描述   考试时长
+0              悬灸   测试  13.44
+1             悬灸5  NaN   7.13
+2             悬灸6  6.0  20.72
+3    悬灸8-10-21-11   尝试  15.99
+4  悬灸测试8-10-19-34   测试  36.10
+5            demo  NaN  25.85
+6      8-10-21-34   测试  18.99
+7      8-10-21-40  NaN    NaN
+2024-08-10 21:40:15,945 root         INFO     科目所在行号7
+2024-08-10 21:40:15,949 root         INFO     科目名称：8-10-21-40 时长：25.3
+2024-08-10 21:40:17,718 root         INFO     视频1线程run()完成True
+2024-08-10 21:40:17,718 root         INFO     视频2线程run()完成True
+2024-08-10 21:40:17,720 root         INFO     开启程序失败!
+2024-08-10 21:40:17,720 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-08-10 22:05:36,513 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 22:05:36,515 root         INFO     日志级别 INFO
+2024-08-10 22:05:36,750 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 22:05:36,751 root         INFO     已注册的产品
+2024-08-10 22:05:37,354 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 22:05:37,354 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 22:05:44,587 root         INFO     进入首页
+2024-08-10 22:05:46,228 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 22:05:46,228 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 22:06:40,029 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 22:06:40,029 root         INFO     日志级别 INFO
+2024-08-10 22:06:40,165 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 22:06:40,165 root         INFO     已注册的产品
+2024-08-10 22:06:40,312 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 22:06:40,313 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 22:06:46,720 root         INFO     进入首页
+2024-08-10 22:06:48,387 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 22:06:48,387 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 22:07:57,612 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 22:07:57,612 root         INFO     日志级别 INFO
+2024-08-10 22:07:57,764 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 22:07:57,765 root         INFO     已注册的产品
+2024-08-10 22:07:57,921 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 22:07:57,923 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 22:08:04,701 root         INFO     进入首页
+2024-08-10 22:08:09,467 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 22:08:09,467 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-08-10 22:09:24,393 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-08-10 22:09:24,394 root         INFO     日志级别 INFO
+2024-08-10 22:09:24,529 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-08-10 22:09:24,530 root         INFO     已注册的产品
+2024-08-10 22:09:24,652 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-08-10 22:09:24,652 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-08-10 22:09:32,093 root         INFO     进入首页
+2024-08-10 22:09:34,099 root         INFO     摄像头信息：(0, '2K USB Camera')
+2024-08-10 22:09:34,099 root         INFO     摄像头信息：(2, '2K USB Camera')

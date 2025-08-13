@@ -1,0 +1,639 @@
+2023-08-24 20:09:47,844 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 20:09:47,846 root         INFO     日志级别 INFO
+2023-08-24 20:09:47,856 root         INFO     已注册的产品
+2023-08-24 20:09:48,224 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 20:09:48,225 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 20:09:53,092 root         INFO     进入首页
+2023-08-24 20:11:46,183 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 20:11:46,183 root         INFO     日志级别 INFO
+2023-08-24 20:11:46,185 root         INFO     已注册的产品
+2023-08-24 20:11:46,408 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 20:11:46,410 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 20:11:52,533 root         INFO     进入首页
+2023-08-24 20:11:56,749 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 20:11:56,750 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 20:11:59,258 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:11:59,258 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:12:26,577 root         INFO     水平颜色：[13, 17]
+2023-08-24 20:12:27,771 root         INFO     垂直颜色：[20, 24]
+2023-08-24 20:12:51,797 root         INFO     视频1线程run()完成True
+2023-08-24 20:12:51,800 root         INFO     视频2线程run()完成True
+2023-08-24 20:12:51,801 root         INFO     开启程序失败!
+2023-08-24 20:12:51,802 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 20:13:22,482 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:13:22,482 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:13:22,483 root         INFO     我是旧线程
+2023-08-24 20:13:31,167 root         INFO     水平颜色：[11, 15]
+2023-08-24 20:13:31,421 root         INFO     垂直颜色：[88, 92]
+2023-08-24 20:13:31,527 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:31,623 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:31,731 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:31,837 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:32,033 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:32,822 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:35,816 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:36,024 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:36,217 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:36,422 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:36,919 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:37,613 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:37,816 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:38,007 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:38,412 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:38,505 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,018 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,210 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,305 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,424 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,520 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,818 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:39,912 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:40,008 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:40,501 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:40,806 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:40,906 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:41,398 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:42,903 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:43,902 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:44,107 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:45,592 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:45,686 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:45,800 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:46,200 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:46,987 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:47,291 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:47,392 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:47,782 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:48,790 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:48,888 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:49,286 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:50,377 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,338 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,437 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,548 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,643 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,738 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,836 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:52,946 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,042 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,139 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,234 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,344 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,440 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,540 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,638 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,730 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,845 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:53,938 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,034 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,130 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,242 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,339 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,434 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,529 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,642 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,742 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:54,838 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,041 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,138 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,236 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,332 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,427 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,539 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,636 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,730 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:55,942 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,034 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,131 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,224 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,337 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,434 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,531 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,630 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,741 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,836 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:56,930 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,025 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,122 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,233 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,329 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,425 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,521 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,633 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,730 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,825 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:57,922 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,033 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,128 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,227 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,321 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,437 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,534 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,625 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,722 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,820 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:58,933 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,029 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,125 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,218 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,331 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,429 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,525 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,621 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,732 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:13:59,827 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,027 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,227 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,323 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,417 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,513 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,628 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,726 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,819 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:00,915 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,027 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,123 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,222 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,429 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,523 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,618 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,717 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,825 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:01,921 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,113 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,209 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,322 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,418 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,517 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,611 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,721 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,817 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:02,915 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,121 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,222 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,315 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,410 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,524 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,621 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,717 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,811 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:03,907 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,019 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,114 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,210 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,308 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,421 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,515 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,610 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,709 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,821 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:04,917 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,012 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,106 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,218 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,315 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,410 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,505 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,602 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,714 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,813 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:05,909 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,004 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,114 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,213 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,306 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,405 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,518 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,613 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,711 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,801 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:06,914 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,012 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,110 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,206 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,300 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,412 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,506 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,605 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,702 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,810 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:07,907 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,001 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,098 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,212 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,308 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,405 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,501 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,612 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,706 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,802 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,898 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:08,998 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,110 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,203 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,299 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,397 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,508 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,607 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,701 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,794 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:09,906 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,004 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,102 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,196 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,307 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,402 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,498 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,595 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,689 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,801 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,899 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:10,993 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,093 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,204 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,301 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,393 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,490 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,603 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,698 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,795 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:11,890 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 20:14:13,323 root         INFO     视频1线程run()完成True
+2023-08-24 20:14:13,323 root         INFO     视频2线程run()完成True
+2023-08-24 20:14:13,325 root         INFO     开启程序失败!
+2023-08-24 20:14:13,325 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 20:15:23,050 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:15:23,050 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:15:23,050 root         INFO     我是旧线程
+2023-08-24 20:15:34,962 root         INFO     水平颜色：[20, 24]
+2023-08-24 20:15:39,711 root         INFO     垂直颜色：[20, 24]
+2023-08-24 20:19:31,955 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 20:19:31,955 root         INFO     日志级别 INFO
+2023-08-24 20:19:31,955 root         INFO     已注册的产品
+2023-08-24 20:19:32,190 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 20:19:32,190 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 20:19:35,891 root         INFO     进入首页
+2023-08-24 20:19:40,389 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 20:19:40,390 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 20:19:44,419 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:19:44,419 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:20:12,289 root         INFO     水平颜色：[17, 21]
+2023-08-24 20:20:13,385 root         INFO     垂直颜色：[113, 117]
+2023-08-24 20:20:31,708 root         INFO     视频1线程run()完成True
+2023-08-24 20:20:31,708 root         INFO     视频2线程run()完成True
+2023-08-24 20:20:31,713 root         INFO     开启程序失败!
+2023-08-24 20:20:31,714 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 20:20:35,580 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:20:35,580 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:20:35,580 root         INFO     我是旧线程
+2023-08-24 20:20:41,075 root         INFO     水平颜色：[14, 18]
+2023-08-24 20:20:42,126 root         INFO     垂直颜色：[115, 119]
+2023-08-24 20:21:00,513 root         INFO     视频1线程run()完成True
+2023-08-24 20:21:00,514 root         INFO     视频2线程run()完成True
+2023-08-24 20:21:00,518 root         INFO     开启程序失败!
+2023-08-24 20:21:00,519 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 20:21:07,730 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 20:21:07,731 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 20:21:07,731 root         INFO     我是旧线程
+2023-08-24 20:21:13,564 root         INFO     水平颜色：[15, 19]
+2023-08-24 20:21:14,674 root         INFO     垂直颜色：[113, 117]
+2023-08-24 20:21:40,469 root         INFO     视频1线程run()完成True
+2023-08-24 20:21:40,470 root         INFO     视频2线程run()完成True
+2023-08-24 20:21:40,472 root         INFO     开启程序失败!
+2023-08-24 20:21:40,472 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:26:43,437 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 21:26:43,437 root         INFO     日志级别 INFO
+2023-08-24 21:26:43,437 root         INFO     已注册的产品
+2023-08-24 21:26:43,625 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 21:26:43,625 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 21:26:48,034 root         INFO     进入首页
+2023-08-24 21:39:04,049 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 21:39:04,049 root         INFO     日志级别 INFO
+2023-08-24 21:39:04,049 root         INFO     已注册的产品
+2023-08-24 21:39:04,256 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 21:39:04,256 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 21:39:07,958 root         INFO     进入首页
+2023-08-24 21:39:10,948 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 21:39:10,949 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 21:39:12,145 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 21:39:12,145 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 21:39:22,048 root         INFO     水平颜色：[12, 16]
+2023-08-24 21:39:23,144 root         INFO     垂直颜色：[112, 116]
+2023-08-24 21:39:42,985 root         INFO     视频1线程run()完成True
+2023-08-24 21:39:42,985 root         INFO     视频2线程run()完成True
+2023-08-24 21:39:42,988 root         INFO     开启程序失败!
+2023-08-24 21:39:42,988 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:39:44,937 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 21:39:44,938 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 21:39:44,938 root         INFO     我是旧线程
+2023-08-24 21:39:49,956 root         INFO     水平颜色：[12, 16]
+2023-08-24 21:39:51,275 root         INFO     垂直颜色：[116, 120]
+2023-08-24 21:40:15,302 root         INFO     视频1线程run()完成True
+2023-08-24 21:40:15,304 root         INFO     视频2线程run()完成True
+2023-08-24 21:40:15,308 root         INFO     开启程序失败!
+2023-08-24 21:40:15,309 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:40:17,056 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 21:40:17,056 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 21:40:17,057 root         INFO     我是旧线程
+2023-08-24 21:40:32,372 root         INFO     水平颜色：[13, 17]
+2023-08-24 21:40:33,391 root         INFO     垂直颜色：[112, 116]
+2023-08-24 21:40:58,035 root         INFO     视频1线程run()完成True
+2023-08-24 21:40:58,036 root         INFO     视频2线程run()完成True
+2023-08-24 21:40:58,039 root         INFO     开启程序失败!
+2023-08-24 21:40:58,040 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:44:50,593 root         INFO     开始执行科目录入-科目选择
+2023-08-24 21:44:53,644 root         INFO     标准轨迹存储路径：test_data\admin\悬灸2\标准\悬灸2.csv
+2023-08-24 21:45:03,526 root         INFO     水平颜色：[14, 18]
+2023-08-24 21:45:03,528 root         INFO     垂直颜色：[14, 18]
+2023-08-24 21:46:10,374 root         INFO     科目信息
+     手法名称 手法描述   考试时长
+0      悬灸  NaN   9.29
+1   循经往返灸    寻  16.56
+2  循经往返灸2  xun  47.00
+3     悬灸2  NaN    NaN
+2023-08-24 21:46:10,377 root         INFO     科目所在行号3
+2023-08-24 21:46:10,384 root         INFO     科目名称：悬灸2 时长：49.56
+2023-08-24 21:46:12,347 root         INFO     视频1线程run()完成True
+2023-08-24 21:46:12,348 root         INFO     视频2线程run()完成True
+2023-08-24 21:46:12,351 root         INFO     开启程序失败!
+2023-08-24 21:46:12,352 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:46:14,304 root         INFO     我是旧线程
+2023-08-24 21:46:18,568 root         INFO     水平颜色：[14, 18]
+2023-08-24 21:46:19,870 root         INFO     垂直颜色：[114, 118]
+2023-08-24 21:46:43,857 root         INFO     视频1线程run()完成True
+2023-08-24 21:46:43,858 root         INFO     视频2线程run()完成True
+2023-08-24 21:46:43,860 root         INFO     开启程序失败!
+2023-08-24 21:46:43,860 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:46:48,273 root         INFO     我是旧线程
+2023-08-24 21:46:52,618 root         INFO     水平颜色：[13, 17]
+2023-08-24 21:46:53,601 root         INFO     垂直颜色：[121, 125]
+2023-08-24 21:47:21,030 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:21,223 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:21,321 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:21,431 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:21,622 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:21,926 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:22,019 root         WARNING  垂直画面中没有颜色区域！
+2023-08-24 21:47:57,068 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,069 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,069 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,069 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,070 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,070 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,070 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,071 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,071 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,071 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,072 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,072 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,072 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,072 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,073 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,073 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,073 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,074 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,074 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,074 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,075 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,075 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,075 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,075 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,076 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,076 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,076 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,076 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,077 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,077 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,077 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,078 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,078 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,078 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,079 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,079 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,079 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,079 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,080 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,080 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,080 root         INFO     垂直数据缺失！
+2023-08-24 21:47:57,081 root         INFO     垂直数据缺失！
+2023-08-24 21:47:59,126 root         INFO     视频1线程run()完成True
+2023-08-24 21:47:59,126 root         INFO     视频2线程run()完成True
+2023-08-24 21:47:59,129 root         INFO     开启程序失败!
+2023-08-24 21:47:59,130 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 21:48:39,430 root         INFO     重叠上限：131
+2023-08-24 21:48:39,436 root         INFO     长度：131.0
+2023-08-24 21:48:39,462 root         INFO     重叠上限：131
+2023-08-24 21:48:39,470 root         INFO     长度：131.0
+2023-08-24 21:48:39,560 root         INFO     重叠上限：131
+2023-08-24 21:48:39,571 root         INFO     长度：131.0
+2023-08-24 21:48:39,646 root         INFO     重叠上限：131
+2023-08-24 21:48:39,658 root         INFO     长度：131.0
+2023-08-24 21:48:39,669 root         INFO     总距离误差最大值：4.0
+2023-08-24 21:49:08,720 root         INFO     我是旧线程
+2023-08-24 21:49:21,775 root         INFO     水平颜色：[17, 21]
+2023-08-24 21:49:24,193 root         INFO     垂直颜色：[111, 115]
+2023-08-24 21:59:59,538 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 21:59:59,538 root         INFO     日志级别 INFO
+2023-08-24 21:59:59,538 root         INFO     已注册的产品
+2023-08-24 21:59:59,724 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 21:59:59,724 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:00:03,915 root         INFO     进入首页
+2023-08-24 22:00:06,869 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:00:06,870 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:00:14,943 root         INFO     视频1线程run()完成True
+2023-08-24 22:00:14,945 root         INFO     视频2线程run()完成True
+2023-08-24 22:00:14,947 root         INFO     开启程序失败!
+2023-08-24 22:00:14,947 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:00:20,321 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:00:20,322 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:00:25,726 root         INFO     视频1线程run()完成True
+2023-08-24 22:00:25,727 root         INFO     视频2线程run()完成True
+2023-08-24 22:00:25,728 root         INFO     开启程序失败!
+2023-08-24 22:00:25,729 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:00:29,905 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:00:29,906 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:00:29,906 root         INFO     我是旧线程
+2023-08-24 22:00:37,499 root         INFO     水平颜色：[15, 19]
+2023-08-24 22:00:38,896 root         INFO     垂直颜色：[117, 121]
+2023-08-24 22:01:07,909 root         INFO     视频1线程run()完成True
+2023-08-24 22:01:07,910 root         INFO     视频2线程run()完成True
+2023-08-24 22:01:07,912 root         INFO     开启程序失败!
+2023-08-24 22:01:07,913 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:01:09,529 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:01:09,530 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:01:09,530 root         INFO     我是旧线程
+2023-08-24 22:01:29,088 root         INFO     视频1线程run()完成True
+2023-08-24 22:01:29,089 root         INFO     视频2线程run()完成True
+2023-08-24 22:01:29,091 root         INFO     开启程序失败!
+2023-08-24 22:01:29,091 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:01:29,945 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:01:29,946 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:01:29,946 root         INFO     我是旧线程
+2023-08-24 22:01:42,923 root         INFO     视频1线程run()完成True
+2023-08-24 22:01:42,925 root         INFO     视频2线程run()完成True
+2023-08-24 22:01:42,928 root         INFO     开启程序失败!
+2023-08-24 22:01:42,929 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:01:44,730 root         INFO     我是旧线程
+2023-08-24 22:01:53,519 root         INFO     水平颜色：[13, 17]
+2023-08-24 22:01:54,546 root         INFO     垂直颜色：[113, 117]
+2023-08-24 22:02:22,919 root         INFO     视频1线程run()完成True
+2023-08-24 22:02:22,920 root         INFO     视频2线程run()完成True
+2023-08-24 22:02:22,924 root         INFO     开启程序失败!
+2023-08-24 22:02:22,924 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:02:57,235 root         INFO     重叠上限：25
+2023-08-24 22:02:57,241 root         INFO     长度：25.0
+2023-08-24 22:02:57,284 root         INFO     重叠上限：25
+2023-08-24 22:02:57,290 root         INFO     长度：25.0
+2023-08-24 22:02:57,352 root         INFO     重叠上限：25
+2023-08-24 22:02:57,365 root         INFO     长度：25.0
+2023-08-24 22:02:57,430 root         INFO     重叠上限：25
+2023-08-24 22:02:57,436 root         INFO     长度：25.0
+2023-08-24 22:02:57,447 root         INFO     总距离误差最大值：4.0
+2023-08-24 22:03:04,209 root         INFO     我是旧线程
+2023-08-24 22:03:10,658 root         INFO     水平颜色：[16, 20]
+2023-08-24 22:03:11,613 root         INFO     垂直颜色：[114, 118]
+2023-08-24 22:03:36,957 root         INFO     视频1线程run()完成True
+2023-08-24 22:03:36,957 root         INFO     视频2线程run()完成True
+2023-08-24 22:03:36,959 root         INFO     开启程序失败!
+2023-08-24 22:03:36,960 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:16:00,529 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:16:00,529 root         INFO     日志级别 INFO
+2023-08-24 22:16:00,529 root         INFO     已注册的产品
+2023-08-24 22:16:00,728 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:16:00,728 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:16:07,077 root         INFO     进入首页
+2023-08-24 22:16:13,995 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:16:13,996 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:24:47,544 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:24:47,553 root         INFO     日志级别 INFO
+2023-08-24 22:24:47,553 root         INFO     已注册的产品
+2023-08-24 22:24:47,744 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:24:47,744 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:24:51,364 root         INFO     进入首页
+2023-08-24 22:24:54,212 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:24:54,213 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:26:28,697 root         INFO     水平颜色：[15, 19]
+2023-08-24 22:26:29,831 root         INFO     垂直颜色：[114, 118]
+2023-08-24 22:45:03,475 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:45:03,475 root         INFO     日志级别 INFO
+2023-08-24 22:45:03,475 root         INFO     已注册的产品
+2023-08-24 22:45:03,694 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:45:03,694 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:45:08,284 root         INFO     进入首页
+2023-08-24 22:45:12,419 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:45:12,420 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:45:14,312 root         INFO     开启程序失败!
+2023-08-24 22:45:14,312 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:45:38,680 root         INFO     水平颜色：[14, 18]
+2023-08-24 22:45:39,622 root         INFO     垂直颜色：[4, 8]
+2023-08-24 22:45:53,533 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:45:53,533 root         INFO     日志级别 INFO
+2023-08-24 22:45:53,533 root         INFO     已注册的产品
+2023-08-24 22:45:53,724 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:45:53,724 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:45:58,237 root         INFO     进入首页
+2023-08-24 22:46:01,075 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:46:01,076 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:46:02,674 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:46:02,674 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:46:18,960 root         INFO     水平颜色：[103, 107]
+2023-08-24 22:46:20,242 root         INFO     垂直颜色：[169, 173]
+2023-08-24 22:46:55,955 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:46:55,955 root         INFO     日志级别 INFO
+2023-08-24 22:46:55,955 root         INFO     已注册的产品
+2023-08-24 22:46:56,174 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:46:56,181 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:47:00,474 root         INFO     进入首页
+2023-08-24 22:47:03,013 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:47:03,014 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:47:03,905 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:47:03,906 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:48:11,598 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:48:11,598 root         INFO     日志级别 INFO
+2023-08-24 22:48:11,598 root         INFO     已注册的产品
+2023-08-24 22:48:11,793 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:48:11,793 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:48:15,734 root         INFO     进入首页
+2023-08-24 22:48:18,035 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:48:18,036 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:48:26,462 root         INFO     水平颜色：[17, 21]
+2023-08-24 22:48:27,233 root         INFO     垂直颜色：[120, 124]
+2023-08-24 22:48:37,689 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:48:37,689 root         INFO     日志级别 INFO
+2023-08-24 22:48:37,689 root         INFO     已注册的产品
+2023-08-24 22:48:37,834 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:48:37,834 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:48:45,010 root         INFO     进入首页
+2023-08-24 22:48:46,387 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:48:46,388 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:48:51,126 root         INFO     水平颜色：[16, 20]
+2023-08-24 22:48:51,998 root         INFO     垂直颜色：[111, 115]
+2023-08-24 22:49:05,351 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:49:05,351 root         INFO     日志级别 INFO
+2023-08-24 22:49:05,351 root         INFO     已注册的产品
+2023-08-24 22:49:05,524 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:49:05,524 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:49:10,124 root         INFO     进入首页
+2023-08-24 22:49:12,394 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:49:12,394 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:49:18,502 root         INFO     水平颜色：[14, 18]
+2023-08-24 22:49:19,479 root         INFO     垂直颜色：[119, 123]
+2023-08-24 22:49:34,807 root         INFO     视频1线程run()完成True
+2023-08-24 22:49:34,808 root         INFO     视频2线程run()完成True
+2023-08-24 22:49:34,811 root         INFO     开启程序失败!
+2023-08-24 22:49:34,811 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:00,213 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-24 22:54:00,213 root         INFO     日志级别 INFO
+2023-08-24 22:54:00,216 root         INFO     已注册的产品
+2023-08-24 22:54:00,414 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-24 22:54:00,414 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-24 22:54:03,703 root         INFO     进入首页
+2023-08-24 22:54:06,486 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-24 22:54:06,487 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-24 22:54:13,916 root         INFO     视频1线程run()完成True
+2023-08-24 22:54:13,916 root         INFO     视频2线程run()完成True
+2023-08-24 22:54:13,919 root         INFO     开启程序失败!
+2023-08-24 22:54:13,919 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:16,075 root         INFO     我是旧线程
+2023-08-24 22:54:20,874 root         INFO     视频1线程run()完成True
+2023-08-24 22:54:20,875 root         INFO     视频2线程run()完成True
+2023-08-24 22:54:20,877 root         INFO     开启程序失败!
+2023-08-24 22:54:20,877 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:21,964 root         INFO     我是旧线程
+2023-08-24 22:54:29,232 root         INFO     水平颜色：[16, 20]
+2023-08-24 22:54:30,600 root         INFO     垂直颜色：[113, 117]
+2023-08-24 22:54:35,436 root         INFO     视频1线程run()完成True
+2023-08-24 22:54:35,437 root         INFO     视频2线程run()完成True
+2023-08-24 22:54:35,439 root         INFO     开启程序失败!
+2023-08-24 22:54:35,439 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:40,272 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:54:40,272 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:54:44,657 root         INFO     视频1线程run()完成True
+2023-08-24 22:54:44,657 root         INFO     视频2线程run()完成True
+2023-08-24 22:54:44,662 root         INFO     开启程序失败!
+2023-08-24 22:54:44,663 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:46,120 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:54:46,120 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:54:46,121 root         INFO     我是旧线程
+2023-08-24 22:54:49,261 root         INFO     水平颜色：[16, 20]
+2023-08-24 22:54:50,262 root         INFO     垂直颜色：[113, 117]
+2023-08-24 22:54:53,601 root         INFO     视频1线程run()完成True
+2023-08-24 22:54:53,602 root         INFO     视频2线程run()完成True
+2023-08-24 22:54:53,604 root         INFO     开启程序失败!
+2023-08-24 22:54:53,604 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:54:58,177 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:54:58,177 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:54:58,178 root         INFO     我是旧线程
+2023-08-24 22:55:01,200 root         INFO     水平颜色：[14, 18]
+2023-08-24 22:55:02,482 root         INFO     垂直颜色：[114, 118]
+2023-08-24 22:55:10,582 root         INFO     视频1线程run()完成True
+2023-08-24 22:55:10,583 root         INFO     视频2线程run()完成True
+2023-08-24 22:55:10,585 root         INFO     开启程序失败!
+2023-08-24 22:55:10,586 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-24 22:55:12,716 root         INFO     水平电子围栏宽:100 高:100
+2023-08-24 22:55:12,716 root         INFO     垂直电子围栏宽:100 高:100
+2023-08-24 22:55:12,717 root         INFO     我是旧线程
+2023-08-24 22:55:17,202 root         INFO     视频1线程run()完成True
+2023-08-24 22:55:17,202 root         INFO     视频2线程run()完成True
+2023-08-24 22:55:17,204 root         INFO     开启程序失败!
+2023-08-24 22:55:17,206 root         INFO     [WinError 2] 系统找不到指定的文件。

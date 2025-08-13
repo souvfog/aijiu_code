@@ -1,0 +1,17 @@
+2023-12-05 19:28:15,224 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-12-05 19:28:15,226 root         INFO     日志级别 INFO
+2023-12-05 19:28:15,229 root         INFO     已注册的产品
+2023-12-05 19:28:16,331 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-12-05 19:28:16,332 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-12-05 19:28:23,789 root         INFO     进入首页
+2023-12-05 19:28:29,858 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:28:42,560 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:28:46,321 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:28:55,922 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:32:42,978 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:33:02,442 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:38:17,794 root         INFO     删除后剩余科目：['循经往返灸2', '悬灸2', '悬灸']
+2023-12-05 19:51:02,323 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:51:06,075 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 19:55:35,643 root         INFO     摄像头信息：(0, 'Integrated Webcam')
+2023-12-05 20:05:19,035 root         INFO     摄像头信息：(0, 'Integrated Webcam')

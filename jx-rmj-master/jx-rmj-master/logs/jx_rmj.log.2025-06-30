@@ -1,0 +1,18 @@
+2025-06-30 09:45:19,132 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-06-30 09:45:19,133 root         INFO     日志级别 INFO
+2025-06-30 09:45:19,266 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-06-30 09:45:19,266 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-06-30 09:45:19,974 root         INFO     进入首页
+2025-06-30 09:45:24,849 root         INFO     进入首页
+2025-06-30 09:47:18,629 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-06-30 09:47:18,629 root         INFO     日志级别 INFO
+2025-06-30 09:47:18,743 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-06-30 09:47:18,743 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-06-30 09:47:19,415 root         INFO     进入首页
+2025-06-30 09:47:21,074 root         INFO     进入首页
+2025-06-30 09:47:36,080 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-06-30 09:47:36,080 root         INFO     日志级别 INFO
+2025-06-30 09:47:36,157 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-06-30 09:47:36,157 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-06-30 09:47:36,585 root         INFO     进入首页
+2025-06-30 09:47:38,083 root         INFO     进入首页

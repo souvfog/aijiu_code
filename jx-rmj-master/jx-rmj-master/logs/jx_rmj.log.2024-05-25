@@ -1,0 +1,69 @@
+2024-05-25 14:08:31,869 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:08:31,871 root         INFO     日志级别 INFO
+2024-05-25 14:08:32,043 root         INFO     已注册的产品
+2024-05-25 14:08:41,289 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:08:41,289 root         INFO     日志级别 INFO
+2024-05-25 14:08:41,343 root         INFO     已注册的产品
+2024-05-25 14:08:51,003 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:08:51,003 root         INFO     日志级别 INFO
+2024-05-25 14:08:51,063 root         INFO     已注册的产品
+2024-05-25 14:09:04,099 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:09:04,099 root         INFO     日志级别 INFO
+2024-05-25 14:09:04,155 root         INFO     已注册的产品
+2024-05-25 14:10:00,766 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:10:00,766 root         INFO     日志级别 INFO
+2024-05-25 14:10:00,821 root         INFO     已注册的产品
+2024-05-25 14:11:00,523 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:11:00,524 root         INFO     日志级别 INFO
+2024-05-25 14:11:00,643 root         INFO     已注册的产品
+2024-05-25 14:11:31,864 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:11:31,864 root         INFO     日志级别 INFO
+2024-05-25 14:11:31,922 root         INFO     已注册的产品
+2024-05-25 14:14:23,290 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 14:14:23,290 root         INFO     日志级别 INFO
+2024-05-25 14:14:23,497 root         INFO     已注册的产品
+2024-05-25 14:14:24,337 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-25 14:14:24,337 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-05-25 14:16:40,742 root         INFO     进入首页
+2024-05-25 15:17:26,196 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 15:17:26,196 root         INFO     日志级别 INFO
+2024-05-25 15:17:26,336 root         INFO     已注册的产品
+2024-05-25 15:17:26,832 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-25 15:17:26,832 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-05-25 15:17:34,887 root         INFO     进入首页
+2024-05-25 18:37:35,947 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-25 18:37:35,952 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-25 18:37:35,953 root         INFO     水平电子围栏宽:100 高:100
+2024-05-25 18:37:35,953 root         INFO     垂直电子围栏宽:100 高:100
+2024-05-25 18:41:23,412 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 18:41:23,412 root         INFO     日志级别 INFO
+2024-05-25 18:41:23,525 root         INFO     已注册的产品
+2024-05-25 18:41:23,694 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-25 18:41:23,694 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-05-25 18:41:30,870 root         INFO     进入首页
+2024-05-25 18:41:37,979 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-25 18:41:37,979 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-25 18:43:07,720 root         INFO     重叠上限：36
+2024-05-25 18:43:07,731 root         INFO     长度：36.0
+2024-05-25 18:43:07,782 root         INFO     重叠上限：36
+2024-05-25 18:43:07,793 root         INFO     长度：36.0
+2024-05-25 18:43:07,827 root         INFO     重叠上限：36
+2024-05-25 18:43:07,838 root         INFO     长度：36.0
+2024-05-25 18:43:36,604 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 18:43:36,605 root         INFO     日志级别 INFO
+2024-05-25 18:43:36,683 root         INFO     已注册的产品
+2024-05-25 18:43:36,853 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-25 18:43:36,853 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-05-25 18:43:44,126 root         INFO     进入首页
+2024-05-25 18:43:56,017 root         INFO     重叠上限：36
+2024-05-25 18:43:56,023 root         INFO     长度：36.0
+2024-05-25 18:43:56,056 root         INFO     重叠上限：36
+2024-05-25 18:43:56,056 root         INFO     长度：36.0
+2024-05-25 18:43:56,071 root         INFO     重叠上限：36
+2024-05-25 18:43:56,078 root         INFO     长度：36.0
+2024-05-25 18:44:32,074 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-25 18:44:32,074 root         INFO     日志级别 INFO
+2024-05-25 18:44:32,149 root         INFO     已注册的产品
+2024-05-25 18:44:32,314 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-25 18:44:32,314 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-05-25 18:44:39,832 root         INFO     进入首页

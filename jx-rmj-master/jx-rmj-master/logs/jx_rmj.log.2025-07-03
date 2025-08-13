@@ -1,0 +1,34 @@
+2025-07-03 07:57:38,307 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-07-03 07:57:38,309 root         INFO     日志级别 INFO
+2025-07-03 07:57:38,529 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-07-03 07:57:38,530 root         INFO     已注册的产品
+2025-07-03 07:57:38,677 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 07:57:38,677 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-07-03 07:57:56,679 root         INFO     进入首页
+2025-07-03 07:57:57,241 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-07-03 07:57:57,241 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-07-03 07:58:04,774 root         INFO     水平电子围栏宽:100 高:100
+2025-07-03 07:58:04,774 root         INFO     垂直电子围栏宽:100 高:100
+2025-07-03 07:58:13,620 root         INFO     水平电子围栏宽:100 高:100
+2025-07-03 07:58:13,620 root         INFO     垂直电子围栏宽:100 高:100
+2025-07-03 07:58:13,620 root         INFO     我是旧线程
+2025-07-03 07:58:15,199 root         INFO     水平电子围栏宽:100 高:100
+2025-07-03 07:58:15,199 root         INFO     垂直电子围栏宽:100 高:100
+2025-07-03 07:58:15,199 root         INFO     我是旧线程
+2025-07-03 07:58:15,549 root         INFO     水平电子围栏宽:100 高:100
+2025-07-03 07:58:15,549 root         INFO     垂直电子围栏宽:100 高:100
+2025-07-03 07:58:15,549 root         INFO     我是旧线程
+2025-07-03 07:58:38,389 root         INFO     日志配置文件地址：E:\aijiu_code\jx-rmj-master\jx-rmj-master\log-config.jsonc
+2025-07-03 07:58:38,389 root         INFO     日志级别 INFO
+2025-07-03 07:58:38,492 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2025-07-03 07:58:38,492 root         INFO     已注册的产品
+2025-07-03 07:58:38,587 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\miniconda\\envs\\aijiu\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-07-03 07:58:38,587 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\miniconda\envs\aijiu\lib\site-packages\comtypes\gen'
+2025-07-03 07:58:53,498 root         INFO     进入首页
+2025-07-03 07:58:53,823 root         INFO     摄像头信息：(0, '4M HD Camera')
+2025-07-03 07:58:53,823 root         INFO     摄像头信息：(1, '4M HD Camera')
+2025-07-03 07:59:25,522 root         INFO     成功释放摄像头资源
+2025-07-03 07:59:25,523 root         INFO     视频1线程run()完成True
+2025-07-03 07:59:25,523 root         INFO     视频2线程run()完成True
+2025-07-03 07:59:25,524 root         INFO     开启程序失败!
+2025-07-03 07:59:25,524 root         INFO     [WinError 2] 系统找不到指定的文件。

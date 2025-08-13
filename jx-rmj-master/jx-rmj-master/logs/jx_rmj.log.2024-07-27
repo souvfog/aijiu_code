@@ -1,0 +1,110 @@
+2024-07-27 09:40:11,470 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 09:40:11,472 root         INFO     日志级别 INFO
+2024-07-27 09:40:11,726 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 09:40:11,728 root         INFO     已注册的产品
+2024-07-27 09:40:12,304 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 09:40:12,305 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 09:40:21,768 root         INFO     进入首页
+2024-07-27 09:50:21,712 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '循经往饭test2', '悬灸5', '悬灸6', '悬灸7', '悬灸111', '悬灸524', '悬灸526', '悬灸']
+2024-07-27 10:18:41,462 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:18:43,253 root         INFO     标准轨迹存储路径：
+2024-07-27 10:18:47,225 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:18:48,341 root         INFO     标准轨迹存储路径：
+2024-07-27 10:20:48,611 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:20:50,285 root         INFO     标准轨迹存储路径：
+2024-07-27 10:20:51,845 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:20:53,599 root         INFO     标准轨迹存储路径：
+2024-07-27 10:48:49,900 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:48:52,678 root         INFO     标准轨迹存储路径：
+2024-07-27 10:48:53,708 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:48:55,691 root         INFO     标准轨迹存储路径：
+2024-07-27 10:49:04,249 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:49:21,983 root         INFO     标准轨迹存储路径：test_data\admin\悬灸5\标准\悬灸5.csv
+2024-07-27 10:58:35,358 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 10:58:35,358 root         INFO     日志级别 INFO
+2024-07-27 10:58:35,488 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 10:58:35,488 root         INFO     已注册的产品
+2024-07-27 10:58:35,591 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 10:58:35,592 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 10:58:43,828 root         INFO     进入首页
+2024-07-27 10:58:49,845 root         INFO     开始执行科目录入-科目选择
+2024-07-27 10:59:12,764 root         INFO     标准轨迹存储路径：test_data\admin\悬灸526\标准\悬灸526.csv
+2024-07-27 11:00:27,734 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 11:00:27,735 root         INFO     日志级别 INFO
+2024-07-27 11:00:27,984 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 11:00:27,985 root         INFO     已注册的产品
+2024-07-27 11:00:28,485 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 11:00:28,486 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 11:00:35,145 root         INFO     进入首页
+2024-07-27 11:00:40,650 root         INFO     进入首页
+2024-07-27 11:01:22,692 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 11:01:22,692 root         INFO     日志级别 INFO
+2024-07-27 11:01:22,813 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 11:01:22,814 root         INFO     已注册的产品
+2024-07-27 11:01:22,950 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 11:01:22,951 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 11:01:31,578 root         INFO     进入首页
+2024-07-27 11:02:44,396 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 11:02:44,396 root         INFO     日志级别 INFO
+2024-07-27 11:02:44,530 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 11:02:44,531 root         INFO     已注册的产品
+2024-07-27 11:02:44,663 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 11:02:44,663 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 11:02:50,829 root         INFO     进入首页
+2024-07-27 14:56:06,941 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 14:56:06,942 root         INFO     日志级别 INFO
+2024-07-27 14:56:07,214 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 14:56:07,217 root         INFO     已注册的产品
+2024-07-27 14:56:07,862 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 14:56:07,863 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 14:56:14,532 root         INFO     进入首页
+2024-07-27 14:56:16,713 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-27 14:56:16,713 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-27 14:56:53,193 root         INFO     水平颜色：[98, 102]
+2024-07-27 14:56:54,439 root         INFO     垂直颜色：[98, 102]
+2024-07-27 14:57:12,724 root         INFO     视频1线程run()完成True
+2024-07-27 14:57:12,725 root         INFO     视频2线程run()完成True
+2024-07-27 14:57:29,127 root         INFO     开始执行科目录入-科目选择
+2024-07-27 14:57:30,074 root         INFO     标准轨迹存储路径：
+2024-07-27 14:57:33,915 root         INFO     水平电子围栏宽:100 高:100
+2024-07-27 14:57:33,915 root         INFO     垂直电子围栏宽:100 高:100
+2024-07-27 14:58:43,095 root         INFO     视频1线程run()完成True
+2024-07-27 14:58:43,095 root         INFO     视频2线程run()完成True
+2024-07-27 14:58:43,096 root         INFO     开启程序失败!
+2024-07-27 14:58:43,096 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-27 14:58:47,575 root         INFO     我是旧线程
+2024-07-27 15:02:58,516 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 15:02:58,517 root         INFO     日志级别 INFO
+2024-07-27 15:02:58,692 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 15:02:58,693 root         INFO     已注册的产品
+2024-07-27 15:02:58,957 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 15:02:58,958 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 15:03:06,097 root         INFO     进入首页
+2024-07-27 15:03:08,923 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-27 15:03:08,924 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-27 15:03:24,814 root         INFO     水平颜色：[15, 19]
+2024-07-27 15:03:38,157 root         INFO     垂直颜色：[16, 20]
+2024-07-27 15:04:51,953 root         INFO     视频1线程run()完成True
+2024-07-27 15:04:51,953 root         INFO     视频2线程run()完成True
+2024-07-27 15:04:51,954 root         INFO     开启程序失败!
+2024-07-27 15:04:51,954 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-27 15:04:56,379 root         INFO     开始执行科目录入-科目选择
+2024-07-27 15:05:09,437 root         INFO     标准轨迹存储路径：test_data\admin\悬灸5\标准\悬灸5.csv
+2024-07-27 15:05:10,512 root         INFO     我是旧线程
+2024-07-27 15:05:39,179 root         INFO     水平颜色：[18, 22]
+2024-07-27 15:05:50,964 root         INFO     视频1线程run()完成True
+2024-07-27 15:05:50,965 root         INFO     视频2线程run()完成True
+2024-07-27 15:05:50,966 root         INFO     开启程序失败!
+2024-07-27 15:05:50,966 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-27 15:05:59,967 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '循经往饭test2', '悬灸6', '悬灸7', '悬灸111', '悬灸524', '悬灸', '悬灸526']
+2024-07-27 15:13:29,404 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-27 15:13:29,404 root         INFO     日志级别 INFO
+2024-07-27 15:13:29,537 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-27 15:13:29,537 root         INFO     已注册的产品
+2024-07-27 15:13:29,667 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-27 15:13:29,668 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-27 15:13:37,082 root         INFO     进入首页
+2024-07-27 15:13:52,506 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '悬灸6', '悬灸7', '悬灸111', '悬灸524', '悬灸', '悬灸526']
+2024-07-27 15:13:57,397 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '悬灸6', '悬灸7', '悬灸111', '悬灸524', '悬灸']
+2024-07-27 15:14:04,982 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '悬灸6', '悬灸7', '悬灸524', '悬灸']
+2024-07-27 15:14:09,052 root         INFO     删除后剩余科目：['悬灸2', '悬灸test', '悬灸test2', '悬灸test3', '悬灸6', '悬灸7', '悬灸']

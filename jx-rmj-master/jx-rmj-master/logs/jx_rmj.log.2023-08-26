@@ -1,0 +1,248 @@
+2023-08-26 21:51:30,233 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 21:51:30,233 root         INFO     日志级别 INFO
+2023-08-26 21:51:30,248 root         INFO     已注册的产品
+2023-08-26 21:51:30,500 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 21:51:30,500 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 21:51:34,760 root         INFO     进入首页
+2023-08-26 21:52:35,523 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 21:52:35,523 root         INFO     日志级别 INFO
+2023-08-26 21:52:35,523 root         INFO     已注册的产品
+2023-08-26 21:52:35,719 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 21:52:35,719 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 21:52:40,350 root         INFO     进入首页
+2023-08-26 21:52:42,618 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 21:52:42,618 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 21:53:00,734 root         INFO     水平颜色：[118, 122]
+2023-08-26 21:53:02,229 root         INFO     垂直颜色：[117, 121]
+2023-08-26 21:53:25,691 root         INFO     视频1线程run()完成True
+2023-08-26 21:53:25,694 root         INFO     视频2线程run()完成True
+2023-08-26 21:53:25,696 root         INFO     开启程序失败!
+2023-08-26 21:53:25,696 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 21:54:10,494 root         INFO     我是旧线程
+2023-08-26 21:54:26,365 root         INFO     水平颜色：[125, 129]
+2023-08-26 21:54:27,485 root         INFO     垂直颜色：[115, 119]
+2023-08-26 21:54:51,472 root         INFO     视频1线程run()完成True
+2023-08-26 21:54:51,472 root         INFO     视频2线程run()完成True
+2023-08-26 21:54:51,474 root         INFO     开启程序失败!
+2023-08-26 21:54:51,474 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 21:55:42,169 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 21:55:42,169 root         INFO     日志级别 INFO
+2023-08-26 21:55:42,184 root         INFO     已注册的产品
+2023-08-26 21:55:42,317 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 21:55:42,317 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 21:55:47,155 root         INFO     进入首页
+2023-08-26 21:55:50,313 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 21:55:50,314 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 21:55:55,749 root         INFO     水平颜色：[122, 126]
+2023-08-26 21:55:56,740 root         INFO     垂直颜色：[113, 117]
+2023-08-26 21:56:20,159 root         INFO     视频1线程run()完成True
+2023-08-26 21:56:20,159 root         INFO     视频2线程run()完成True
+2023-08-26 21:56:20,161 root         INFO     开启程序失败!
+2023-08-26 21:56:20,162 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 21:56:57,814 root         INFO     我是旧线程
+2023-08-26 21:57:03,904 root         INFO     水平颜色：[124, 128]
+2023-08-26 21:57:10,422 root         INFO     垂直颜色：[114, 118]
+2023-08-26 21:58:16,363 root         INFO     视频1线程run()完成True
+2023-08-26 21:58:16,363 root         INFO     视频2线程run()完成True
+2023-08-26 21:58:16,365 root         INFO     开启程序失败!
+2023-08-26 21:58:16,366 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 22:10:15,498 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:10:15,498 root         INFO     日志级别 INFO
+2023-08-26 22:10:15,514 root         INFO     已注册的产品
+2023-08-26 22:10:15,797 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:10:15,804 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:10:20,172 root         INFO     进入首页
+2023-08-26 22:10:22,696 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 22:10:22,697 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 22:10:28,455 root         INFO     水平颜色：[120, 124]
+2023-08-26 22:10:29,688 root         INFO     垂直颜色：[115, 119]
+2023-08-26 22:10:53,691 root         INFO     视频1线程run()完成True
+2023-08-26 22:10:53,691 root         INFO     视频2线程run()完成True
+2023-08-26 22:10:53,693 root         INFO     开启程序失败!
+2023-08-26 22:10:53,695 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 22:18:23,998 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:18:23,998 root         INFO     日志级别 INFO
+2023-08-26 22:18:23,998 root         INFO     已注册的产品
+2023-08-26 22:18:24,810 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:18:24,811 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:18:33,438 root         INFO     进入首页
+2023-08-26 22:18:36,216 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 22:18:36,217 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 22:19:28,519 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:19:28,519 root         INFO     日志级别 INFO
+2023-08-26 22:19:28,519 root         INFO     已注册的产品
+2023-08-26 22:19:28,676 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:19:28,676 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:19:32,745 root         INFO     进入首页
+2023-08-26 22:19:34,527 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 22:19:34,528 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 22:25:25,978 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:25:25,978 root         INFO     日志级别 INFO
+2023-08-26 22:25:25,978 root         INFO     已注册的产品
+2023-08-26 22:25:26,139 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:25:26,139 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:25:29,453 root         INFO     进入首页
+2023-08-26 22:25:30,918 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 22:25:30,919 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 22:28:30,583 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:28:30,583 root         INFO     日志级别 INFO
+2023-08-26 22:28:30,583 root         INFO     已注册的产品
+2023-08-26 22:28:30,718 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:28:30,718 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:28:34,492 root         INFO     进入首页
+2023-08-26 22:28:48,251 root         INFO     重叠上限：25
+2023-08-26 22:28:48,256 root         INFO     长度：22.5
+2023-08-26 22:28:48,263 root         INFO     重叠上限：25
+2023-08-26 22:28:48,268 root         INFO     长度：22.5
+2023-08-26 22:28:48,281 root         INFO     重叠上限：25
+2023-08-26 22:28:48,294 root         INFO     长度：22.5
+2023-08-26 22:28:48,307 root         INFO     重叠上限：25
+2023-08-26 22:28:48,312 root         INFO     长度：22.5
+2023-08-26 22:28:48,317 root         INFO     总距离误差最大值：4.0
+2023-08-26 22:39:12,406 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:39:12,406 root         INFO     日志级别 INFO
+2023-08-26 22:39:12,406 root         INFO     已注册的产品
+2023-08-26 22:39:12,657 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:39:12,657 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:39:16,342 root         INFO     进入首页
+2023-08-26 22:43:05,021 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:43:05,021 root         INFO     日志级别 INFO
+2023-08-26 22:43:05,022 root         INFO     已注册的产品
+2023-08-26 22:43:05,209 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:43:05,209 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:43:08,773 root         INFO     进入首页
+2023-08-26 22:45:51,805 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:45:51,805 root         INFO     日志级别 INFO
+2023-08-26 22:45:51,805 root         INFO     已注册的产品
+2023-08-26 22:45:52,358 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:45:52,358 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:45:56,104 root         INFO     进入首页
+2023-08-26 22:46:26,140 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:46:26,140 root         INFO     日志级别 INFO
+2023-08-26 22:46:26,156 root         INFO     已注册的产品
+2023-08-26 22:46:26,662 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:46:26,662 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:46:29,954 root         INFO     进入首页
+2023-08-26 22:46:41,340 root         INFO     重叠上限：25
+2023-08-26 22:46:41,345 root         INFO     长度：22.5
+2023-08-26 22:46:41,362 root         INFO     重叠上限：25
+2023-08-26 22:46:41,380 root         INFO     长度：22.5
+2023-08-26 22:46:41,398 root         INFO     重叠上限：25
+2023-08-26 22:46:41,404 root         INFO     长度：22.5
+2023-08-26 22:46:41,412 root         INFO     重叠上限：25
+2023-08-26 22:46:41,417 root         INFO     长度：22.5
+2023-08-26 22:46:41,432 root         INFO     总距离误差最大值：4.0
+2023-08-26 22:53:25,335 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 22:53:25,335 root         INFO     日志级别 INFO
+2023-08-26 22:53:25,335 root         INFO     已注册的产品
+2023-08-26 22:53:25,523 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 22:53:25,527 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 22:53:30,662 root         INFO     进入首页
+2023-08-26 22:53:33,457 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 22:53:33,458 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 22:53:42,324 root         INFO     水平颜色：[115, 119]
+2023-08-26 22:53:43,227 root         INFO     垂直颜色：[114, 118]
+2023-08-26 22:54:06,613 root         INFO     视频1线程run()完成True
+2023-08-26 22:54:06,614 root         INFO     视频2线程run()完成True
+2023-08-26 22:54:06,614 root         INFO     开启程序失败!
+2023-08-26 22:54:06,615 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 22:55:42,513 root         INFO     我是旧线程
+2023-08-26 22:55:52,414 root         INFO     水平颜色：[116, 120]
+2023-08-26 22:55:53,550 root         INFO     垂直颜色：[113, 117]
+2023-08-26 22:56:17,595 root         INFO     视频1线程run()完成True
+2023-08-26 22:56:17,596 root         INFO     视频2线程run()完成True
+2023-08-26 22:56:17,599 root         INFO     开启程序失败!
+2023-08-26 22:56:17,599 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 22:56:25,796 root         INFO     重叠上限：25
+2023-08-26 22:56:25,802 root         INFO     长度：22.5
+2023-08-26 22:56:25,809 root         INFO     重叠上限：25
+2023-08-26 22:56:25,815 root         INFO     长度：22.5
+2023-08-26 22:56:25,940 root         INFO     重叠上限：25
+2023-08-26 22:56:25,946 root         INFO     长度：22.5
+2023-08-26 22:56:25,971 root         INFO     重叠上限：25
+2023-08-26 22:56:25,976 root         INFO     长度：22.5
+2023-08-26 22:56:25,982 root         INFO     总距离误差最大值：4.0
+2023-08-26 22:58:44,861 root         INFO     我是旧线程
+2023-08-26 22:58:51,505 root         INFO     水平颜色：[116, 120]
+2023-08-26 22:58:52,438 root         INFO     垂直颜色：[115, 119]
+2023-08-26 22:59:17,098 root         INFO     视频1线程run()完成True
+2023-08-26 22:59:17,099 root         INFO     视频2线程run()完成True
+2023-08-26 22:59:17,101 root         INFO     开启程序失败!
+2023-08-26 22:59:17,102 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 22:59:27,486 root         INFO     重叠上限：25
+2023-08-26 22:59:27,497 root         INFO     长度：22.5
+2023-08-26 22:59:27,510 root         INFO     重叠上限：25
+2023-08-26 22:59:27,516 root         INFO     长度：22.5
+2023-08-26 22:59:27,534 root         INFO     重叠上限：25
+2023-08-26 22:59:27,540 root         INFO     长度：22.5
+2023-08-26 22:59:27,562 root         INFO     重叠上限：25
+2023-08-26 22:59:27,567 root         INFO     长度：22.5
+2023-08-26 22:59:27,573 root         INFO     总距离误差最大值：4.0
+2023-08-26 22:59:33,516 root         INFO     我是旧线程
+2023-08-26 22:59:37,038 root         INFO     水平颜色：[121, 125]
+2023-08-26 22:59:37,988 root         INFO     垂直颜色：[114, 118]
+2023-08-26 23:00:01,381 root         INFO     视频1线程run()完成True
+2023-08-26 23:00:01,381 root         INFO     视频2线程run()完成True
+2023-08-26 23:00:01,382 root         INFO     开启程序失败!
+2023-08-26 23:00:01,383 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 23:01:32,596 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:01:32,596 root         INFO     日志级别 INFO
+2023-08-26 23:01:32,604 root         INFO     已注册的产品
+2023-08-26 23:01:33,070 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:01:33,071 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:01:36,483 root         INFO     进入首页
+2023-08-26 23:02:33,919 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:02:33,921 root         INFO     日志级别 INFO
+2023-08-26 23:02:33,921 root         INFO     已注册的产品
+2023-08-26 23:02:34,092 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:02:34,092 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:02:43,892 root         INFO     进入首页
+2023-08-26 23:02:46,240 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 23:02:46,241 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 23:06:04,614 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:06:04,614 root         INFO     日志级别 INFO
+2023-08-26 23:06:04,614 root         INFO     已注册的产品
+2023-08-26 23:06:05,167 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:06:05,196 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:06:11,968 root         INFO     进入首页
+2023-08-26 23:06:14,272 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 23:06:14,272 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 23:06:26,661 root         INFO     水平颜色：[117, 121]
+2023-08-26 23:06:27,612 root         INFO     垂直颜色：[113, 117]
+2023-08-26 23:06:51,613 root         INFO     视频1线程run()完成True
+2023-08-26 23:06:51,614 root         INFO     视频2线程run()完成True
+2023-08-26 23:06:51,615 root         INFO     开启程序失败!
+2023-08-26 23:06:51,615 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 23:08:36,543 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:08:36,544 root         INFO     日志级别 INFO
+2023-08-26 23:08:36,544 root         INFO     已注册的产品
+2023-08-26 23:08:36,713 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:08:36,714 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:08:41,640 root         INFO     进入首页
+2023-08-26 23:20:13,541 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:20:13,541 root         INFO     日志级别 INFO
+2023-08-26 23:20:13,541 root         INFO     已注册的产品
+2023-08-26 23:20:13,669 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:20:13,669 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:20:17,058 root         INFO     进入首页
+2023-08-26 23:23:07,783 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-08-26 23:23:07,783 root         INFO     日志级别 INFO
+2023-08-26 23:23:07,783 root         INFO     已注册的产品
+2023-08-26 23:23:07,969 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-08-26 23:23:07,969 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-08-26 23:23:11,476 root         INFO     进入首页
+2023-08-26 23:23:14,936 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-08-26 23:23:14,936 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-08-26 23:23:25,500 root         INFO     视频1线程run()完成True
+2023-08-26 23:23:25,501 root         INFO     视频2线程run()完成True
+2023-08-26 23:23:25,502 root         INFO     开启程序失败!
+2023-08-26 23:23:25,503 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-08-26 23:23:38,174 root         INFO     重叠上限：25
+2023-08-26 23:23:38,184 root         INFO     长度：22.5
+2023-08-26 23:23:38,230 root         INFO     重叠上限：25
+2023-08-26 23:23:38,236 root         INFO     长度：22.5
+2023-08-26 23:23:38,243 root         INFO     重叠上限：25
+2023-08-26 23:23:38,248 root         INFO     长度：22.5
+2023-08-26 23:23:38,262 root         INFO     重叠上限：25
+2023-08-26 23:23:38,272 root         INFO     长度：22.5
+2023-08-26 23:23:38,277 root         INFO     总距离误差最大值：4.0

@@ -1,0 +1,65 @@
+2024-01-05 18:38:59,248 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 18:38:59,250 root         INFO     日志级别 INFO
+2024-01-05 18:38:59,327 root         INFO     当前IP地址：172.20.10.3
+2024-01-05 18:39:06,306 urllib3.poolmanager INFO     Redirecting https://baidu.com -> http://www.baidu.com/
+2024-01-05 18:39:06,658 root         INFO     联网状态：已联网
+2024-01-05 18:39:06,658 getmac       WARNING  Support for Python versions < 3.7 is deprecated and will be removed in getmac 1.0.0. If you are stuck on an unsupported Python, considor loosely pinning the version of this package in your dependency list, e.g. "getmac<1.0.0" or "getmac~=0.9.0".
+2024-01-05 18:39:07,677 root         INFO     当前IP地址：172.20.10.3
+2024-01-05 18:39:07,949 urllib3.poolmanager INFO     Redirecting https://baidu.com -> http://www.baidu.com/
+2024-01-05 18:39:08,314 root         INFO     联网状态：已联网
+2024-01-05 18:39:08,316 root         INFO     设备ID：24c387683f460a17bd0f573bc50eaed7de4d6a69
+2024-01-05 18:39:31,968 root         INFO     8d4cdbffe778e226e3f1a3400ee99082
+2024-01-05 18:39:31,969 root         INFO     24c387683f460a17bd0f573bc50eaed7de4d6a69
+2024-01-05 18:39:31,969 root         INFO     a_code: 8d4cdbffe778e226e3f1a3400ee99082
+2024-01-05 18:39:31,969 root         INFO     activate_code: 21eb0d2e9d5d5e23ac54dc85d8088755
+2024-01-05 18:39:31,970 root         INFO     激活失败
+2024-01-05 18:39:54,040 root         INFO     21eb0d2e9d5d5e23ac54dc85d8088755
+2024-01-05 18:39:54,041 root         INFO     24c387683f460a17bd0f573bc50eaed7de4d6a69
+2024-01-05 18:39:54,041 root         INFO     a_code: 21eb0d2e9d5d5e23ac54dc85d8088755
+2024-01-05 18:39:54,041 root         INFO     activate_code: 21eb0d2e9d5d5e23ac54dc85d8088755
+2024-01-05 18:39:54,042 root         INFO     激活成功！
+2024-01-05 18:39:55,192 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 18:39:55,193 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 18:39:58,771 root         INFO     进入首页
+2024-01-05 18:40:06,921 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 18:40:06,922 root         INFO     日志级别 INFO
+2024-01-05 18:40:07,002 root         INFO     当前IP地址：172.20.10.3
+2024-01-05 18:40:07,830 urllib3.poolmanager INFO     Redirecting https://baidu.com -> http://www.baidu.com/
+2024-01-05 18:40:14,313 root         INFO     联网状态：已联网
+2024-01-05 18:40:14,313 getmac       WARNING  Support for Python versions < 3.7 is deprecated and will be removed in getmac 1.0.0. If you are stuck on an unsupported Python, considor loosely pinning the version of this package in your dependency list, e.g. "getmac<1.0.0" or "getmac~=0.9.0".
+2024-01-05 18:40:14,316 root         INFO     已注册的产品
+2024-01-05 18:40:14,424 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 18:40:14,425 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 18:47:24,482 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 18:47:24,482 root         INFO     日志级别 INFO
+2024-01-05 18:47:24,825 root         INFO     设备ID：715ce7f59a4065979660a2627199baae47372452
+2024-01-05 18:47:41,040 root         INFO     8718c0bc69637ede77321d53658e35b2
+2024-01-05 18:47:41,040 root         INFO     715ce7f59a4065979660a2627199baae47372452
+2024-01-05 18:47:41,041 root         INFO     a_code: 8718c0bc69637ede77321d53658e35b2
+2024-01-05 18:47:41,041 root         INFO     activate_code: 8718c0bc69637ede77321d53658e35b2
+2024-01-05 18:47:41,041 root         INFO     激活成功！
+2024-01-05 18:47:42,074 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 18:47:42,074 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 18:47:46,898 root         INFO     进入首页
+2024-01-05 18:47:53,197 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 18:47:53,197 root         INFO     日志级别 INFO
+2024-01-05 18:47:53,270 root         INFO     已注册的产品
+2024-01-05 18:47:53,373 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 18:47:53,374 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 18:49:57,694 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 18:49:57,695 root         INFO     日志级别 INFO
+2024-01-05 18:49:57,770 root         INFO     已注册的产品
+2024-01-05 18:49:57,855 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 18:49:57,856 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 19:47:29,902 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 19:47:29,903 root         INFO     日志级别 INFO
+2024-01-05 19:47:30,004 root         INFO     已注册的产品
+2024-01-05 19:47:30,178 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 19:47:30,178 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 19:47:33,813 root         INFO     进入首页
+2024-01-05 23:43:29,247 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2024-01-05 23:43:29,248 root         INFO     日志级别 INFO
+2024-01-05 23:43:29,381 root         INFO     已注册的产品
+2024-01-05 23:43:29,574 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-01-05 23:43:29,575 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2024-01-05 23:43:33,094 root         INFO     进入首页

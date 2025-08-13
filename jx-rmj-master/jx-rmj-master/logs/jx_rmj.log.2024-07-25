@@ -1,0 +1,101 @@
+2024-07-25 09:46:08,698 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 09:46:08,700 root         INFO     日志级别 INFO
+2024-07-25 09:46:08,973 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 09:46:08,974 root         INFO     已注册的产品
+2024-07-25 09:46:09,639 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 09:46:09,640 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 10:03:08,612 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 10:03:08,613 root         INFO     日志级别 INFO
+2024-07-25 10:03:08,739 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 10:03:08,740 root         INFO     已注册的产品
+2024-07-25 10:03:08,843 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 10:03:08,844 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 10:03:15,502 root         INFO     进入首页
+2024-07-25 10:03:27,400 root         INFO     重叠上限：52
+2024-07-25 10:03:27,412 root         INFO     长度：52.0
+2024-07-25 10:03:27,419 root         INFO     重叠上限：52
+2024-07-25 10:03:27,425 root         INFO     长度：52.0
+2024-07-25 10:03:27,438 root         INFO     重叠上限：52
+2024-07-25 10:03:27,445 root         INFO     长度：52.0
+2024-07-25 10:03:27,450 root         INFO     总距离误差最大值：168.5
+2024-07-25 10:11:45,281 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 10:11:45,281 root         INFO     日志级别 INFO
+2024-07-25 10:11:45,418 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 10:11:45,419 root         INFO     已注册的产品
+2024-07-25 10:11:45,561 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 10:11:45,561 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 10:11:55,206 root         INFO     进入首页
+2024-07-25 10:12:15,129 root         INFO     重叠上限：52
+2024-07-25 10:12:15,141 root         INFO     长度：52.0
+2024-07-25 10:12:15,164 root         INFO     重叠上限：52
+2024-07-25 10:12:15,170 root         INFO     长度：52.0
+2024-07-25 10:12:15,171 root         INFO     重叠上限：52
+2024-07-25 10:12:15,182 root         INFO     长度：52.0
+2024-07-25 10:12:15,188 root         INFO     总距离误差最大值：168.5
+2024-07-25 11:36:50,968 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 11:36:50,968 root         INFO     日志级别 INFO
+2024-07-25 11:36:51,150 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 11:36:51,150 root         INFO     已注册的产品
+2024-07-25 11:36:51,641 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 11:36:51,641 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 11:37:01,975 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 11:37:01,976 root         INFO     日志级别 INFO
+2024-07-25 11:37:02,110 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 11:37:02,110 root         INFO     已注册的产品
+2024-07-25 11:37:02,215 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 11:37:02,215 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 11:37:34,931 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 11:37:34,931 root         INFO     日志级别 INFO
+2024-07-25 11:37:35,043 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 11:37:35,043 root         INFO     已注册的产品
+2024-07-25 11:37:35,142 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 11:37:35,143 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 11:37:50,626 root         INFO     进入首页
+2024-07-25 14:23:53,404 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 14:23:53,405 root         INFO     日志级别 INFO
+2024-07-25 14:23:53,830 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 14:23:53,831 root         INFO     已注册的产品
+2024-07-25 14:23:54,121 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 14:23:54,122 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 14:24:15,725 root         INFO     进入首页
+2024-07-25 14:24:37,161 root         INFO     重叠上限：52
+2024-07-25 14:24:37,172 root         INFO     长度：52.0
+2024-07-25 14:24:37,210 root         INFO     重叠上限：52
+2024-07-25 14:24:37,221 root         INFO     长度：52.0
+2024-07-25 14:24:37,261 root         INFO     重叠上限：52
+2024-07-25 14:24:37,271 root         INFO     长度：52.0
+2024-07-25 14:24:37,282 root         INFO     总距离误差最大值：168.5
+2024-07-25 14:24:53,642 root         INFO     重叠上限：52
+2024-07-25 14:24:53,648 root         INFO     长度：52.0
+2024-07-25 14:24:53,689 root         INFO     重叠上限：52
+2024-07-25 14:24:53,695 root         INFO     长度：52.0
+2024-07-25 14:24:53,708 root         INFO     重叠上限：52
+2024-07-25 14:24:53,708 root         INFO     长度：52.0
+2024-07-25 14:24:53,721 root         INFO     总距离误差最大值：168.5
+2024-07-25 14:26:46,454 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 14:26:46,454 root         INFO     日志级别 INFO
+2024-07-25 14:26:46,656 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 14:26:46,656 root         INFO     已注册的产品
+2024-07-25 14:26:46,878 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 14:26:46,879 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-25 14:26:57,052 root         INFO     进入首页
+2024-07-25 14:27:06,004 root         INFO     重叠上限：52
+2024-07-25 14:27:06,015 root         INFO     长度：52.0
+2024-07-25 14:27:06,048 root         INFO     重叠上限：52
+2024-07-25 14:27:06,059 root         INFO     长度：52.0
+2024-07-25 14:27:06,108 root         INFO     重叠上限：52
+2024-07-25 14:27:06,119 root         INFO     长度：52.0
+2024-07-25 14:27:06,132 root         INFO     总距离误差最大值：168.5
+2024-07-25 14:27:09,263 root         INFO     重叠上限：52
+2024-07-25 14:27:09,274 root         INFO     长度：52.0
+2024-07-25 14:27:09,292 root         INFO     重叠上限：52
+2024-07-25 14:27:09,298 root         INFO     长度：52.0
+2024-07-25 14:27:09,317 root         INFO     重叠上限：52
+2024-07-25 14:27:09,323 root         INFO     长度：52.0
+2024-07-25 14:27:09,323 root         INFO     总距离误差最大值：168.5
+2024-07-25 15:39:21,786 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-25 15:39:21,788 root         INFO     日志级别 INFO
+2024-07-25 15:39:22,183 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-25 15:39:22,185 root         INFO     已注册的产品
+2024-07-25 15:39:22,819 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-25 15:39:22,819 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'

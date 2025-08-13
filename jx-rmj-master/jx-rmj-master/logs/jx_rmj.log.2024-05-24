@@ -1,0 +1,310 @@
+2024-05-24 11:58:05,064 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-24 11:58:05,065 root         INFO     日志级别 INFO
+2024-05-24 11:58:05,305 root         INFO     已注册的产品
+2024-05-24 11:58:06,104 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-24 11:58:06,104 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'
+2024-05-24 11:58:40,808 root         INFO     进入首页
+2024-05-24 11:58:55,665 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-24 11:58:55,665 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-24 11:59:32,808 root         INFO     水平颜色：[60, 64]
+2024-05-24 11:59:34,901 root         INFO     垂直颜色：[66, 70]
+2024-05-24 11:59:51,903 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:51,984 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:52,050 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:52,366 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:52,433 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:52,675 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,284 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,362 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,442 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,525 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,676 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,750 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 11:59:56,830 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:00:37,897 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,897 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,897 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,897 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,897 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,897 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,897 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,897 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,897 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,897 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,898 root         INFO     水平数据缺失！
+2024-05-24 12:00:37,898 root         INFO     垂直数据缺失！
+2024-05-24 12:00:37,899 root         INFO     垂直数据缺失！
+2024-05-24 12:00:39,697 root         INFO     视频1线程run()完成True
+2024-05-24 12:00:39,698 root         INFO     视频2线程run()完成True
+2024-05-24 12:00:39,699 root         INFO     开启程序失败!
+2024-05-24 12:00:39,699 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-05-24 12:02:51,308 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-24 12:02:51,308 root         INFO     日志级别 INFO
+2024-05-24 12:02:51,374 root         INFO     已注册的产品
+2024-05-24 12:02:51,508 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-24 12:02:51,508 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'
+2024-05-24 12:03:00,632 root         INFO     进入首页
+2024-05-24 12:03:04,549 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-24 12:03:04,549 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-24 12:05:00,099 root         INFO     水平电子围栏宽:100 高:100
+2024-05-24 12:05:00,100 root         INFO     垂直电子围栏宽:100 高:100
+2024-05-24 12:05:40,797 root         INFO     水平颜色：[59, 63]
+2024-05-24 12:05:45,780 root         INFO     垂直颜色：[66, 70]
+2024-05-24 12:06:08,399 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:08,435 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:08,481 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:08,498 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:08,561 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:08,578 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:08,641 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:08,658 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:08,720 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:08,738 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:09,488 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,552 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,632 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,713 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,794 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,811 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:09,872 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:09,889 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:09,937 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,016 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,097 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,113 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:10,179 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,257 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,336 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,401 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,434 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:10,502 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:10,578 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:10,642 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,659 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:10,723 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,784 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,864 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:10,944 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,024 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,104 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,121 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,169 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,201 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,248 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,266 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,327 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,345 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,411 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,427 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,488 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,506 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,568 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,586 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,634 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,666 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,713 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,731 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:11,792 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,873 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:11,952 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,014 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,049 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:12,098 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,115 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:12,176 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,193 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:12,256 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,273 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:12,337 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,353 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:12,415 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,479 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,561 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,640 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,720 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,800 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,863 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:12,944 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,025 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,104 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,183 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,249 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,282 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:13,328 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:13,345 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:13,408 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:15,809 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:15,889 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:15,969 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,050 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,130 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,210 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,275 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,353 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,433 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,514 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,594 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,657 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,738 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,817 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,898 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:16,978 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:17,041 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:17,121 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:17,202 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:17,282 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:23,745 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:23,826 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:23,872 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:23,906 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:23,952 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:23,970 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,033 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,050 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,117 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,129 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,194 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,211 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,256 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,289 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,336 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,353 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,418 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,433 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,497 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,514 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,576 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,594 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,643 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,675 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,720 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,753 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,800 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,818 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,882 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,898 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:24,962 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:24,978 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:25,057 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:28,497 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:28,577 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:28,655 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:06:36,753 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:37,521 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:37,905 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,146 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,225 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,289 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,370 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,449 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,530 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,611 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,673 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,753 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,835 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,914 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:38,993 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:39,137 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:39,297 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:39,379 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,227 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,305 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,369 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,450 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,529 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,913 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:42,994 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,073 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,138 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,218 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,297 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,379 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,458 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,538 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,602 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,681 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,763 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,842 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,921 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:43,986 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:44,068 root         WARNING  水平画面中没有颜色区域！
+2024-05-24 12:06:45,849 root         INFO     视频1线程run()完成True
+2024-05-24 12:06:45,850 root         INFO     视频2线程run()完成True
+2024-05-24 12:06:45,851 root         INFO     开启程序失败!
+2024-05-24 12:06:45,851 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-05-24 12:06:57,327 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-24 12:06:57,327 root         INFO     日志级别 INFO
+2024-05-24 12:06:57,388 root         INFO     已注册的产品
+2024-05-24 12:06:57,515 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-24 12:06:57,516 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'
+2024-05-24 12:07:18,063 root         INFO     进入首页
+2024-05-24 12:07:31,694 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-24 12:07:31,695 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-24 12:07:53,167 root         INFO     开始执行科目录入-科目选择
+2024-05-24 12:08:27,928 root         INFO     标准轨迹存储路径：test_data\admin\悬灸524\标准\悬灸524.csv
+2024-05-24 12:09:04,638 root         INFO     视频1线程run()完成True
+2024-05-24 12:09:04,638 root         INFO     视频2线程run()完成True
+2024-05-24 12:09:04,639 root         INFO     开启程序失败!
+2024-05-24 12:09:04,639 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-05-24 12:09:16,351 root         INFO     我是旧线程
+2024-05-24 12:09:49,040 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-24 12:09:49,041 root         INFO     日志级别 INFO
+2024-05-24 12:09:49,108 root         INFO     已注册的产品
+2024-05-24 12:09:49,245 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-24 12:09:49,245 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'
+2024-05-24 12:09:56,389 root         INFO     进入首页
+2024-05-24 12:09:59,510 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-24 12:09:59,510 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-24 12:10:01,877 root         INFO     开始执行科目录入-科目选择
+2024-05-24 12:10:13,696 root         INFO     标准轨迹存储路径：test_data\admin\悬灸524\标准\悬灸524.csv
+2024-05-24 12:10:43,873 root         INFO     水平颜色：[62, 66]
+2024-05-24 12:10:52,178 root         INFO     垂直颜色：[63, 67]
+2024-05-24 12:11:32,747 root         INFO     日志配置文件地址：D:\艾灸项目\JxRmj_modified5\log-config.jsonc
+2024-05-24 12:11:32,748 root         INFO     日志级别 INFO
+2024-05-24 12:11:32,808 root         INFO     已注册的产品
+2024-05-24 12:11:32,932 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\Moxibustion\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-05-24 12:11:32,932 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\Moxibustion\Lib\site-packages\comtypes\gen'
+2024-05-24 12:11:39,889 root         INFO     进入首页
+2024-05-24 12:11:42,907 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-05-24 12:11:42,907 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-05-24 12:11:45,619 root         INFO     开始执行科目录入-科目选择
+2024-05-24 12:11:53,797 root         INFO     标准轨迹存储路径：test_data\admin\悬灸524\标准\悬灸524.csv
+2024-05-24 12:12:02,161 root         INFO     水平颜色：[62, 66]
+2024-05-24 12:12:03,969 root         INFO     垂直颜色：[59, 63]
+2024-05-24 12:12:25,278 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:12:25,358 root         WARNING  垂直画面中没有颜色区域！
+2024-05-24 12:12:29,459 root         INFO     科目信息
+         手法名称        手法描述   考试时长
+0         悬灸2         NaN  49.56
+1      悬灸test        twst    NaN
+2     悬灸test2           t    NaN
+3     悬灸test3         NaN  13.00
+4   循经往饭test2           x  18.10
+5         悬灸5           s    NaN
+6         悬灸6           6  20.72
+7         悬灸7           7  29.02
+8          悬灸         NaN  19.17
+9       悬灸111  xuanjiu111  11.00
+10      悬灸524          悬灸    NaN
+2024-05-24 12:12:29,463 root         INFO     科目所在行号10
+2024-05-24 12:12:29,467 root         INFO     科目名称：悬灸524 时长：13.72
+2024-05-24 12:12:31,252 root         INFO     视频1线程run()完成True
+2024-05-24 12:12:31,252 root         INFO     视频2线程run()完成True
+2024-05-24 12:12:31,254 root         INFO     开启程序失败!
+2024-05-24 12:12:31,254 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-05-24 12:12:41,086 root         INFO     我是旧线程
+2024-05-24 12:12:49,160 root         INFO     水平颜色：[61, 65]
+2024-05-24 12:12:55,556 root         INFO     垂直颜色：[60, 64]
+2024-05-24 12:13:23,964 root         INFO     视频1线程run()完成True
+2024-05-24 12:13:23,964 root         INFO     视频2线程run()完成True
+2024-05-24 12:13:23,965 root         INFO     开启程序失败!
+2024-05-24 12:13:23,965 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-05-24 12:15:10,493 root         INFO     重叠上限：52
+2024-05-24 12:15:10,493 root         INFO     长度：52.0
+2024-05-24 12:15:10,877 root         INFO     总距离误差最大值：200.5

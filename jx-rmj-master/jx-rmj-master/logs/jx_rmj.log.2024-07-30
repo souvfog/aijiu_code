@@ -1,0 +1,107 @@
+2024-07-30 10:43:37,907 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-30 10:43:37,908 root         INFO     日志级别 INFO
+2024-07-30 10:43:38,186 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-30 10:43:38,186 root         INFO     已注册的产品
+2024-07-30 10:43:38,819 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-30 10:43:38,820 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-30 10:43:53,712 root         INFO     进入首页
+2024-07-30 10:43:55,732 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-30 10:43:55,733 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-30 10:44:03,335 root         INFO     加载/关闭本地视频
+2024-07-30 10:44:06,820 root         INFO     本地视频线程run
+2024-07-30 10:44:23,761 root         INFO     加载/关闭本地视频
+2024-07-30 10:44:25,384 root         INFO     加载/关闭本地视频
+2024-07-30 10:44:30,893 root         INFO     本地视频线程run
+2024-07-30 10:44:39,211 root         INFO     加载/关闭本地视频
+2024-07-30 10:44:55,525 root         INFO     水平电子围栏宽:100 高:100
+2024-07-30 10:44:55,525 root         INFO     垂直电子围栏宽:100 高:100
+2024-07-30 10:45:09,328 root         INFO     水平颜色：[57, 61]
+2024-07-30 10:45:10,770 root         INFO     垂直颜色：[55, 59]
+2024-07-30 10:45:17,845 root         INFO     电子围栏宽：100
+2024-07-30 10:45:18,358 root         INFO     电子围栏宽：100
+2024-07-30 10:45:20,668 root         INFO     电子围栏高：100
+2024-07-30 10:45:21,427 root         INFO     电子围栏高：100
+2024-07-30 10:45:31,317 root         INFO     电子围栏宽：100
+2024-07-30 10:45:31,749 root         INFO     电子围栏宽：100
+2024-07-30 10:45:34,844 root         INFO     电子围栏高：100
+2024-07-30 10:45:35,291 root         INFO     电子围栏高：100
+2024-07-30 10:46:28,461 root         INFO     视频1线程run()完成True
+2024-07-30 10:46:28,461 root         INFO     视频2线程run()完成True
+2024-07-30 10:46:28,463 root         INFO     开启程序失败!
+2024-07-30 10:46:28,463 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-30 10:46:43,680 root         INFO     水平电子围栏宽:100 高:100
+2024-07-30 10:46:43,680 root         INFO     垂直电子围栏宽:100 高:100
+2024-07-30 10:46:43,680 root         INFO     我是旧线程
+2024-07-30 10:47:03,403 root         INFO     水平颜色：[56, 60]
+2024-07-30 10:47:04,434 root         INFO     垂直颜色：[62, 66]
+2024-07-30 10:47:06,859 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:06,938 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:07,177 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:10,503 root         INFO     电子围栏宽：100
+2024-07-30 10:47:10,691 root         INFO     电子围栏宽：100
+2024-07-30 10:47:10,851 root         INFO     电子围栏宽：100
+2024-07-30 10:47:10,999 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,103 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,451 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,565 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,667 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,782 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,899 root         INFO     电子围栏宽：100
+2024-07-30 10:47:11,998 root         INFO     电子围栏宽：100
+2024-07-30 10:47:12,131 root         INFO     电子围栏宽：100
+2024-07-30 10:47:18,867 root         INFO     电子围栏宽：100
+2024-07-30 10:47:19,027 root         INFO     电子围栏宽：100
+2024-07-30 10:47:19,819 root         INFO     电子围栏宽：100
+2024-07-30 10:47:20,026 root         INFO     电子围栏宽：100
+2024-07-30 10:47:20,044 root         INFO     电子围栏宽：100
+2024-07-30 10:47:25,003 root         INFO     电子围栏高：100
+2024-07-30 10:47:25,709 root         INFO     电子围栏高：100
+2024-07-30 10:47:26,408 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:26,488 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:26,569 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:30,041 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:30,105 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:30,185 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:30,266 root         WARNING  水平画面中没有颜色区域！
+2024-07-30 10:47:31,984 root         INFO     视频1线程run()完成True
+2024-07-30 10:47:31,984 root         INFO     视频2线程run()完成True
+2024-07-30 10:47:35,285 root         INFO     水平电子围栏宽:200 高:200
+2024-07-30 10:47:35,285 root         INFO     垂直电子围栏宽:100 高:100
+2024-07-30 10:47:35,285 root         INFO     我是旧线程
+2024-07-30 10:47:43,631 root         INFO     水平颜色：[59, 63]
+2024-07-30 10:47:47,098 root         INFO     垂直颜色：[61, 65]
+2024-07-30 10:47:56,279 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:56,360 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:56,663 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:56,744 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:56,807 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:57,352 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:57,430 root         WARNING  垂直画面中没有颜色区域！
+2024-07-30 10:47:59,967 root         INFO     视频1线程run()完成True
+2024-07-30 10:47:59,967 root         INFO     视频2线程run()完成True
+2024-07-30 10:47:59,969 root         INFO     开启程序失败!
+2024-07-30 10:47:59,969 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-30 10:49:07,034 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-30 10:49:07,034 root         INFO     日志级别 INFO
+2024-07-30 10:49:07,180 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-30 10:49:07,180 root         INFO     已注册的产品
+2024-07-30 10:49:07,316 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-30 10:49:07,316 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-30 10:49:13,910 root         INFO     进入首页
+2024-07-30 10:49:23,402 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-30 10:49:23,402 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-30 10:49:34,757 root         INFO     水平电子围栏宽:100 高:100
+2024-07-30 10:49:34,757 root         INFO     垂直电子围栏宽:100 高:100
+2024-07-30 10:49:41,757 root         INFO     水平颜色：[60, 64]
+2024-07-30 10:49:43,035 root         INFO     垂直颜色：[59, 63]
+2024-07-30 10:50:11,226 root         INFO     视频1线程run()完成True
+2024-07-30 10:50:11,226 root         INFO     视频2线程run()完成True
+2024-07-30 10:50:11,229 root         INFO     开启程序失败!
+2024-07-30 10:50:11,229 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-30 15:48:17,476 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-30 15:48:17,477 root         INFO     日志级别 INFO
+2024-07-30 15:48:17,691 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-30 15:48:17,693 root         INFO     已注册的产品
+2024-07-30 15:48:17,895 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-30 15:48:17,895 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-30 15:48:45,764 root         INFO     进入首页

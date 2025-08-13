@@ -1,0 +1,165 @@
+2024-07-31 20:34:58,891 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 20:34:58,893 root         INFO     日志级别 INFO
+2024-07-31 20:34:59,163 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 20:34:59,166 root         INFO     已注册的产品
+2024-07-31 20:34:59,799 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 20:34:59,799 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 20:35:14,956 root         INFO     进入首页
+2024-07-31 20:35:18,381 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 20:35:18,381 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-31 20:36:10,551 root         INFO     水平颜色：[54, 58]
+2024-07-31 20:36:12,683 root         INFO     垂直颜色：[74, 78]
+2024-07-31 20:36:18,426 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:18,580 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:18,821 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:18,902 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:18,970 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,045 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,292 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,432 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,510 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,592 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,672 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,750 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,814 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,894 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:19,974 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,054 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,597 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,680 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,757 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,843 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:20,925 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,065 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,143 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,224 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,304 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,469 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:21,925 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,011 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,157 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,229 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,310 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,390 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,472 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,550 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,616 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,694 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:22,855 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,093 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,243 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,319 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,477 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,720 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,804 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:23,943 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,351 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,427 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,493 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,569 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,660 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,729 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,811 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,889 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:24,966 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:25,113 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:25,272 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:26,741 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:26,820 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:27,047 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:27,124 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:27,285 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:27,429 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:27,589 root         WARNING  水平画面中没有颜色区域！
+2024-07-31 20:36:40,488 root         INFO     视频1线程run()完成True
+2024-07-31 20:36:40,489 root         INFO     视频2线程run()完成True
+2024-07-31 20:36:42,603 root         INFO     我是旧线程
+2024-07-31 20:36:55,994 root         INFO     视频1线程run()完成True
+2024-07-31 20:36:55,994 root         INFO     视频2线程run()完成True
+2024-07-31 20:36:57,727 root         INFO     我是旧线程
+2024-07-31 20:37:07,526 root         INFO     视频1线程run()完成True
+2024-07-31 20:37:07,526 root         INFO     视频2线程run()完成True
+2024-07-31 20:37:11,381 root         INFO     我是旧线程
+2024-07-31 21:16:42,618 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 21:16:42,618 root         INFO     日志级别 INFO
+2024-07-31 21:16:42,854 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 21:16:42,854 root         INFO     已注册的产品
+2024-07-31 21:16:43,091 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 21:16:43,092 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 21:16:54,813 root         INFO     进入首页
+2024-07-31 21:16:59,034 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 21:16:59,034 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-31 21:17:48,813 root         INFO     视频1线程run()完成True
+2024-07-31 21:17:48,813 root         INFO     视频2线程run()完成True
+2024-07-31 21:17:48,814 root         INFO     开启程序失败!
+2024-07-31 21:17:48,814 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-31 21:17:53,498 root         INFO     我是旧线程
+2024-07-31 21:18:04,966 root         INFO     视频1线程run()完成True
+2024-07-31 21:18:04,966 root         INFO     视频2线程run()完成True
+2024-07-31 21:18:06,662 root         INFO     我是旧线程
+2024-07-31 21:20:38,503 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 21:20:38,503 root         INFO     日志级别 INFO
+2024-07-31 21:20:40,898 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 21:20:40,898 root         INFO     已注册的产品
+2024-07-31 21:20:41,079 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 21:20:41,080 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 21:20:49,075 root         INFO     进入首页
+2024-07-31 21:20:51,178 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 21:20:51,178 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-31 21:21:04,877 root         INFO     视频1线程run()完成True
+2024-07-31 21:21:04,878 root         INFO     视频2线程run()完成True
+2024-07-31 21:21:06,600 root         INFO     我是旧线程
+2024-07-31 21:21:14,975 root         INFO     视频1线程run()完成True
+2024-07-31 21:21:14,975 root         INFO     视频2线程run()完成True
+2024-07-31 21:21:16,557 root         INFO     我是旧线程
+2024-07-31 21:21:28,161 root         INFO     视频1线程run()完成True
+2024-07-31 21:21:28,161 root         INFO     视频2线程run()完成True
+2024-07-31 21:21:29,274 root         INFO     我是旧线程
+2024-07-31 21:24:59,763 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 21:24:59,763 root         INFO     日志级别 INFO
+2024-07-31 21:25:00,270 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 21:25:00,270 root         INFO     已注册的产品
+2024-07-31 21:25:00,457 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 21:25:00,458 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 21:25:07,590 root         INFO     进入首页
+2024-07-31 21:25:43,629 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 21:25:43,629 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-31 21:25:48,821 root         INFO     开始执行科目录入-科目选择
+2024-07-31 21:25:50,022 root         INFO     标准轨迹存储路径：
+2024-07-31 21:26:08,540 root         INFO     视频1线程run()完成True
+2024-07-31 21:26:08,540 root         INFO     视频2线程run()完成True
+2024-07-31 21:26:08,540 root         INFO     开启程序失败!
+2024-07-31 21:26:08,540 root         INFO     [WinError 2] 系统找不到指定的文件。
+2024-07-31 21:26:10,311 root         INFO     我是旧线程
+2024-07-31 21:26:34,949 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 21:26:34,949 root         INFO     日志级别 INFO
+2024-07-31 21:26:38,754 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 21:26:38,755 root         INFO     已注册的产品
+2024-07-31 21:26:38,895 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 21:26:38,896 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 21:26:45,380 root         INFO     进入首页
+2024-07-31 21:27:00,080 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 21:27:00,080 root         INFO     摄像头信息：(2, '2K USB Camera')
+2024-07-31 21:27:01,857 root         INFO     开始执行科目录入-科目选择
+2024-07-31 21:27:02,833 root         INFO     标准轨迹存储路径：
+2024-07-31 21:27:18,124 root         INFO     水平颜色：[56, 60]
+2024-07-31 21:27:19,247 root         INFO     垂直颜色：[59, 63]
+2024-07-31 21:27:45,197 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:45,198 root         INFO     水平数据缺失！
+2024-07-31 21:27:55,347 root         INFO     日志配置文件地址：D:\Project_development\Moxibustion\JxRmj_modified5\log-config.jsonc
+2024-07-31 21:27:55,347 root         INFO     日志级别 INFO
+2024-07-31 21:27:56,112 root         INFO     连接上了网络，附加用网络时间判断是否超时
+2024-07-31 21:27:56,112 root         INFO     已注册的产品
+2024-07-31 21:27:56,225 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'D:\\anaconda\\envs\\pytorch\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2024-07-31 21:27:56,225 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'D:\anaconda\envs\pytorch\Lib\site-packages\comtypes\gen'
+2024-07-31 21:28:02,272 root         INFO     进入首页
+2024-07-31 21:28:05,004 root         INFO     摄像头信息：(1, '2K USB Camera')
+2024-07-31 21:28:05,004 root         INFO     摄像头信息：(2, '2K USB Camera')

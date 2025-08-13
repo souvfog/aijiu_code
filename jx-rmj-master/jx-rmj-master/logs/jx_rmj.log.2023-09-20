@@ -1,0 +1,105 @@
+2023-09-20 19:15:31,126 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-09-20 19:15:31,126 root         INFO     日志级别 INFO
+2023-09-20 19:15:31,142 root         INFO     已注册的产品
+2023-09-20 19:15:31,378 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-09-20 19:15:31,378 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-09-20 19:15:36,577 root         INFO     进入首页
+2023-09-20 19:15:40,936 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-09-20 19:15:40,937 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-09-20 19:16:24,733 root         INFO     水平颜色：[176, 180]
+2023-09-20 19:16:25,855 root         INFO     垂直颜色：[178, 182]
+2023-09-20 19:16:49,864 root         INFO     视频1线程run()完成True
+2023-09-20 19:16:49,866 root         INFO     视频2线程run()完成True
+2023-09-20 19:16:49,867 root         INFO     开启程序失败!
+2023-09-20 19:16:49,867 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:17:05,593 root         INFO     重叠上限：25
+2023-09-20 19:17:05,604 root         INFO     长度：22.5
+2023-09-20 19:17:05,628 root         INFO     重叠上限：25
+2023-09-20 19:17:05,639 root         INFO     长度：22.5
+2023-09-20 19:17:05,658 root         INFO     重叠上限：25
+2023-09-20 19:17:05,664 root         INFO     长度：22.5
+2023-09-20 19:17:05,699 root         INFO     重叠上限：25
+2023-09-20 19:17:05,704 root         INFO     长度：22.5
+2023-09-20 19:17:05,710 root         INFO     总距离误差最大值：4.0
+2023-09-20 19:20:26,318 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-09-20 19:20:26,318 root         INFO     日志级别 INFO
+2023-09-20 19:20:26,318 root         INFO     已注册的产品
+2023-09-20 19:20:26,458 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-09-20 19:20:26,458 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-09-20 19:20:30,045 root         INFO     进入首页
+2023-09-20 19:23:34,988 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-09-20 19:23:34,989 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-09-20 19:24:08,158 root         INFO     水平颜色：[175, 179]
+2023-09-20 19:24:09,692 root         INFO     垂直颜色：[0, 4]
+2023-09-20 19:24:33,699 root         INFO     视频1线程run()完成True
+2023-09-20 19:24:33,700 root         INFO     视频2线程run()完成True
+2023-09-20 19:24:33,704 root         INFO     开启程序失败!
+2023-09-20 19:24:33,704 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:25:04,573 root         INFO     开始执行科目录入-科目选择
+2023-09-20 19:25:07,862 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-09-20 19:25:08,624 root         INFO     我是旧线程
+2023-09-20 19:25:23,661 root         INFO     水平颜色：[176, 180]
+2023-09-20 19:25:25,673 root         INFO     垂直颜色：[-2, 2]
+2023-09-20 19:25:29,764 root         INFO     视频1线程run()完成True
+2023-09-20 19:25:29,765 root         INFO     视频2线程run()完成True
+2023-09-20 19:25:29,767 root         INFO     开启程序失败!
+2023-09-20 19:25:29,767 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:25:30,560 root         INFO     开始执行科目录入-科目选择
+2023-09-20 19:25:32,630 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-09-20 19:25:33,231 root         INFO     我是旧线程
+2023-09-20 19:25:42,688 root         INFO     水平颜色：[175, 179]
+2023-09-20 19:25:57,476 root         INFO     垂直颜色：[0, 4]
+2023-09-20 19:26:14,953 root         INFO     视频1线程run()完成True
+2023-09-20 19:26:14,954 root         INFO     视频2线程run()完成True
+2023-09-20 19:26:14,955 root         INFO     开启程序失败!
+2023-09-20 19:26:14,955 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:26:16,182 root         INFO     开始执行科目录入-科目选择
+2023-09-20 19:26:18,187 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-09-20 19:26:18,742 root         INFO     我是旧线程
+2023-09-20 19:26:39,521 root         INFO     水平颜色：[-2, 2]
+2023-09-20 19:26:44,085 root         INFO     垂直颜色：[165, 169]
+2023-09-20 19:26:48,999 root         INFO     视频1线程run()完成True
+2023-09-20 19:26:49,000 root         INFO     视频2线程run()完成True
+2023-09-20 19:26:49,001 root         INFO     开启程序失败!
+2023-09-20 19:26:49,001 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:26:49,896 root         INFO     开始执行科目录入-科目选择
+2023-09-20 19:26:51,772 root         INFO     标准轨迹存储路径：test_data\admin\悬灸\标准\悬灸.csv
+2023-09-20 19:26:52,886 root         INFO     我是旧线程
+2023-09-20 19:27:03,550 root         INFO     水平颜色：[78, 82]
+2023-09-20 19:27:05,348 root         INFO     垂直颜色：[64, 68]
+2023-09-20 19:27:34,477 root         INFO     科目信息
+     手法名称 手法描述   考试时长
+0   循经往返灸    寻  16.56
+1  循经往返灸2  xun  47.00
+2     悬灸2  NaN  49.56
+3      悬灸  NaN    NaN
+2023-09-20 19:27:34,481 root         INFO     科目所在行号3
+2023-09-20 19:27:34,489 root         INFO     科目名称：悬灸 时长：10.61
+2023-09-20 19:27:36,498 root         INFO     视频1线程run()完成True
+2023-09-20 19:27:36,498 root         INFO     视频2线程run()完成True
+2023-09-20 19:27:36,500 root         INFO     开启程序失败!
+2023-09-20 19:27:36,500 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:30:07,110 root         INFO     我是旧线程
+2023-09-20 19:30:19,105 root         INFO     水平颜色：[83, 87]
+2023-09-20 19:30:20,901 root         INFO     垂直颜色：[74, 78]
+2023-09-20 19:30:46,209 root         INFO     视频1线程run()完成True
+2023-09-20 19:30:46,209 root         INFO     视频2线程run()完成True
+2023-09-20 19:30:46,212 root         INFO     开启程序失败!
+2023-09-20 19:30:46,213 root         INFO     [WinError 2] 系统找不到指定的文件。
+2023-09-20 19:31:36,035 root         INFO     双击放大了
+2023-09-20 19:32:58,133 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-09-20 19:32:58,133 root         INFO     日志级别 INFO
+2023-09-20 19:32:58,133 root         INFO     已注册的产品
+2023-09-20 19:32:58,274 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-09-20 19:32:58,275 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-09-20 19:33:02,199 root         INFO     进入首页
+2023-09-20 19:33:05,177 root         INFO     摄像头信息：(0, 'USB2.0 PC CAMERA')
+2023-09-20 19:33:05,179 root         INFO     摄像头信息：(1, 'Integrated Webcam')
+2023-09-20 19:33:41,390 root         INFO     双击放大了
+2023-09-20 19:33:42,413 root         INFO     双击缩小了
+2023-09-20 19:33:55,458 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-09-20 19:33:55,458 root         INFO     日志级别 INFO
+2023-09-20 19:33:55,458 root         INFO     已注册的产品
+2023-09-20 19:33:55,638 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-09-20 19:33:55,638 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-09-20 19:33:59,268 root         INFO     进入首页

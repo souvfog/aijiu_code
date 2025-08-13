@@ -1,0 +1,7 @@
+2023-10-27 09:52:06,760 root         INFO     日志配置文件地址：E:\JxRmj_modified5\log-config.jsonc
+2023-10-27 09:52:06,762 root         INFO     日志级别 INFO
+2023-10-27 09:52:06,764 root         INFO     已注册的产品
+2023-10-27 09:52:07,430 comtypes.client._code_cache INFO     Imported existing <module 'comtypes.gen' from 'E:\\JxRmj_modified\\venv\\lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2023-10-27 09:52:07,446 comtypes.client._code_cache INFO     Using writeable comtypes cache directory: 'E:\JxRmj_modified\venv\lib\site-packages\comtypes\gen'
+2023-10-27 09:52:07,524 comtypes.client._generate INFO     Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: Typelib different than module
+2023-10-27 09:52:07,524 comtypes.client._generate INFO     # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
