@@ -34,6 +34,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
     def __init__(self):
         #创建实例
         super(Win_Main, self).__init__()
+        self.logger = logging.getLogger(__name__)  # 初始化logger
 
         # 李，新加的
         filepath1 = os.path.join('test_data', 'type.csv')
@@ -45,6 +46,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         self.setupUi(self)
         self.uname = "admin"
         ShareInfo.logger.info("进入首页")
+        ShareInfo.logger.debug("初始化主窗口界面")
 
         # 显示摄像头画面的label
         self.label_show.setCursor(Qt.CrossCursor)
@@ -67,6 +69,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         self.btn_menu3.clicked.connect(self.display_menu)
         self.btn_menu4.clicked.connect(self.display_menu)
         self.btn_menu5.clicked.connect(self.display_menu)
+        ShareInfo.logger.debug("绑定菜单按钮事件")
 
         # 贺·删除了下拉框，改为输入框输入难度
         # self.distance_Box.addItems(['中等', '简单', '困难', '困难+', '困难++'])
@@ -86,6 +89,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         self.exam_Box_4.addItems(exam_type_value)
         self.exam_Box_5.addItems(exam_type_value)
         self.exam_Box_6.addItems(exam_type_value)
+        ShareInfo.logger.debug("初始化考试科目下拉菜单")
 
         self.exam_text = ""  # 考试/训练时选择的科目
         self.filePath = ""  # 标准轨迹csv文件路径
@@ -291,23 +295,30 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             if flag == 1:
                 if len(self.list_id) != 2:  # 是否已经获取过两个摄像头id，有过的话就不需要再获取
                     self.get_camera_id()
+                    self.logger.info(f"检测到摄像头列表：{self.list_id}")
                 if len(self.list_id) == 2:
                     # 先关闭摄像头，再切换摄像头
                     self.cam_stop()
                     temp = self.list_id[0]
                     self.list_id[0] = self.list_id[1]
                     self.list_id[1] = temp
+                    self.logger.info("根据flag文件切换摄像头顺序")
+                    self.logger.info(f"检测到摄像头列表：{self.list_id}")
                 else:
                     QMessageBox.information(self, '警告', '请先连接好摄像头!', QMessageBox.Yes | QMessageBox.No,
                                             QMessageBox.Yes)
 
     def closeEvent(self, event):
+        self.logger.info("用户尝试关闭程序")
         if self.thread_start == 1:
-            # 释放摄像头资源
-            self.thread1.cap.release()
-            self.thread2.cap.release()
-            self.thread_start = 0
-            ShareInfo.logger.info('成功释放摄像头资源')
+            try:
+                # 释放摄像头资源
+                self.thread1.cap.release()
+                self.thread2.cap.release()
+                self.thread_start = 0
+                ShareInfo.logger.info('成功释放摄像头资源')
+            except Exception as e:
+                self.logger.error(f"释放摄像头资源失败：{e}")
         event.accept()  # 允许关闭
         os._exit(0)  # 至此，程序结束，摄像头设备也释放了，安全关闭程序
         # if self.thread_start:
@@ -327,10 +338,11 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.timer.timeout.connect(self.mousePress)
             self.timer.start(20)
             self.color_pick = 1
+            self.logger.info("开始颜色选择模式")
         else:
             QMessageBox.information(self, '提示', '请先开启摄像头再选择艾条颜色！',
                                     QMessageBox.Yes | QMessageBox.No, QMessageBox.Yes)
-
+            self.logger.warning("未开启摄像头时尝试选择颜色")
     # 点击确定颜色后，将确定后的颜色放在右侧的两个label上
     def mousePressEvent(self, event):
         can_change_color_label_show_name_left = ['label_show_5',
@@ -909,7 +921,6 @@ class Win_Main(QMainWindow, Ui_MainWindow):
 
         elif sender.text() == "科目录入":
             self.InputorExam = 1
-
             if len(self.list_id) != 2:  # 是否已经获取过摄像头id，有过的话就不需要再获取
                 self.get_camera_id()
             # 是否连接了两个摄像头
@@ -917,6 +928,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 QMessageBox.information(self, '警告', '请检查两个摄像头是否全部连接到电脑!!',
                                         QMessageBox.Yes | QMessageBox.No,
                                         QMessageBox.Yes)
+                self.logger.warning("科目录入时未检测到两个摄像头")
             # 暂停首页视频的播放
             if self.player.state() == 1:
                 self.player.pause()
@@ -1036,6 +1048,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 self.player.setVideoOutput(self.wgt_player_2)
                 self.player.play()
                 self.videoFullScreen = False
+                self.logger.info("退出视频全屏模式")
             # 不是全屏，进入全屏
             else:
                 self.player.pause()
@@ -1043,22 +1056,31 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 self.player.setVideoOutput(self.videoFullScreenWidget)
                 self.player.play()
                 self.videoFullScreen = True
+                self.logger.info("进入视频全屏模式")
 
     def openVideoFile(self):
-        self.player.setMedia(QMediaContent(QUrl.fromLocalFile('imgs/xuanchuan.mp4')))  # 选取视频文件
-        self.player.play()  # 播放视频
+        try:
+            self.player.setMedia(QMediaContent(QUrl.fromLocalFile('imgs/xuanchuan.mp4')))
+            self.player.play()
+            self.logger.info("打开首页宣传视频")
+        except Exception as e:
+            self.logger.error(f"打开宣传视频失败: {e}")
+            QMessageBox.warning(self, "错误", "无法打开视频文件")  # 播放视频
 
     def playVideo(self):
         self.player.play()
+        self.logger.info("播放视频")
 
     def pauseVideo(self):
         self.player.pause()
+        self.logger.info("暂停视频")
 
     # 个人中心-本次考试描述（左下角大文本框）
     def examChange3(self):
         self.edit_score_2.clear()
         # 获取当前在exam_Box_3 中选中的文本
         input_text = self.exam_Box_3.currentText()
+        self.logger.info(f"个人中心查看考试详细：{input_text}")
         self.edit_score_2.appendPlainText(input_text + ":")
         description, timecount = self.exam_type.show_des(input_text)
         self.edit_score_2.appendPlainText("描述:" + str(description))
@@ -1071,6 +1093,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
     def examDeleteChange(self):
         input_text = self.exam_Box_4.currentText()
         self.label_23.setText("选择删除手法为：" + input_text)
+        self.logger.info(f"准备删除手法：{input_text}")
 
     def examDelete(self):
         input_text = self.exam_Box_4.currentText()
@@ -1079,11 +1102,16 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         if box == QMessageBox.Yes:
             # 删除该科目对应文件，标准轨迹表、标准视频，考试和训练不用管
             self.exam_type.refresh_exam(input_text)
+            try:
             # *************改（徐）删除admin中imgs和test_data中该科目的标准文件，其他用户不用管
-            if os.path.exists(os.path.join('test_data/admin', input_text, '标准')):
-                shutil.rmtree(os.path.join('test_data/admin', input_text, '标准'))
-            if os.path.exists(os.path.join('imgs/admin', input_text, '标准')):
-                shutil.rmtree(os.path.join('imgs/admin', input_text, '标准'))
+                if os.path.exists(os.path.join('test_data/admin', input_text, '标准')):
+                    shutil.rmtree(os.path.join('test_data/admin', input_text, '标准'))
+                if os.path.exists(os.path.join('imgs/admin', input_text, '标准')):
+                    shutil.rmtree(os.path.join('imgs/admin', input_text, '标准'))
+                self.logger.info("删除[{}]方法成功".format(input_text))
+            except Exception as e:
+                self.logger.error("删除[{}]方法失败: {}".format(input_text, e))
+                QMessageBox.warning(self, "错误", "删除失败")
             # 清空下拉框中的所有值
             self.exam_Box.clear()
             self.exam_Box_2.clear()
@@ -1105,6 +1133,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.label_Info.addItems(exam_type_value)
             QMessageBox.information(self, '提示', '已经成功删除[{}]手法!'.format(input_text), QMessageBox.Ok)
         else:
+            self.logger.info(f"取消删除手法：{input_text}")
             QMessageBox.information(self, '提示', '取消删除[{}]手法!'.format(input_text), QMessageBox.Ok)
 
     # 考试评分难度选择
@@ -1122,6 +1151,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
     # 李，新增需求，编辑科目
     def examEdit(self):
         input_text = self.exam_Box_1.currentText()
+        self.logger.info(f"准备修改手法：{input_text}")
         box = QMessageBox.question(self, "提示", "是否修改[{}]手法".format(input_text),
                                    QMessageBox.Yes | QMessageBox.No)
         if box == QMessageBox.Yes:
@@ -1137,7 +1167,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     QMessageBox.information(self, '警告', '命名已存在，请先删除或重命名它。',
                                             QMessageBox.Yes | QMessageBox.No,
                                             QMessageBox.Yes)
-                    print(f"目标路径 {new_imgs_dir} 已存在，请先删除或重命名它。")
+                    self.logger.warning(f"目标路径 {new_imgs_dir} 已存在，请先删除或重命名它。")
                 else:
                     detail, ok2 = QInputDialog.getText(self, "灸法名称", "请输入灸法描述:", QLineEdit.Normal,
                                                        str(description))
@@ -1186,10 +1216,13 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         # 2024-8-9新添
         value = 'tmp'
         imgsDir = os.path.join('imgs', self.uname, value, '标准')  # imgs/用户名/科目名称/标准
+
         if os.path.exists(imgsDir):
             try:
-                self.thread1.video_writer.release()  # 释放视频写入器
-                self.thread2.video_writer.release()  # 释放视频写入器
+                if self.thread1 is not None:
+                    self.thread1.video_writer.release()  # 释放视频写入器
+                if self.thread2 is not None:
+                    self.thread2.video_writer.release()  # 释放视频写入器
             except Exception as e:
                 ShareInfo.logger.error(e)
             shutil.rmtree(imgsDir)  # 删除先前存在的文件夹
@@ -1230,13 +1263,13 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     # 启动媒体播放（语音提示）
                     self.media.start()
                 except Exception as e:
-                    ShareInfo.logger.info('摄像头打开失败！')
+                    ShareInfo.logger.error('摄像头打开失败！')
                     ShareInfo.logger.error(e)
 
                 # 获取轨迹数据并添加到相应的列表变量中（show这个命名有误）
                 self.thread1.getArea1.connect(self.show_area1)
                 self.thread2.getArea2.connect(self.show_area2)
-                print('getArea连接成功')
+                self.logger.info('getArea连接成功')
                 # 界面右下角显示摄像头状态
                 self.thread1.getInfo1.connect(self.display1)
                 self.thread2.getInfo2.connect(self.display2)
@@ -1260,6 +1293,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 QMessageBox.information(self, '警告', '请检查摄像头是否与电脑成功连接!',
                                         QMessageBox.Yes | QMessageBox.No,
                                         QMessageBox.Yes)
+                self.logger.error("摄像头未成功连接!")
         ShareInfo.logger.info('成功开启摄像头')
 
     # 科目录入-正式开始录入
@@ -1267,6 +1301,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
 
         # 开始录入，记录从此刻开始的艾灸轨迹、速度、高度等数据
         # 清空原有的轨迹数据
+        self.logger.info("开始正式录入科目")
         self.list1.clear()
         self.list2.clear()
         # 录入标志位
@@ -1302,12 +1337,14 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             if not self.repeat:
                 value = 1
                 self.label_InfoCount.setText("重复" + str(value) + "次")
+                self.logger.info(f"设置录入重复次数：{self.repeat}")
             else:
                 self.label_InfoCount.setText("重复" + str(self.repeat) + "次")
-
+                self.logger.info("取消设置重复次数")
     # 罗，新增需求，更换顺序，科目录入-录入结束
     def newStop(self):
         # 首先停止摄像头和计时器，并记录结束时间
+        self.logger.info("结束科目录入")
         end_time = self.stopCameraAndTimer()
 
         self.thread1.btn_save_flag = 0
@@ -1318,6 +1355,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         try:
             self.shortcut_toggle.deleteLater()
         except Exception as e:
+            self.logger.error(f"删除快捷键失败：{e}")
             pass
         self.shortcut_toggle = None
         # 允许输入
@@ -1332,7 +1370,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             else:
                 pause_time = round(self.thread1.total_pause_time,2)
             actual_duration = self.calculateActualDuration(end_time) - pause_time
-            ShareInfo.logger.info(f"录制时间：{actual_duration}")
+            ShareInfo.logger.info(f"录制实际时长：{actual_duration}")
             ShareInfo.logger.info(f"暂停时间：{pause_time}")
         else:
             actual_duration = 0
@@ -1347,18 +1385,18 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.handleExamInput(value, actual_duration)
         else:
             ShareInfo.logger.warning("科目名称不为空！")
-
         self.cleanupAndReset()
 
     def cleanupAndReset(self):
         self.color_pick = 0
-
-        # 断开信号连接
-        self.thread1.getArea1.disconnect(self.show_area1)
-        self.thread2.getArea2.disconnect(self.show_area2)
-        self.thread1.getInfo1.disconnect(self.display1)
-        self.thread2.getInfo2.disconnect(self.display2)
-
+        try:
+            # 断开信号连接
+            self.thread1.getArea1.disconnect(self.show_area1)
+            self.thread2.getArea2.disconnect(self.show_area2)
+            self.thread1.getInfo1.disconnect(self.display1)
+            self.thread2.getInfo2.disconnect(self.display2)
+        except Exception as e:
+            ShareInfo.logger.error(f"断开信号连接失败：{e}")
         ShareInfo.logger.info("视频1线程run()完成{}".format(self.thread1.isFinished()))
         ShareInfo.logger.info("视频2线程run()完成{}".format(self.thread2.isFinished()))
 
@@ -1368,7 +1406,6 @@ class Win_Main(QMainWindow, Ui_MainWindow):
 
         self.label_show_2.clear()
         self.label_show1_2.clear()
-
         self.updateUIAfterStop()
 
     def stopCameraAndTimer(self):
@@ -1380,12 +1417,13 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         self.thread1.stop()
         self.thread2.stop()
         time.sleep(0.5)  # 给线程一些时间来停止
-
-        # 释放摄像头资源
-        self.thread1.cap.release()
-        self.thread2.cap.release()
-        ShareInfo.logger.info('成功释放摄像头资源')
-
+        try:
+            # 释放摄像头资源
+            self.thread1.cap.release()
+            self.thread2.cap.release()
+            ShareInfo.logger.info('成功释放摄像头资源')
+        except Exception as e:
+            ShareInfo.logger.error(f"释放摄像头资源失败：{e}")
         # 清空画面
         self.thread1.camera_label.setPixmap(QPixmap(""))
         self.thread2.camera_label.setPixmap(QPixmap(""))
@@ -1399,9 +1437,9 @@ class Win_Main(QMainWindow, Ui_MainWindow):
     def handleExamInput(self, value, actual_duration):
         value = value.replace("/", "_")  # 添加这行代码来替换斜杠，避免字符非法转义
         oldimgsDir = os.path.join('imgs', self.uname, 'tmp')
-        imgsDir = os.path.join('imgs', self.uname, value)
-        dataDir = os.path.join('test_data', self.uname, value, '标准')
-        index = self.exam_type.find_exam(value)
+        imgsDir = os.path.join('imgs', self.uname, value)#存储采集视频的文件夹
+        dataDir = os.path.join('test_data', self.uname, value, '标准')#csv文件
+        index = self.exam_type.find_exam(value)#返回该炙法在type表中的索引
 
         if index is None:  # 新手法
             self.handleNewExam(value, oldimgsDir, imgsDir, dataDir)
@@ -1409,11 +1447,15 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.handleExistingExam(value, imgsDir, dataDir)
 
         if self.begin_exam:
-            self.saveExamData(value, actual_duration)
-
+            try:
+                self.saveExamData(value, actual_duration)
+                self.logger.info(f"成功保存科目数据：{value}，时长：{actual_duration}")
+            except Exception as e:
+                self.logger.error(f"保存科目数据失败：{e}")
+                QMessageBox.warning(self, "错误", "保存科目数据失败")
     def handleNewExam(self, value, oldimgsDir, imgsDir, dataDir):
         dialog = InputDialog()
-        value1="未添加"
+        value1 = "未添加"
         if dialog.exec_():
             value1 = dialog.get_input()
             if not value1:
@@ -1421,18 +1463,25 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             if value1:
                 if os.path.exists(imgsDir):
                     shutil.rmtree(imgsDir)
+                    self.logger.debug("删除目录：{}".format(imgsDir))
                 if os.path.exists(dataDir):
                     shutil.rmtree(dataDir)
-
+                    self.logger.debug("删除目录：{}".format(dataDir))
                 self.handleDirectoryRename(oldimgsDir, imgsDir)
                 os.makedirs(dataDir)
         else:
             if os.path.exists(imgsDir):
                 shutil.rmtree(imgsDir)
+                self.logger.debug("删除目录：{}".format(imgsDir))
             if os.path.exists(dataDir):
                 shutil.rmtree(dataDir)
+                self.logger.debug("删除目录：{}".format(dataDir))
             self.handleDirectoryRename(oldimgsDir, imgsDir)
-            os.makedirs(dataDir)
+            try:
+                os.makedirs(dataDir)
+                self.logger.debug("创建目录：{}".format(dataDir))
+            except Exception as e:
+                self.logger.error(f"创建目录失败：{e}")
         self.updateUIForNewExam(value)
         self.filePathImgDir = imgsDir
         self.filePath = os.path.join(dataDir, "{}.csv".format(value))
@@ -1451,17 +1500,17 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 if os.path.exists(newDir):
                     shutil.rmtree(newDir)
                 os.rename(oldDir, newDir)
-                print(f"文件夹已成功重命名为: {newDir}")
+                self.logger.debug(f"文件夹已成功重命名为: {newDir}")
             except OSError as e:
-                print(f"重命名文件夹时出错: {e}")
+                self.logger.warning(f"重命名文件夹时出错: {e}")
                 self.copyDirectory(oldDir, newDir)
         else:
-            print(f"源文件夹不存在: {oldDir}")
+            self.logger.debug(f"源文件夹不存在: {oldDir}")
             os.makedirs(newDir, exist_ok=True)
-            print(f"已创建新文件夹: {newDir}")
+            self.logger.debug(f"已创建新文件夹: {newDir}")
 
     def copyDirectory(self, src, dst):
-        print("正在尝试复制文件...")
+        self.logger.info(f"复制目录{src} -> {dst}")
         if not os.path.exists(dst):
             os.makedirs(dst)
         for item in os.listdir(src):
@@ -1471,7 +1520,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 shutil.copytree(s, d, dirs_exist_ok=True)
             else:
                 shutil.copy2(s, d)
-        print(f"文件已成功复制到: {dst}")
+        self.logger.debug(f"文件已成功复制到: {dst}")
 
     def handleExistingExam(self, value, imgsDir, dataDir):
         value1, ok1 = QInputDialog.getText(self, "是否录入", "此为已存在手法,是否重新录入!:", QLineEdit.Normal, value)
@@ -1485,6 +1534,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     self.label_Info.setText(value)
                     self.filePathImgDir = imgsDir
                     self.filePath = os.path.join(dataDir, "{}.csv".format(value))
+                    self.logger.debug("文件路径：{}".format(self.filePath))
                     self.inputflag = 1
                     self.exam_type.refresh_exam(value)
                     self.exam_type.define_exam([value], [value1])
@@ -1516,6 +1566,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         # 先清空列表，因为每次都是append()
         self.list_id.clear()
         cameras = list_video_devices()
+        self.logger.debug(f"检测到所有摄像头：{cameras}")
         # [(0, 'Integrated Webcam'), (1, '2K USB Camera'), (2, '2K USB Camera')]
         for i in range(len(cameras)):
             #找出名称为 "2K USB Camera" 的摄像头4M HD Camera  2K USB Camera
@@ -1525,6 +1576,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 ShareInfo.logger.info('摄像头信息：{}'.format(cameras[i]))
 
     def cam_exchange(self):
+        self.logger.info("尝试切换摄像头")
         if len(self.list_id) != 2:  # 是否已经获取过两个摄像头id，有过的话就不需要再获取
             self.get_camera_id()
         if len(self.list_id) == 2:
@@ -1542,11 +1594,11 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             with open(file_path, 'r', encoding='utf-8') as file:
                 content = file.read()
                 flag = int(content)
-            print("切换前，falg=" + str(flag))
+            self.logger.debug("切换前，falg=" + str(flag))
             # 进行异或运算
             flag ^= 1
             # 将新的flag值转换回字符串
-            print("切换结束,flag=" + str(flag) + "")
+            self.logger.debug("切换结束,flag=" + str(flag) + "")
             new_content = str(flag)
             # 将新的内容写回文件
             with open(file_path, 'w', encoding='utf-8') as file:
@@ -1555,7 +1607,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         else:
             QMessageBox.information(self, '警告', '请先连接好摄像头!', QMessageBox.Yes | QMessageBox.No,
                                     QMessageBox.Yes)
-
+            self.logger.error("摄像头未连接")
     # 训练模式-宽
     def SpinBoxWidthChanged(self):
         ShareInfo.logger.info('电子围栏宽：{}'.format(self.spinBox_width.value()))
@@ -1568,14 +1620,17 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         # 进入训练模式
         self.stackedWidget.setCurrentIndex(5)
         self.mode = 1
+        ShareInfo.logger.info('进入训练（围栏）模式')
 
     def trainToexam(self):
         self.stackedWidget.setCurrentIndex(2)
         self.mode = 0
+        ShareInfo.logger.info('进入考试模式')
 
     # 考试和训练
     # 用于初始化和启动摄像头
     def cam_start(self):
+        self.logger.info("启动摄像头进行考试/训练")
         if len(self.list_id) != 2:  # 是否已经获取过两个摄像头id，有过的话就不需要再获取
             self.get_camera_id()
         if len(self.list_id) == 2:
@@ -1599,27 +1654,30 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                         ShareInfo.logger.info("我是旧线程")
                         self.thread1.init_again(self.label_show, self.id1)
                         self.thread2.init_again(self.label_show1, self.id2)
+                    try:
+                        self.thread1.start()
+                        self.thread2.start()
+                        self.thread_start = 1
+                        self.media.text = "摄像头已开启！请选择艾灸条颜色！"
+                        self.media.start()
+                        # self.btn_camera_flag = 0
 
-                    self.thread1.start()
-                    self.thread2.start()
-                    self.thread_start = 1
-                    self.media.text = "摄像头已开启！请选择艾灸条颜色！"
-                    self.media.start()
-                    # self.btn_camera_flag = 0
-
-                    self.edit_trace1.appendPlainText("摄像头已成功开启!")
-                    self.edit_trace2.appendPlainText("摄像头已成功开启!")
-                    self.thread1.getArea1.connect(self.show_area1)
-                    self.thread2.getArea2.connect(self.show_area2)
-                    self.thread1.getInfo1.connect(self.display1)
-                    self.thread2.getInfo2.connect(self.display2)
-                    print('getArea连接成功')
-                    self.btn_examstart.setEnabled(True)
-                    self.btn_cam_start.setText(u"摄像头已开启")
-                    self.btn_cam_start.setEnabled(False)
-                    self.btn_video1.setEnabled(False)
-                    self.btn_stopExam.setEnabled(True)
-                    self.btn_examStudy.setEnabled(False)  # 前往训练模式
+                        self.edit_trace1.appendPlainText("摄像头已成功开启!")
+                        self.edit_trace2.appendPlainText("摄像头已成功开启!")
+                        self.thread1.getArea1.connect(self.show_area1)
+                        self.thread2.getArea2.connect(self.show_area2)
+                        self.thread1.getInfo1.connect(self.display1)
+                        self.thread2.getInfo2.connect(self.display2)
+                        self.logger.info("考试模式摄像头启动成功")
+                        self.logger.info('getArea连接成功')
+                        self.btn_examstart.setEnabled(True)
+                        self.btn_cam_start.setText(u"摄像头已开启")
+                        self.btn_cam_start.setEnabled(False)
+                        self.btn_video1.setEnabled(False)
+                        self.btn_stopExam.setEnabled(True)
+                        self.btn_examStudy.setEnabled(False)  # 前往训练模式
+                    except Exception as e:
+                        self.logger.error(f"考试模式启动摄像头失败：{e}")
                 elif self.mode == 1:  # 围栏模式
                     self.edit_trace1_3.clear()
                     self.edit_trace2_3.clear()
@@ -1717,8 +1775,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     self.media.text = "摄像头已开启！请选择艾灸条颜色！"
                     self.media.start()
                 except Exception as e:
-                    ShareInfo.logger.info('摄像头未正常开启！')
-                    ShareInfo.logger.warning(e)
+                    ShareInfo.logger.error(f'摄像头未正常开启:{e}')
                 #
                 self.edit_trace1_5.appendPlainText("摄像头已成功开启!")
                 self.edit_trace2_5.appendPlainText("摄像头已成功开启!")
@@ -1726,7 +1783,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                 self.thread2_train.getArea2.connect(self.show_area2)
                 self.thread1_train.getInfo1.connect(self.display1)
                 self.thread2_train.getInfo2.connect(self.display2)
-                print('getarea连接成功')
+                self.logger.info('getarea连接成功')
                 #  一些按钮能否点击
                 self.btn_trainstart_2.setEnabled(True)
                 self.btn_cam_start_3.setText(u"摄像头已开启")
@@ -1747,9 +1804,11 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         else:
             QMessageBox.information(self, '警告', '请检查摄像头是否与电脑成功连接!', QMessageBox.Yes | QMessageBox.No,
                                     QMessageBox.Yes)
+            self.logger.error("摄像头数量不足，无法启动")
 
     # 重启程序，不同的num会跳转到不同的界面
     def reboot(self, num):
+        self.logger.info(f"重启程序，目标页面：{num}")
         # 停止摄像头
         self.cam_stop()
         path = './main.exe'
@@ -1767,8 +1826,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             os._exit(0)
         except Exception as e:
             # logger.exception('开启程序失败!')
-            ShareInfo.logger.info('开启程序失败!')
-            ShareInfo.logger.info(e)
+            ShareInfo.logger.error(f'开启程序失败:{e}')
 
     # 考试和训练-结束考试
     def cam_stop(self):
@@ -2311,6 +2369,8 @@ class Win_Main(QMainWindow, Ui_MainWindow):
 
     def getTrace(self):
 
+        self.logger.info("开始计算考试成绩")
+
         if len(self.lineEdit1.text()) == 0:
             cut_time = 1  # 默认去除1秒
         else:
@@ -2370,6 +2430,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         del scoreThread
 
     def getTrace2(self):
+        self.logger.info("开始计算围栏内时间占比")
         # 读取csv文件
         s1 = pd.read_csv(self.filePath).dropna()
         # 删除d1,d2列,实验不需要
@@ -2396,6 +2457,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.media.text = "考核成绩不合格！得分为0"
             self.media.start()
             self.btn_trace.setEnabled(True)
+            self.logger.info("考核成绩不合格！得分为0")
         else:
 
             lenscore = len(object)
@@ -2414,6 +2476,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.media.text = "得分" + str(float(object[-1]))
             self.media.start()
             self.btn_trace.setEnabled(True)
+            self.logger.info("得分：{}".format(float(object[-1])))
 
     # 控制本地视频的加载和播放
     def button_load_video_click(self):
@@ -2432,6 +2495,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.btn_speed.setEnabled(True)
             self.thread4.start()
             self.btn_video1.setText(u"关闭视频")
+            self.logger.info("打开本地视频")
 
         else:  # 关闭
             # 强制终止线程
@@ -2451,21 +2515,25 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             self.btn_menu5.setEnabled(True)
             self.btn_cam_start.setEnabled(True)
             self.btn_video_flag = 1
+            self.logger.info("关闭本地视频")
 
     def btn_speed_click(self):
         if self.thread4.speed_flag == 1:
             # 设为已按下
             self.thread4.speed_flag = 2
             self.btn_speed.setText(u"x2倍")
+            self.logger.info("设置视频倍速为2倍")
 
         elif self.thread4.speed_flag == 2:
             # 设为取消按下
             self.thread4.speed_flag = 3
             self.btn_speed.setText(u"x4倍")
+            self.logger.info("设置视频倍速为4倍")
 
         else:
             self.thread4.speed_flag = 1
             self.btn_speed.setText(u"x1倍")
+            self.logger.info("设置视频倍速为1倍")
 
     # 退出
     def onSignOut(self):
@@ -2475,6 +2543,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
 
         ShareInfo.main.hide()
         ShareInfo.login.show()
+        ShareInfo.logger.info(f"{self.uname}退出登录")
 
     # 考试分析栏，“选择考试科目”
     # 弹出文件选择页面，用户选择考试轨迹表
@@ -2500,6 +2569,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
         if csv_file == '':
             QMessageBox.information(self, '警告', '选择不能为空，请重新选择!',
                                     QMessageBox.Yes, QMessageBox.Yes)
+            ShareInfo.logger.warning("选择不能为空，请重新选择")
         else:
             # 考试/训练轨迹表完整路径
             self.filePath_test = csv_file
@@ -2540,10 +2610,11 @@ class Win_Main(QMainWindow, Ui_MainWindow):
             try:
                 # 尝试将text转换为浮点数
                 save_data.KNOWN_WIDTH = float(text)
-                print(save_data.KNOWN_WIDTH)
+                ShareInfo.logger.info(f"修改艾宽度为{save_data.KNOWN_WIDTH}")
             except ValueError:
                 # 如果转换失败，提示用户输入的不是有效的数字
                 QMessageBox.warning(self, '输入错误', '请输入有效的数字！')
+                self.logger.error(f"无效的艾灸条宽度输入：{text}")
 
     # 禁用所有输入控件（包括QLineEdit, QPlainTextEdit, QTextEdit等）
     def disable_all_inputs(self,child=None):
@@ -2565,7 +2636,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     child.setFocusPolicy(QtCore.Qt.NoFocus)
                 elif isinstance(child, QtWidgets.QWidget):
                     self.disable_all_inputs(child)
-
+        # self.logger.debug("禁用所有输入控件")
     # 恢复所有控件的输入功能
     def enable_all_inputs(self,child=None):
         if child is None:
@@ -2586,7 +2657,7 @@ class Win_Main(QMainWindow, Ui_MainWindow):
                     child.setFocusPolicy(QtCore.Qt.StrongFocus)
                 elif isinstance(child, QtWidgets.QWidget):
                     self.enable_all_inputs(child)
-
+        # self.logger.debug("恢复所有输入控件")
 
 import sys
 import logging

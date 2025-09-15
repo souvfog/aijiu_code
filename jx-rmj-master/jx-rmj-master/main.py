@@ -17,6 +17,7 @@ if __name__ == '__main__':
         username = sys.argv[1]
         password = sys.argv[2]
         num = sys.argv[3]
+        ShareInfo.logger.info(f"命令行启动程序 - 用户: {username}, 页面: {num}")
         # 下面这两行将用户名和密码设置到登录窗口的相应文本框中
         ShareInfo.login.edit_uname.setText(username)
         ShareInfo.login.edit_upwd.setText(password)
@@ -40,6 +41,7 @@ if __name__ == '__main__':
 
     else:
         ShareInfo.logger = logger_init()  # 日志
+        ShareInfo.logger.info("正常启动程序")
         import verify, verify_function
         ret = verify_function.check_activate()  # 验证激活码
         app = QApplication([])
